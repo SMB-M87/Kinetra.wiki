@@ -7,6 +7,7 @@
 
 - [Relinked code comments follow the formatter](2026-12-01-wiki-relink-format) · implemented
 - [Finished history to the wiki](2026-12-01-wiki-history) · implemented
+- [feat(view): LayerSet over an application's debug layers, with its menu rows](2026-12-01-kinetra-134-feat-view-layerset-over-an-application-s-debug-l) · [#134](https://github.com/SMB-M87/Kinetra/pull/134)
 - [feat(simulation): StateMachine with a Memory per state, EventLog and ContactTracker](2026-12-01-kinetra-133-feat-simulation-statemachine-with-a-memory-per-s) · [#133](https://github.com/SMB-M87/Kinetra/pull/133)
 - [docs: the ADRs move to the wiki; a decision lives in its pull request](2026-12-01-kinetra-131-docs-the-adrs-move-to-the-wiki-a-decision-lives) · [#131](https://github.com/SMB-M87/Kinetra/pull/131)
 - [feat(simulation): Pipeline with a timing hook, switches and Every<N, System>](2026-12-01-kinetra-130-feat-simulation-pipeline-with-a-timing-hook-swit) · [#130](https://github.com/SMB-M87/Kinetra/pull/130)
