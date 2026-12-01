@@ -23,11 +23,11 @@ Choose a skill below to see example requests and expected results. Each guide li
 | [grilling](Skill-grilling) | Settle open decisions with the user in rounds of forms | On request, or from `feature` |
 | [verify](Skill-verify) | Choose checks by impact and confirm pull request CI for full verification | After changes, before committing |
 | [doc-module](Skill-doc-module) | Write a module README and `///` header summaries | On request, or from `feature` |
-| [refactor](Skill-refactor) | Behavior-preserving restructuring in tested steps | On request, or scheduled by a design document |
+| [refactor](Skill-refactor) | Behavior-preserving restructuring in tested steps | On request, or scheduled by a pull request's plan |
 | [adr](Skill-adr) | Record an architecture decision | When a decision qualifies |
 | [pr-feedback](Skill-pr-feedback) | Process feedback already posted on GitHub | In the author’s session once there is feedback to handle |
 | [pr-review](Skill-pr-review) | Check an open pull request or stack independently; holds the [review checklist](Skill-pr-review-checklist) that `feature` reads too | On the user’s request |
-| [roadmap](Skill-roadmap) | Keep the backlog in `docs/roadmap.md`: ideas from a brainstorm, items to pick up, items closed on merge | On request (`/roadmap`, a brainstorm), or from `feature` and `grilling` |
+| [roadmap](Skill-roadmap) | Keep the backlog in GitHub issues: ideas from a brainstorm, issues to pick up, issues closed on merge | On request (`/roadmap`, a brainstorm), or from `feature` and `grilling` |
 
 The user's global skill set (book references such as refactoring, clean architecture and a philosophy of software design, plus `teach`, `grill-me` and `code-review`) is installed per machine and is not copied here.
 
@@ -52,7 +52,7 @@ flowchart LR
     RM -->|item picked up| F
 ```
 
-`feature` drives the [workflow](Workflow), including test design, verification and the author’s final review. `roadmap` supplies agreed work and records follow-ups. Use `pr-review` on request and `pr-feedback` for feedback on GitHub.
+`feature` drives the [workflow](Workflow), including test design, verification and the author’s final review. `roadmap` keeps the issues that supply agreed work and follow-ups. Use `pr-review` on request and `pr-feedback` for feedback on GitHub.
 
 ## Maintenance
 

@@ -1,0 +1,16 @@
+<!-- wiki_publish: design index -->
+# Design documents of week 49 of 2026 (2026-11-30 to 2026-12-06)
+
+[December 2026](Design-2026-12) · [November 2026](Design-2026-11) · [All design documents](Design-documents)
+
+## [2026-12-01](Design-2026-12-01)
+
+- [Relinked code comments follow the formatter](2026-12-01-wiki-relink-format) · implemented
+- [Finished history to the wiki](2026-12-01-wiki-history) · implemented
+- [docs: the backlog in issues, the plan in the pull request, design pages per day in the wiki](2026-12-01-kinetra-129-docs-the-backlog-in-issues-the-plan-in-the-pull) · [#129](https://github.com/SMB-M87/Kinetra/pull/129)
+- [All documentation in the wiki, the repository as its source](2026-12-01-docs-in-the-wiki) · implemented
+
+## [2026-11-30](Design-2026-11-30)
+
+- [Windows in the required CI, with GCC and Clang](2026-11-30-windows-ci) · implemented
+- [Refactor program, base step 1: the math sweep](2026-11-30-math-sweep) · implemented

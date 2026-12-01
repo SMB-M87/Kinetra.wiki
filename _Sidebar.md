@@ -1,11 +1,10 @@
 <!-- wiki_publish: sidebar -->
-**[Home](Home)** · [Repository](https://github.com/SMB-M87/Kinetra)
+**[Home](Home)** · [Repository](https://github.com/SMB-M87/Kinetra) · [Issues](https://github.com/SMB-M87/Kinetra/issues)
 
 <details open>
-<summary><b>Overview</b> (2)</summary>
+<summary><b>Overview</b> (1)</summary>
 
 - [Kinetra](Project-overview)
-- [Roadmap](Roadmap)
 
 </details>
 
@@ -87,68 +86,11 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (60)</summary>
+<summary><b>Design documents</b> (59)</summary>
 
-- [Lifecycle and template](Design-guide)
-- [Index of finished documents](Design-documents)
-- 2026-12-01 [All documentation in the wiki, the repository as its source](2026-12-01-docs-in-the-wiki)
-- 2026-12-01 [Finished history to the wiki](2026-12-01-wiki-history)
-- 2026-12-01 [Relinked code comments follow the formatter](2026-12-01-wiki-relink-format)
-- 2026-11-30 [Refactor program, base step 1: the math sweep](2026-11-30-math-sweep)
-- 2026-11-30 [Windows in the required CI, with GCC and Clang](2026-11-30-windows-ci)
-- 2026-11-29 [i4sim hotspot 18: stall progress, and the movers only at an onset](2026-11-29-stall-progress)
-- 2026-11-28 [Engine hotspots of a long i4sim run](2026-11-28-i4sim-engine-hotspots)
-- 2026-11-28 [i4sim hotspot 12: body validation and small grids](2026-11-28-i4sim-hotspot-12)
-- 2026-11-28 [i4sim hotspot 16: valid bodies for the stall detector](2026-11-28-stall-valid-bodies)
-- 2026-11-28 [i4sim hotspot 14: valid bodies and steering diagnostics on demand](2026-11-28-valid-bodies)
-- 2026-11-26 [CI image measured: a shorter mirror budget instead](2026-11-26-ci-image-measurement)
-- 2026-11-26 [Frame read-back on Runtime](2026-11-26-frame-read-back)
-- 2026-11-26 [Headless timing outside `runtime/`](2026-11-26-headless-timing)
-- 2026-11-26 [Shared predictive passing](2026-11-26-shared-passing)
-- 2026-11-24 [Codex session settings](2026-11-24-codex-session-settings)
-- 2026-11-24 [Engine hotspots](2026-11-24-engine-hotspots)
-- 2026-11-24 [Lab previews in the launcher](2026-11-24-launcher-images)
-- 2026-11-24 [Raster route target](2026-11-24-raster-route-target)
-- 2026-11-24 [Review access and merges by the author](2026-11-24-review-access-and-agent-merges)
-- 2026-11-24 [Vec2 equality in place of component comparisons](2026-11-24-vec2-component-comparisons)
-- 2026-11-23 [Automatic Lab pointer pull request](2026-11-23-automatic-lab-pointer)
-- 2026-11-23 [CI Linux matrix](2026-11-23-ci-linux-matrix)
-- 2026-11-23 [CI mirror time budget and the remaining time limits](2026-11-23-ci-mirror-time-budget)
-- 2026-11-23 [CI fails fast on a stalled install](2026-11-23-ci-stalled-install)
-- 2026-11-23 [Copies check](2026-11-23-copies-check)
-- 2026-11-23 [Docs-only pull requests, one design document, and less to read](2026-11-23-docs-only-pull-requests)
-- 2026-11-23 [Roadmap: the shared UI in GIFs, images in the launcher menu and a leaner cycle](2026-11-23-roadmap-media-labs-cycle)
-- 2026-11-22 [Agent inspector overlay](2026-11-22-agent-inspector-overlay)
-- 2026-11-22 [Every copy of a changed rule](2026-11-22-copies-rule)
-- 2026-11-22 [Graphics tests in CI](2026-11-22-graphics-tests-in-ci)
-- 2026-11-22 [Linux beyond Arch](2026-11-22-linux-beyond-arch)
-- 2026-11-22 [Pointer-only pull requests](2026-11-22-pointer-only-prs)
-- 2026-11-22 [Review depth by the kind of change](2026-11-22-pr-review-levels)
-- 2026-11-22 [Review loop and merges by agents](2026-11-22-pr-review-loop)
-- 2026-11-22 [Pull request review skill and review lessons](2026-11-22-pr-review-skill)
-- 2026-11-22 [Roadmap decisions of 2026-11-22](2026-11-22-roadmap-decisions)
-- 2026-11-22 [Skill READMEs](2026-11-22-skill-readmes)
-- 2026-11-21 [CI falls back to current Arch packages](2026-11-21-ci-mirror-fallback)
-- 2026-11-21 [Contact response tests](2026-11-21-contact-response-tests)
-- 2026-11-21 [Roadmap as a backlog](2026-11-21-roadmap-backlog)
-- 2026-11-21 [Roadmap priorities](2026-11-21-roadmap-priorities)
-- 2026-11-21 [Stacked pull requests](2026-11-21-stacked-pull-requests)
-- 2026-11-21 [Weighted grid search for a cell with a property](2026-11-21-weighted-grid-search)
-- 2026-11-20 [Include layout](2026-11-20-include-layout)
-- 2026-11-20 [Navigation rebuild validates before it changes state](2026-11-20-navigation-rebuild-validation)
-- 2026-11-20 [Local verification runs only graphics](2026-11-20-verify-locally-graphics)
-- 2026-11-19 [Border corner slide](2026-11-19-border-corner-slide)
-- 2026-11-19 [Debug menu steppers](2026-11-19-debug-menu-steppers)
-- 2026-11-19 [Debug workbench: tree menu, restyled overlays, Shift+Ctrl and frame pacing](2026-11-19-debug-workbench)
-- 2026-11-19 [Documentation cleanup](2026-11-19-docs-cleanup)
-- 2026-11-19 [Frame times and interpolation helpers](2026-11-19-frame-times)
-- 2026-11-19 [README icon](2026-11-19-readme-icon)
-- 2026-11-19 [Static window titles](2026-11-19-static-window-titles)
-- 2026-11-19 [Window icon](2026-11-19-window-icon)
-- 2026-11-18 [Development process and agent rules](2026-11-18-development-process)
-- 2026-11-18 [Settings overlay, glyphs and session navigation](2026-11-18-overlay-glyphs-navigation)
-- 2026-11-18 [Skill documentation](2026-11-18-skill-documentation)
-- 2026-11-18 [Tooling and CI](2026-11-18-tooling-and-ci)
+- [All design documents](Design-documents)
+- [December 2026](Design-2026-12) (4)
+- [November 2026](Design-2026-11) (55)
 
 </details>
 

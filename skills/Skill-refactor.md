@@ -34,4 +34,4 @@ Use `feature` when changing the public navigation API, an i4sim blueprint format
 
 ## Related skills
 
-[Feature](Skill-feature) can schedule a refactor in a design document. [Verify](Skill-verify) checks each step against the existing behavior.
+[Feature](Skill-feature) can schedule a refactor in a pull request's plan. [Verify](Skill-verify) checks each step against the existing behavior.

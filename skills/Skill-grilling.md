@@ -30,8 +30,8 @@ Use a repository lookup for a factual question such as which target owns the lau
 
 1. The agent checks the repository first and lists the assumptions it could resolve, with sources you can correct.
 2. Each form asks about decisions whose prerequisites are settled. It explains the cost of each option and uses your answers to choose the next round. Reversible details get recommendations.
-3. The agreed choices go into the design document, or for a docs-only change into the pull request description, kept in a scratch plan until either exists. You confirm the shared understanding before implementation.
+3. The agreed choices go into the plan in the pull request description, kept in a scratch plan until the pull request exists. You confirm the shared understanding before implementation.
 
 ## Related skills
 
-[Feature](Skill-feature) uses this skill during design. [Roadmap](Skill-roadmap) can call it to shape an idea and can hold deferred work. A lasting architectural trade-off can lead to an [ADR](Skill-adr).
+[Feature](Skill-feature) uses this skill during design. [Roadmap](Skill-roadmap) can call it to shape an idea and can hold deferred work as issues. A lasting architectural trade-off can lead to an [ADR](Skill-adr).

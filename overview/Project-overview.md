@@ -98,9 +98,9 @@ Kinetra-Lab includes Kinetra as a Git submodule at `external/Kinetra` and record
 
 ## Documentation
 
-Read all of it in the [wiki](https://github.com/SMB-M87/Kinetra/wiki): every guide, module README, decision, skill and the roadmap, by section in its sidebar. The pages are published from this repository after each merge to `main`, so a change to them goes through a pull request here. Start with the [documentation index](Home) and the [architecture](Architecture); each [module guide](#modules) explains its own code.
+Read all of it in the [wiki](https://github.com/SMB-M87/Kinetra/wiki): every guide, module README, decision and skill, and a design page for every merged pull request, by section in its sidebar. Planned work is in the [issues](https://github.com/SMB-M87/Kinetra/issues). The pages are published from this repository after each merge to `main`, so a change to them goes through a pull request here. Start with the [documentation index](Home) and the [architecture](Architecture); each [module guide](#modules) explains its own code.
 
-Contributors follow the [development workflow](Workflow): the implementing session plans the affected scenarios, adds and verifies regression tests, and reviews the final diff. Code changes have a [design document](Design-guide). Each change is verified at the [level its impact requires](Testing#verification-levels). The [agent guide](Agent-guide) records the rules for agents and developers; [conventions](Conventions) and the [documentation guide](Documentation) give the details.
+Contributors follow the [development workflow](Workflow): the implementing session plans the affected scenarios, adds and verifies regression tests, and reviews the final diff. A change with a design choice starts with a plan in its pull request ([template](Workflow#the-pull-request-description)). Each change is verified at the [level its impact requires](Testing#verification-levels). The [agent guide](Agent-guide) records the rules for agents and developers; [conventions](Conventions) and the [documentation guide](Documentation) give the details.
 
 ## Platform support
 
