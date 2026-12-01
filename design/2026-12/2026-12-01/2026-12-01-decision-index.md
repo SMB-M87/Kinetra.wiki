@@ -1,0 +1,44 @@
+# Architecture decisions 0001 to 0020
+
+*Moved from [`docs/wiki/2026-12-01-decision-index.md`](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/wiki/2026-12-01-decision-index.md) at commit 47087e7.*
+
+The architecture decision records (ADRs) that Kinetra kept in `docs/decisions/` until 2026-12-01. They preserve the context and trade-offs behind its boundaries: what was decided, which alternatives were rejected and why. Since 2026-12 a decision is recorded in the *Decisions* of its pull request, whose description becomes a design document in this wiki, and a rule that keeps holding is written into the current documentation: the [architecture](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/architecture.md), the [conventions](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/conventions.md) and the [engine contracts](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/README.md#engine-contracts).
+
+## Table of contents
+
+- [Decision index](#decision-index)
+- [Reading](#reading)
+
+[Project overview](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/README.md) · [Documentation index](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/README.md)
+
+## Decision index
+
+| ADR | Decision | Status |
+| --- | --- | --- |
+| [0001](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0001-independent-2d-foundation) | Independent 2D engine and simulation modules | Historical; the repository boundary is now [0009](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0009-core-and-lab); the platform line amended by [0020](https://github.com/SMB-M87/Kinetra/wiki/2026-11-30-decision-0020-windows-supported-with-gcc-and-clang) |
+| [0002](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0002-camera-driven-terrain) | Seeded procedural terrain residency | Historical; the terrain is application code in Kinetra-Lab ([0009](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0009-core-and-lab)) |
+| [0003](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0003-sandbox-navigation-and-population) | Sandbox routes and player-active procedural agents | Historical; planner ownership superseded by [0008](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0008-public-engine-and-consumers) |
+| [0004](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0004-sandbox-application-boundaries) | Separate sandbox session policy from input and rendering | Historical; the sandbox lives in Kinetra-Lab ([0009](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0009-core-and-lab)) |
+| [0005](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0005-sandbox-agent-lifecycle) | Keep sandbox agent lifecycle state together | Historical; the sandbox lives in Kinetra-Lab ([0009](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0009-core-and-lab)) |
+| [0006](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0006-variants-and-dotio-port) | Variants and Dotio boundaries | Historical; session ownership amended by [0008](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0008-public-engine-and-consumers) |
+| [0007](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0007-module-tests-and-streamed-dotio) | Module tests and streamed Dotio world | Historical; Dotio lives in Kinetra-Lab ([0009](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0009-core-and-lab)) |
+| [0008](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0008-public-engine-and-consumers) | Public engine mechanisms and independent consumers | Accepted; repository placement and packaging superseded by [0009](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0009-core-and-lab) |
+| [0009](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0009-core-and-lab) | Separate core library from Lab consumers | Accepted; launcher ownership superseded by [0010](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0010-generic-launcher-in-core); what belongs in the core amended by [0019](https://github.com/SMB-M87/Kinetra/wiki/2026-11-29-decision-0019-mechanisms-without-game-rules) |
+| [0010](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0010-generic-launcher-in-core) | Generic launcher in Kinetra | Accepted; amended by [0014](https://github.com/SMB-M87/Kinetra/wiki/2026-11-18-decision-0014-session-navigation-requests) |
+| [0011](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0011-weighted-navigation-and-priority-steering) | Weighted navigation and priority steering | Accepted |
+| [0012](https://github.com/SMB-M87/Kinetra/wiki/2026-11-18-decision-0012-traffic-admission) | Occupancy-aware traffic admission | Accepted |
+| [0013](https://github.com/SMB-M87/Kinetra/wiki/2026-11-18-decision-0013-settings-overlay-in-kinetra) | Settings overlay in Kinetra, built from application rows | Accepted |
+| [0014](https://github.com/SMB-M87/Kinetra/wiki/2026-11-18-decision-0014-session-navigation-requests) | Session navigation requests and configurable launcher bindings | Accepted; amends [0010](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0010-generic-launcher-in-core) |
+| [0015](https://github.com/SMB-M87/Kinetra/wiki/2026-11-20-decision-0015-include-layout) | Include layout by layer and one directory rule | Accepted |
+| [0016](https://github.com/SMB-M87/Kinetra/wiki/2026-11-26-decision-0016-predictive-passing) | Predictive passing shares geometry | Accepted; plan lifecycle amended by [0017](https://github.com/SMB-M87/Kinetra/wiki/2026-11-27-decision-0017-passing-coordinator) |
+| [0017](https://github.com/SMB-M87/Kinetra/wiki/2026-11-27-decision-0017-passing-coordinator) | A passing coordinator for applications without factory rules | Accepted; amended by [0018](https://github.com/SMB-M87/Kinetra/wiki/2026-11-27-decision-0018-stall-remedies-in-the-engine) |
+| [0018](https://github.com/SMB-M87/Kinetra/wiki/2026-11-27-decision-0018-stall-remedies-in-the-engine) | Stall detection and remedies in the engine, and i4sim on the passing coordinator | Accepted; amends [0017](https://github.com/SMB-M87/Kinetra/wiki/2026-11-27-decision-0017-passing-coordinator) |
+| [0019](https://github.com/SMB-M87/Kinetra/wiki/2026-11-29-decision-0019-mechanisms-without-game-rules) | A mechanism without game rules lives in the engine, also with one consumer | Accepted; amends [0009](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0009-core-and-lab) |
+| [0020](https://github.com/SMB-M87/Kinetra/wiki/2026-11-30-decision-0020-windows-supported-with-gcc-and-clang) | Windows is supported, and required CI builds it with GCC and Clang | Accepted; amends the platform line of [0001](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0001-independent-2d-foundation) |
+
+*Reading the table:* 0001 to 0007 were written while the applications lived in this repository; their application rules now belong to Kinetra-Lab. [0009](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0009-core-and-lab) defines the current boundary between Kinetra and Lab, and [0019](https://github.com/SMB-M87/Kinetra/wiki/2026-11-29-decision-0019-mechanisms-without-game-rules) says which Lab code belongs on Kinetra's side of it.
+
+## Reading
+
+- Read an ADR's status line and the decisions that superseded or amended it before relying on it. The statuses are those of 2026-12-01; later decisions are in the design documents.
+- The rules from these ADRs that still held on 2026-12-01 are in the current documentation: which code belongs in the engine and which in an application ([0019](https://github.com/SMB-M87/Kinetra/wiki/2026-11-29-decision-0019-mechanisms-without-game-rules), [0015](https://github.com/SMB-M87/Kinetra/wiki/2026-11-20-decision-0015-include-layout)) in the [conventions](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/conventions.md#engine-or-application), what Kinetra and Kinetra-Lab own ([0009](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0009-core-and-lab), [0010](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0010-generic-launcher-in-core)) in the [architecture](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/architecture.md#system-context), the supported platforms ([0020](https://github.com/SMB-M87/Kinetra/wiki/2026-11-30-decision-0020-windows-supported-with-gcc-and-clang)) in [development](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/development.md#dependencies-and-options), and the engine mechanisms (0011 to 0018) in the engine contracts.

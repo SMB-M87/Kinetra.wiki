@@ -1,7 +1,6 @@
-<!-- wiki_publish: docs/decisions/0012-traffic-admission.md -->
 # 0012: Occupancy-aware traffic admission
 
-*Published from [`docs/decisions/0012-traffic-admission.md`](https://github.com/SMB-M87/Kinetra/blob/main/docs/decisions/0012-traffic-admission.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Moved from [`docs/wiki/2026-11-18-decision-0012-traffic-admission.md`](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/wiki/2026-11-18-decision-0012-traffic-admission.md) at commit 47087e7.*
 
 Status: accepted. Zone geometry and traffic policy remain application-owned.
 
@@ -11,7 +10,7 @@ Status: accepted. Zone geometry and traffic policy remain application-owned.
 - [Decision](#decision)
 - [Consequences](#consequences)
 
-[Directory guide](Decisions) · [Project overview](Project-overview) · [Documentation index](Home)
+[Directory guide](https://github.com/SMB-M87/Kinetra/wiki/2026-12-01-decision-index) · [Project overview](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/README.md) · [Documentation index](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/README.md)
 
 ## Context
 
@@ -42,4 +41,4 @@ arms. More complex intersections, exit clearance/reservations, stalled owners an
 cycles require additional application policy. FIFO progress assumes each admitted
 agent eventually clears the zone. Tests cover state transitions and the external
 consumer links the public API. The authoritative contract is
-[navigation and traffic admission](Engine-navigation#traffic-admission).
+[navigation and traffic admission](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/engine/navigation.md#traffic-admission).

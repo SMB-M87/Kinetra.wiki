@@ -1,9 +1,8 @@
-<!-- wiki_publish: docs/decisions/0001-independent-2d-foundation.md -->
 # Independent 2D engine and simulation modules
 
-*Published from [`docs/decisions/0001-independent-2d-foundation.md`](https://github.com/SMB-M87/Kinetra/blob/main/docs/decisions/0001-independent-2d-foundation.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Moved from [`docs/wiki/2026-11-15-decision-0001-independent-2d-foundation.md`](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/wiki/2026-11-15-decision-0001-independent-2d-foundation.md) at commit 47087e7.*
 
-Historical decision. The current repository boundary is defined by [0009](Decisions-0009-core-and-lab); application sources, tests and behavior guides now belong to Kinetra-Lab. The platform line is amended by [0020](Decisions-0020-windows-supported-with-gcc-and-clang): Windows is supported.
+Historical decision. The current repository boundary is defined by [0009](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0009-core-and-lab); application sources, tests and behavior guides now belong to Kinetra-Lab. The platform line is amended by [0020](https://github.com/SMB-M87/Kinetra/wiki/2026-11-30-decision-0020-windows-supported-with-gcc-and-clang): Windows is supported.
 
 
 ## Table of contents
@@ -12,7 +11,7 @@ Historical decision. The current repository boundary is defined by [0009](Decisi
 - [Decision](#decision)
 - [Consequences](#consequences)
 
-[Directory guide](Decisions) · [Project overview](Project-overview) · [Documentation index](Home)
+[Directory guide](https://github.com/SMB-M87/Kinetra/wiki/2026-12-01-decision-index) · [Project overview](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/README.md) · [Documentation index](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/README.md)
 
 ## Context
 

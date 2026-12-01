@@ -1,9 +1,8 @@
-<!-- wiki_publish: docs/decisions/0008-public-engine-and-consumers.md -->
 # 0008: Public engine mechanisms and independent consumers
 
-*Published from [`docs/decisions/0008-public-engine-and-consumers.md`](https://github.com/SMB-M87/Kinetra/blob/main/docs/decisions/0008-public-engine-and-consumers.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Moved from [`docs/wiki/2026-11-15-decision-0008-public-engine-and-consumers.md`](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/wiki/2026-11-15-decision-0008-public-engine-and-consumers.md) at commit 47087e7.*
 
-Historical decision. The current repository boundary is defined by [0009](Decisions-0009-core-and-lab); application sources, tests and behavior guides now belong to Kinetra-Lab.
+Historical decision. The current repository boundary is defined by [0009](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0009-core-and-lab); application sources, tests and behavior guides now belong to Kinetra-Lab.
 
 
 ## Table of contents
@@ -13,13 +12,13 @@ Historical decision. The current repository boundary is defined by [0009](Decisi
 - [Alternatives and consequences](#alternatives-and-consequences)
 - [Verification](#verification)
 
-[Directory guide](Decisions) · [Project overview](Project-overview) · [Documentation index](Home)
+[Directory guide](https://github.com/SMB-M87/Kinetra/wiki/2026-12-01-decision-index) · [Project overview](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/README.md) · [Documentation index](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/README.md)
 
 ## Status and context
 
-Repository placement and package support superseded by [0009](Decisions-0009-core-and-lab). Historical decision follows.
+Repository placement and package support superseded by [0009](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0009-core-and-lab). Historical decision follows.
 
-Accepted. Supersedes the application ownership of generic navigation in [0003](Decisions-0003-sandbox-navigation-and-population) and amends session ownership in [0006](Decisions-0006-variants-and-dotio-port). Gameplay policies in those decisions remain application-owned.
+Accepted. Supersedes the application ownership of generic navigation in [0003](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0003-sandbox-navigation-and-population) and amends session ownership in [0006](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0006-variants-and-dotio-port). Gameplay policies in those decisions remain application-owned.
 
 The checkout already had independent Simulation and Runtime targets. Demo still owned reusable geometric A*/route following; the launcher hardcoded application sessions and menu behavior. Runtime could only be enabled together with bundled applications. Documentation repeated build, controls and architecture across several entry points.
 
@@ -41,6 +40,6 @@ Dotio remains in-tree, but a test copies it outside the engine source tree and b
 
 ## Verification
 
-Existing application/physics/rendering regressions remain. New public navigation/math, generic launcher transition/failure and external-consumer tests cover the new boundaries. [Development](Development) owns reproducible commands and environment limitations. [Architecture](Architecture) owns the current dependency/ownership views.
+Existing application/physics/rendering regressions remain. New public navigation/math, generic launcher transition/failure and external-consumer tests cover the new boundaries. [Development](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/development.md) owns reproducible commands and environment limitations. [Architecture](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/architecture.md) owns the current dependency/ownership views.
 
 Unused legacy Angle, Vec3 and Rect definitions were removed after checking all callers; live pixel/grid compatibility types remain application-local.

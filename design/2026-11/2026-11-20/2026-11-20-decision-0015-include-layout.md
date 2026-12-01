@@ -1,7 +1,6 @@
-<!-- wiki_publish: docs/decisions/0015-include-layout.md -->
 # 0015: Include layout by layer
 
-*Published from [`docs/decisions/0015-include-layout.md`](https://github.com/SMB-M87/Kinetra/blob/main/docs/decisions/0015-include-layout.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Moved from [`docs/wiki/2026-11-20-decision-0015-include-layout.md`](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/wiki/2026-11-20-decision-0015-include-layout.md) at commit 47087e7.*
 
 Status: accepted. Public headers live in `include/kinetra/simulation/`, `include/kinetra/view/` and `include/kinetra/runtime/`; Kinetra and Kinetra-Lab share one directory rule.
 
@@ -11,7 +10,7 @@ Status: accepted. Public headers live in `include/kinetra/simulation/`, `include
 - [Decision](#decision)
 - [Consequences](#consequences)
 
-[Directory guide](Decisions) · [Project overview](Project-overview) · [Documentation index](Home)
+[Directory guide](https://github.com/SMB-M87/Kinetra/wiki/2026-12-01-decision-index) · [Project overview](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/README.md) · [Documentation index](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/README.md)
 
 ## Context
 
@@ -21,7 +20,7 @@ All 21 public headers sat in `include/kinetra/`. The layer rule (logic depends o
 
 - Group the public headers by layer: `simulation/` (`Kinetra::Simulation`), `view/` (header-only camera, menu-row and input types usable headless) and `runtime/` (`Kinetra::Runtime` and `Kinetra::Launcher`). `src/engine/` becomes `src/runtime/`.
 - Move `Key`, `Input` and `Color` from `engine.h` to `view/input.h`.
-- Write one [directory rule](Conventions#directory-layout) for both repositories: one `include/<name>/` and one `src/` per module, topic folders for every header that is not an entry of the module, internal headers in `detail/`, test helpers in `tests/include/<name>/testing/`.
+- Write one [directory rule](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/conventions.md#directory-layout) for both repositories: one `include/<name>/` and one `src/` per module, topic folders for every header that is not an entry of the module, internal headers in `detail/`, test helpers in `tests/include/<name>/testing/`.
 - Break the old paths once, without forwarding headers.
 
 Rejected alternatives:

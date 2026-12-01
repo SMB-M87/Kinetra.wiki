@@ -15,7 +15,7 @@ Where each question about Kinetra is answered. Module guides explain the code th
 
 [Project overview](Project-overview)
 
-Directory guides: [decisions](Decisions), [media](Media).
+Directory guide: [media](Media).
 
 ## Modules
 
@@ -62,4 +62,4 @@ Application behavior, concrete launcher registration and application tests are d
 
 ## Decisions
 
-Why a boundary exists is recorded in an ADR. The [decision index](Decisions#decision-index) lists every ADR with its status and the decisions that superseded or amended it.
+A rule that holds is in the current documentation: the [architecture](Architecture), the [conventions](Conventions) and the engine contracts. Why it was chosen is in the *Decisions* of the pull request that chose it, which becomes a design document in the [wiki](https://github.com/SMB-M87/Kinetra/wiki/Design-documents) after the merge. The architecture decision records (ADRs) written until 2026-12 are design documents there too ([index](https://github.com/SMB-M87/Kinetra/wiki/2026-12-01-decision-index)).

@@ -6,6 +6,7 @@
 ## [2026-11-29](Design-2026-11-29)
 
 - [i4sim hotspot 18: stall progress, and the movers only at an onset](2026-11-29-stall-progress) · implemented
+- [0019: A mechanism without game rules lives in the engine, also with one consumer](2026-11-29-decision-0019-mechanisms-without-game-rules) · accepted
 
 ## [2026-11-28](Design-2026-11-28)
 
@@ -14,11 +15,17 @@
 - [i4sim hotspot 12: body validation and small grids](2026-11-28-i4sim-hotspot-12) · implemented
 - [Engine hotspots of a long i4sim run](2026-11-28-i4sim-engine-hotspots) · implemented
 
+## [2026-11-27](Design-2026-11-27)
+
+- [0018: Stall detection and remedies in the engine, and i4sim on the passing coordinator](2026-11-27-decision-0018-stall-remedies-in-the-engine) · accepted
+- [0017: A passing coordinator for applications without factory rules](2026-11-27-decision-0017-passing-coordinator) · accepted
+
 ## [2026-11-26](Design-2026-11-26)
 
 - [Shared predictive passing](2026-11-26-shared-passing) · implemented
 - [Headless timing outside `runtime/`](2026-11-26-headless-timing) · implemented
 - [Frame read-back on Runtime](2026-11-26-frame-read-back) · implemented
+- [0016: Predictive passing shares geometry](2026-11-26-decision-0016-predictive-passing) · accepted
 - [CI image measured: a shorter mirror budget instead](2026-11-26-ci-image-measurement) · implemented
 
 ## [2026-11-24](Design-2026-11-24)

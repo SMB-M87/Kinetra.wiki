@@ -1,9 +1,8 @@
-<!-- wiki_publish: docs/decisions/0004-sandbox-application-boundaries.md -->
 # 0004: Separate sandbox session policy from input and rendering
 
-*Published from [`docs/decisions/0004-sandbox-application-boundaries.md`](https://github.com/SMB-M87/Kinetra/blob/main/docs/decisions/0004-sandbox-application-boundaries.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Moved from [`docs/wiki/2026-11-15-decision-0004-sandbox-application-boundaries.md`](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/wiki/2026-11-15-decision-0004-sandbox-application-boundaries.md) at commit 47087e7.*
 
-Historical decision. The current repository boundary is defined by [0009](Decisions-0009-core-and-lab); application sources, tests and behavior guides now belong to Kinetra-Lab.
+Historical decision. The current repository boundary is defined by [0009](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0009-core-and-lab); application sources, tests and behavior guides now belong to Kinetra-Lab.
 
 
 ## Table of contents
@@ -13,7 +12,7 @@ Historical decision. The current repository boundary is defined by [0009](Decisi
 - [Alternatives and consequences](#alternatives-and-consequences)
 - [Verification](#verification)
 
-[Directory guide](Decisions) · [Project overview](Project-overview) · [Documentation index](Home)
+[Directory guide](https://github.com/SMB-M87/Kinetra/wiki/2026-12-01-decision-index) · [Project overview](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/README.md) · [Documentation index](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/README.md)
 
 ## Context
 
@@ -43,4 +42,4 @@ No public simulation/runtime API, input binding, CLI option, world format or per
 
 ## Verification
 
-[Application tests](https://github.com/SMB-M87/Kinetra-Lab/blob/main/launcher/demo/tests/sandbox_application_tests.cpp) exercise pause/resume, camera/pointer ordering, failed actions, reset, presentation settings and player intent without a window. Existing [terrain tests](https://github.com/SMB-M87/Kinetra-Lab/blob/main/launcher/demo/tests/terrain_tests.cpp) continue to cover scene rules. [Runtime tests](https://github.com/SMB-M87/Kinetra-Lab/blob/main/launcher/tests/runtime_tests.cpp) cover input adaptation, click modifier precedence and complete renderer initialization/drawing alongside graphics and overlay checks. Run both headless and graphics CTest suites and the bounded sandbox smoke run described in the [README](Development#checks).
+[Application tests](https://github.com/SMB-M87/Kinetra-Lab/blob/main/launcher/demo/tests/sandbox_application_tests.cpp) exercise pause/resume, camera/pointer ordering, failed actions, reset, presentation settings and player intent without a window. Existing [terrain tests](https://github.com/SMB-M87/Kinetra-Lab/blob/main/launcher/demo/tests/terrain_tests.cpp) continue to cover scene rules. [Runtime tests](https://github.com/SMB-M87/Kinetra-Lab/blob/main/launcher/tests/runtime_tests.cpp) cover input adaptation, click modifier precedence and complete renderer initialization/drawing alongside graphics and overlay checks. Run both headless and graphics CTest suites and the bounded sandbox smoke run described in the [README](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/development.md#checks).

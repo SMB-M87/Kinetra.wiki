@@ -24,7 +24,6 @@ Choose a skill below to see example requests and expected results. Each guide li
 | [verify](Skill-verify) | Choose checks by impact and confirm pull request CI for full verification | After changes, before committing |
 | [doc-module](Skill-doc-module) | Write a module README and `///` header summaries | On request, or from `feature` |
 | [refactor](Skill-refactor) | Behavior-preserving restructuring in tested steps | On request, or scheduled by a pull request's plan |
-| [adr](Skill-adr) | Record an architecture decision | When a decision qualifies |
 | [pr-feedback](Skill-pr-feedback) | Process feedback already posted on GitHub | In the author’s session once there is feedback to handle |
 | [pr-review](Skill-pr-review) | Check an open pull request or stack independently; holds the [review checklist](Skill-pr-review-checklist) that `feature` reads too | On the user’s request |
 | [roadmap](Skill-roadmap) | Keep the backlog in GitHub issues: ideas from a brainstorm, issues to pick up, issues closed on merge | On request (`/roadmap`, a brainstorm), or from `feature` and `grilling` |
@@ -36,7 +35,6 @@ The user's global skill set (book references such as refactoring, clean architec
 ```mermaid
 flowchart LR
     F[feature] --> G[grilling]
-    F --> A[adr]
     F --> R[refactor]
     F --> V[verify]
     F --> D[doc-module]

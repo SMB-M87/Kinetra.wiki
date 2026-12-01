@@ -35,4 +35,4 @@ Use `roadmap` to save an idea for later. For an existing branch that only needs 
 
 ## Related skills
 
-[Roadmap](Skill-roadmap) keeps the issues that supply agreed work. [Grilling](Skill-grilling) settles open choices and [adr](Skill-adr) records lasting decisions. [Verify](Skill-verify) checks the diff. [pr-review](Skill-pr-review) provides an independent review on request, and [pr-feedback](Skill-pr-feedback) handles feedback already posted on GitHub.
+[Roadmap](Skill-roadmap) keeps the issues that supply agreed work. [Grilling](Skill-grilling) settles open choices; the plan in the pull request records them. [Verify](Skill-verify) checks the diff. [pr-review](Skill-pr-review) provides an independent review on request, and [pr-feedback](Skill-pr-feedback) handles feedback already posted on GitHub.

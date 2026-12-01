@@ -1,9 +1,8 @@
-<!-- wiki_publish: docs/decisions/0007-module-tests-and-streamed-dotio.md -->
 # Module tests and streamed Dotio world
 
-*Published from [`docs/decisions/0007-module-tests-and-streamed-dotio.md`](https://github.com/SMB-M87/Kinetra/blob/main/docs/decisions/0007-module-tests-and-streamed-dotio.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Moved from [`docs/wiki/2026-11-15-decision-0007-module-tests-and-streamed-dotio.md`](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/wiki/2026-11-15-decision-0007-module-tests-and-streamed-dotio.md) at commit 47087e7.*
 
-Historical decision. The current repository boundary is defined by [0009](Decisions-0009-core-and-lab); application sources, tests and behavior guides now belong to Kinetra-Lab.
+Historical decision. The current repository boundary is defined by [0009](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0009-core-and-lab); application sources, tests and behavior guides now belong to Kinetra-Lab.
 
 
 ## Table of contents
@@ -12,7 +11,7 @@ Historical decision. The current repository boundary is defined by [0009](Decisi
 - [Decision](#decision)
 - [Consequences](#consequences)
 
-[Directory guide](Decisions) · [Project overview](Project-overview) · [Documentation index](Home)
+[Directory guide](https://github.com/SMB-M87/Kinetra/wiki/2026-12-01-decision-index) · [Project overview](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/README.md) · [Documentation index](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/README.md)
 
 ## Context
 

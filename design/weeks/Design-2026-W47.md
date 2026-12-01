@@ -30,6 +30,7 @@
 - [Local verification runs only graphics](2026-11-20-verify-locally-graphics) · implemented
 - [Navigation rebuild validates before it changes state](2026-11-20-navigation-rebuild-validation) · implemented
 - [Include layout](2026-11-20-include-layout) · implemented
+- [0015: Include layout by layer](2026-11-20-decision-0015-include-layout) · accepted
 
 ## [2026-11-19](Design-2026-11-19)
 
@@ -48,3 +49,6 @@
 - [Skill documentation](2026-11-18-skill-documentation) · implemented
 - [Settings overlay, glyphs and session navigation](2026-11-18-overlay-glyphs-navigation) · implemented
 - [Development process and agent rules](2026-11-18-development-process) · implemented
+- [0014: Session navigation requests](2026-11-18-decision-0014-session-navigation-requests) · accepted
+- [0013: Settings overlay in Kinetra](2026-11-18-decision-0013-settings-overlay-in-kinetra) · accepted
+- [0012: Occupancy-aware traffic admission](2026-11-18-decision-0012-traffic-admission) · accepted

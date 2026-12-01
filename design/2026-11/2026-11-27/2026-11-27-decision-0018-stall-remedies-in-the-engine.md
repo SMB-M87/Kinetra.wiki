@@ -1,9 +1,8 @@
-<!-- wiki_publish: docs/decisions/0018-stall-remedies-in-the-engine.md -->
 # 0018: Stall detection and remedies in the engine, and i4sim on the passing coordinator
 
-*Published from [`docs/decisions/0018-stall-remedies-in-the-engine.md`](https://github.com/SMB-M87/Kinetra/blob/main/docs/decisions/0018-stall-remedies-in-the-engine.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Moved from [`docs/wiki/2026-11-27-decision-0018-stall-remedies-in-the-engine.md`](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/wiki/2026-11-27-decision-0018-stall-remedies-in-the-engine.md) at commit 47087e7.*
 
-Status: accepted. Amends [0017](Decisions-0017-passing-coordinator): i4sim runs its passing on `PassingCoordinator`, and stall detection, a right-of-way fallback and making way become engine mechanisms beside it.
+Status: accepted. Amends [0017](https://github.com/SMB-M87/Kinetra/wiki/2026-11-27-decision-0017-passing-coordinator): i4sim runs its passing on `PassingCoordinator`, and stall detection, a right-of-way fallback and making way become engine mechanisms beside it.
 
 ## Table of contents
 
@@ -11,11 +10,11 @@ Status: accepted. Amends [0017](Decisions-0017-passing-coordinator): i4sim runs 
 - [Decision](#decision)
 - [Consequences](#consequences)
 
-[Directory guide](Decisions) · [Project overview](Project-overview) · [Documentation index](Home)
+[Directory guide](https://github.com/SMB-M87/Kinetra/wiki/2026-12-01-decision-index) · [Project overview](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/README.md) · [Documentation index](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/README.md)
 
 ## Context
 
-[ADR 0017](Decisions-0017-passing-coordinator) moved the passing lifecycle into the engine for Demo and Dotio, and left two questions open:
+[ADR 0017](https://github.com/SMB-M87/Kinetra/wiki/2026-11-27-decision-0017-passing-coordinator) moved the passing lifecycle into the engine for Demo and Dotio, and left two questions open:
 
 - whether i4sim, with its own factory coordinator, moves onto it;
 - whether making way and a temporary motion fallback belong in it.

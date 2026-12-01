@@ -1,9 +1,8 @@
-<!-- wiki_publish: docs/decisions/0020-windows-supported-with-gcc-and-clang.md -->
 # 0020: Windows is supported, and required CI builds it with GCC and Clang
 
-*Published from [`docs/decisions/0020-windows-supported-with-gcc-and-clang.md`](https://github.com/SMB-M87/Kinetra/blob/main/docs/decisions/0020-windows-supported-with-gcc-and-clang.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Moved from [`docs/wiki/2026-11-30-decision-0020-windows-supported-with-gcc-and-clang.md`](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/wiki/2026-11-30-decision-0020-windows-supported-with-gcc-and-clang.md) at commit 47087e7.*
 
-Status: accepted. Amends the platform line of [0001](Decisions-0001-independent-2d-foundation): which platforms and compilers Kinetra and Kinetra-Lab support, and what proves it.
+Status: accepted. Amends the platform line of [0001](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0001-independent-2d-foundation): which platforms and compilers Kinetra and Kinetra-Lab support, and what proves it.
 
 ## Table of contents
 
@@ -11,11 +10,11 @@ Status: accepted. Amends the platform line of [0001](Decisions-0001-independent-
 - [Decision](#decision)
 - [Consequences](#consequences)
 
-[Directory guide](Decisions) · [Project overview](Project-overview) · [Documentation index](Home)
+[Directory guide](https://github.com/SMB-M87/Kinetra/wiki/2026-12-01-decision-index) · [Project overview](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/README.md) · [Documentation index](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/README.md)
 
 ## Context
 
-[ADR 0001](Decisions-0001-independent-2d-foundation) named Linux the supported platform and claimed no Windows support. Kinetra-Lab has since shipped a Windows zip and run a native Windows job in CI, but that job did not count for the required status `checks`, and Kinetra's own suites never ran on Windows. Measured on 2026-11-30 over Kinetra-Lab's last 300 CI runs, the Windows job failed three times, each for a real fault Linux did not show, and once a merge went ahead with it red ([design](https://github.com/SMB-M87/Kinetra/wiki/2026-11-30-windows-ci#problem)). The development guide promised "GCC or Clang", but no CI job compiled with Clang.
+[ADR 0001](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0001-independent-2d-foundation) named Linux the supported platform and claimed no Windows support. Kinetra-Lab has since shipped a Windows zip and run a native Windows job in CI, but that job did not count for the required status `checks`, and Kinetra's own suites never ran on Windows. Measured on 2026-11-30 over Kinetra-Lab's last 300 CI runs, the Windows job failed three times, each for a real fault Linux did not show, and once a merge went ahead with it red ([design](https://github.com/SMB-M87/Kinetra/wiki/2026-11-30-windows-ci#problem)). The development guide promised "GCC or Clang", but no CI job compiled with Clang.
 
 When the Windows jobs first ran as required, they found more: Clang rejected three test checks that GCC accepted, Clang's `-Wconversion` reported 79 sign conversions in the engine and 69 in Kinetra-Lab that GCC's does not, and sdl2-compat on Windows crashed on a pushed text event.
 

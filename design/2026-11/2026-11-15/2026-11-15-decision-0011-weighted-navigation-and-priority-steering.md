@@ -1,7 +1,6 @@
-<!-- wiki_publish: docs/decisions/0011-weighted-navigation-and-priority-steering.md -->
 # 0011: Weighted navigation and priority steering
 
-*Published from [`docs/decisions/0011-weighted-navigation-and-priority-steering.md`](https://github.com/SMB-M87/Kinetra/blob/main/docs/decisions/0011-weighted-navigation-and-priority-steering.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Moved from [`docs/wiki/2026-11-15-decision-0011-weighted-navigation-and-priority-steering.md`](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/wiki/2026-11-15-decision-0011-weighted-navigation-and-priority-steering.md) at commit 47087e7.*
 
 Status: accepted. Application policy remains in consumers.
 
@@ -11,7 +10,7 @@ Status: accepted. Application policy remains in consumers.
 - [Decision](#decision)
 - [Consequences](#consequences)
 
-[Directory guide](Decisions) · [Project overview](Project-overview) · [Documentation index](Home)
+[Directory guide](https://github.com/SMB-M87/Kinetra/wiki/2026-12-01-decision-index) · [Project overview](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/README.md) · [Documentation index](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/README.md)
 
 ## Context
 

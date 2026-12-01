@@ -1,9 +1,8 @@
-<!-- wiki_publish: docs/decisions/0005-sandbox-agent-lifecycle.md -->
 # 0005: Keep sandbox agent lifecycle state together
 
-*Published from [`docs/decisions/0005-sandbox-agent-lifecycle.md`](https://github.com/SMB-M87/Kinetra/blob/main/docs/decisions/0005-sandbox-agent-lifecycle.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Moved from [`docs/wiki/2026-11-15-decision-0005-sandbox-agent-lifecycle.md`](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/wiki/2026-11-15-decision-0005-sandbox-agent-lifecycle.md) at commit 47087e7.*
 
-Historical decision. The current repository boundary is defined by [0009](Decisions-0009-core-and-lab); application sources, tests and behavior guides now belong to Kinetra-Lab.
+Historical decision. The current repository boundary is defined by [0009](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0009-core-and-lab); application sources, tests and behavior guides now belong to Kinetra-Lab.
 
 
 ## Table of contents
@@ -13,15 +12,15 @@ Historical decision. The current repository boundary is defined by [0009](Decisi
 - [Alternatives and limits](#alternatives-and-limits)
 - [Verification](#verification)
 
-[Directory guide](Decisions) · [Project overview](Project-overview) · [Documentation index](Home)
+[Directory guide](https://github.com/SMB-M87/Kinetra/wiki/2026-12-01-decision-index) · [Project overview](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/README.md) · [Documentation index](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/README.md)
 
 ## Context and preservation contract
 
-The earlier [application-boundary refactor](Decisions-0004-sandbox-application-boundaries) deliberately retained scene storage. Agent body IDs, homes, goals, routes, visibility and replan timers were stored in six parallel vectors. Spawning had to append to all six, while streaming, update code, rendering and tests shared their index convention. This distributed one lifecycle invariant across callers.
+The earlier [application-boundary refactor](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0004-sandbox-application-boundaries) deliberately retained scene storage. Agent body IDs, homes, goals, routes, visibility and replan timers were stored in six parallel vectors. Spawning had to append to all six, while streaming, update code, rendering and tests shared their index convention. This distributed one lifecycle invariant across callers.
 
 Keep observable behavior: identical seeded spawns and physics body IDs, persistent exploration population, the 1,200-agent cap, camera-based sleeping, two-second replanning, patrol transitions, route display, command results and existing input bindings. No simulation algorithm or public engine API changes are part of this refactor.
 
-The patrol behavior below records the original preservation contract. Free wandering and post-command transitions now follow [decision 0006](Decisions-0006-variants-and-dotio-port); entity ownership remains unchanged.
+The patrol behavior below records the original preservation contract. Free wandering and post-command transitions now follow [decision 0006](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0006-variants-and-dotio-port); entity ownership remains unchanged.
 
 ## Decision
 
@@ -47,4 +46,4 @@ Add lifecycle characterization to [terrain tests](https://github.com/SMB-M87/Kin
 
 A local before/after diagnostic compared complete body fields and agent goals, homes, visibility, route timers and waypoints for seeds 42 and 777, initial populations 0, 12 and 240, five view visits per scenario and five fixed ticks per visit. Its outputs matched exactly on this build environment. This is a refactoring check, not a promise of cross-platform bitwise simulation determinism. Durable semantic regression coverage remains in the test suites.
 
-Run headless and runtime builds, both CTest suites and the bounded graphical sandbox smoke run described in the [README](Development#checks). Update the [architecture diagrams](Architecture) with the agent ownership relationship.
+Run headless and runtime builds, both CTest suites and the bounded graphical sandbox smoke run described in the [README](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/development.md#checks). Update the [architecture diagrams](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/architecture.md) with the agent ownership relationship.

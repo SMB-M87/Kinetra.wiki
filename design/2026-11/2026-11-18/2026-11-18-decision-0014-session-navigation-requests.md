@@ -1,9 +1,8 @@
-<!-- wiki_publish: docs/decisions/0014-session-navigation-requests.md -->
 # 0014: Session navigation requests
 
-*Published from [`docs/decisions/0014-session-navigation-requests.md`](https://github.com/SMB-M87/Kinetra/blob/main/docs/decisions/0014-session-navigation-requests.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Moved from [`docs/wiki/2026-11-18-decision-0014-session-navigation-requests.md`](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/wiki/2026-11-18-decision-0014-session-navigation-requests.md) at commit 47087e7.*
 
-Status: accepted. Amends [0010](Decisions-0010-generic-launcher-in-core): the standard launcher loop honors session requests and configurable bindings.
+Status: accepted. Amends [0010](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0010-generic-launcher-in-core): the standard launcher loop honors session requests and configurable bindings.
 
 ## Table of contents
 
@@ -11,7 +10,7 @@ Status: accepted. Amends [0010](Decisions-0010-generic-launcher-in-core): the st
 - [Decision](#decision)
 - [Consequences](#consequences)
 
-[Directory guide](Decisions) · [Project overview](Project-overview) · [Documentation index](Home)
+[Directory guide](https://github.com/SMB-M87/Kinetra/wiki/2026-12-01-decision-index) · [Project overview](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/README.md) · [Documentation index](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/README.md)
 
 ## Context
 
@@ -39,4 +38,4 @@ Rejected alternatives:
 - **Lab.** Lab can drop its launcher loop, `lab::Session` and i4sim's standalone wrapper. Its standalone LAUNCHER button ends the program, as i4sim's does today.
 - **Behavior fix.** `run_launcher` honors `close_on_escape()`. A session that opts out of Escape no longer loses its window to it.
 - **Tests.** The graphics runtime tests cover both hosts' handling of each request and both bindings. The external consumer links the new `run_launcher` signature.
-- **Docs.** When this is implemented, [runtime](Engine-runtime) and [launcher and overlays](Engine-launcher-overlays) describe the requests, and this ADR's status drops "not yet implemented".
+- **Docs.** When this is implemented, [runtime](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/engine/runtime.md) and [launcher and overlays](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/engine/launcher-overlays.md) describe the requests, and this ADR's status drops "not yet implemented".

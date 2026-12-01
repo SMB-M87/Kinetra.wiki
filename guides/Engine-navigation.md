@@ -99,7 +99,7 @@ entry-to-exit axis. A stationary footprint ahead that overlaps a remaining leg b
 it. Moving neighbors ahead are sampled over the horizon on the reachable path, including braking
 distance. Crossing traffic can require a wait at the braking target. Oncoming traffic
 in that reach blocks the lane. The caller supplies the active neighbors, priority,
-sampling cadence and response. [ADR 0016](Decisions-0016-predictive-passing)
+sampling cadence and response. [ADR 0016](https://github.com/SMB-M87/Kinetra/wiki/2026-11-26-decision-0016-predictive-passing)
 
 The [passing coordinator](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/simulation/passing_coordinator.h) runs
 that geometry as a plan lifecycle for applications that need no factory rules. Each step
@@ -125,7 +125,7 @@ steps and velocities in world units per step; every value is the caller's tuning
 defaults. The caller steers each participant to its target and plans its route again
 after the plan ends. Demo, Dotio and i4sim use it; i4sim maps its factory states to
 `PassingMoverState` and keeps its traffic controls and event log around it.
-[ADR 0017](Decisions-0017-passing-coordinator), [ADR 0018](Decisions-0018-stall-remedies-in-the-engine)
+[ADR 0017](https://github.com/SMB-M87/Kinetra/wiki/2026-11-27-decision-0017-passing-coordinator), [ADR 0018](https://github.com/SMB-M87/Kinetra/wiki/2026-11-27-decision-0018-stall-remedies-in-the-engine)
 
 ## Stall detection
 
@@ -167,7 +167,7 @@ starts, before it changes anything, and checks that the movers match the progres
 fills its movers' bodies and targets this way only in those few steps. A caller that has its
 movers in full passes them as before. The detector changes no
 motion; the remedies decide what to do with an episode
-([ADR 0018](Decisions-0018-stall-remedies-in-the-engine)).
+([ADR 0018](https://github.com/SMB-M87/Kinetra/wiki/2026-11-27-decision-0018-stall-remedies-in-the-engine)).
 `pushing_neighbor()` is the push test on its own (`pushing_neighbors()` for every mover at
 once), `opposing_neighbor()` the head-on test, and `validate()` the input check the detector and
 the right of way share.
@@ -230,7 +230,7 @@ its outcome once, which can be earlier than the actual return.
 The application supplies indices that stay stable across steps, live observations, refuge
 positions, route checks and the commands that apply a route or stop. It decides which neighbors
 can yield and which traffic reservations each route must respect. i4sim keeps products, queue
-positions and parking reservations in the factory ([ADR 0018](Decisions-0018-stall-remedies-in-the-engine)).
+positions and parking reservations in the factory ([ADR 0018](https://github.com/SMB-M87/Kinetra/wiki/2026-11-27-decision-0018-stall-remedies-in-the-engine)).
 
 ## Traffic admission
 
@@ -259,7 +259,7 @@ Applications own zone discovery, safe stopping lines, exit availability, stalled
 occupants, multi-zone dependencies and deadlock recovery. `clear` resets logical
 state when the caller deliberately disables or replaces the policy; it does not
 move bodies. Duplicate IDs throw before changing queue state. See
-[ADR 0012](Decisions-0012-traffic-admission) and the
+[ADR 0012](https://github.com/SMB-M87/Kinetra/wiki/2026-11-18-decision-0012-traffic-admission) and the
 [traffic tests](https://github.com/SMB-M87/Kinetra/blob/main/tests/traffic_tests.cpp).
 
 ## Weighted grids and priority steering
@@ -313,7 +313,7 @@ not an unbounded inverse-square diagnostic force. Arrival can be disabled at int
 
 `tangent_steer` is experimental tangent/spring local steering translated from i4sim. It returns bounded acceleration with explicit speed, force and horizon, and a response time that defaults to one step, as `PrioritySteering::response_time` does; callers keep integration and boundary/contact handling. It is not a collision-free velocity solver.
 
-A passing target can feed any solver through a caller adapter. The solvers keep their own footprint models and diagnostics, so an application can combine overlap correction or border constraints with another controller. See [ADR 0011](Decisions-0011-weighted-navigation-and-priority-steering) and [weighted navigation tests](https://github.com/SMB-M87/Kinetra/blob/main/tests/weighted_navigation_tests.cpp).
+A passing target can feed any solver through a caller adapter. The solvers keep their own footprint models and diagnostics, so an application can combine overlap correction or border constraints with another controller. See [ADR 0011](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0011-weighted-navigation-and-priority-steering) and [weighted navigation tests](https://github.com/SMB-M87/Kinetra/blob/main/tests/weighted_navigation_tests.cpp).
 
 ## Occupancy raster
 

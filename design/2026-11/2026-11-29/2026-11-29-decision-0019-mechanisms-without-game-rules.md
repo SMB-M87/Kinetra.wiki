@@ -1,9 +1,8 @@
-<!-- wiki_publish: docs/decisions/0019-mechanisms-without-game-rules.md -->
 # 0019: A mechanism without game rules lives in the engine, also with one consumer
 
-*Published from [`docs/decisions/0019-mechanisms-without-game-rules.md`](https://github.com/SMB-M87/Kinetra/blob/main/docs/decisions/0019-mechanisms-without-game-rules.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Moved from [`docs/wiki/2026-11-29-decision-0019-mechanisms-without-game-rules.md`](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/wiki/2026-11-29-decision-0019-mechanisms-without-game-rules.md) at commit 47087e7.*
 
-Status: accepted. Sharpens the boundary of [0009](Decisions-0009-core-and-lab): which code of Kinetra-Lab belongs in Kinetra, and what a move may change.
+Status: accepted. Sharpens the boundary of [0009](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0009-core-and-lab): which code of Kinetra-Lab belongs in Kinetra, and what a move may change.
 
 ## Table of contents
 
@@ -11,11 +10,11 @@ Status: accepted. Sharpens the boundary of [0009](Decisions-0009-core-and-lab): 
 - [Decision](#decision)
 - [Consequences](#consequences)
 
-[Directory guide](Decisions) · [Project overview](Project-overview) · [Documentation index](Home)
+[Directory guide](https://github.com/SMB-M87/Kinetra/wiki/2026-12-01-decision-index) · [Project overview](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/README.md) · [Documentation index](https://github.com/SMB-M87/Kinetra/blob/47087e7b60be785d5eb2b5cb407ff207635c8e5f/docs/README.md)
 
 ## Context
 
-[ADR 0009](Decisions-0009-core-and-lab) put the reusable core in Kinetra and the applications in Kinetra-Lab. The rules that followed said that reusable mechanisms belong in Kinetra, and Lab's rule called a mechanism a *candidate* for the engine when two applications need it or it holds no game rules. In practice a mechanism stayed in the application that wrote it until a second application wrote it again.
+[ADR 0009](https://github.com/SMB-M87/Kinetra/wiki/2026-11-15-decision-0009-core-and-lab) put the reusable core in Kinetra and the applications in Kinetra-Lab. The rules that followed said that reusable mechanisms belong in Kinetra, and Lab's rule called a mechanism a *candidate* for the engine when two applications need it or it holds no game rules. In practice a mechanism stayed in the application that wrote it until a second application wrote it again.
 
 A survey of Kinetra-Lab on 2026-11-29 ([design](https://github.com/SMB-M87/Kinetra-Lab/wiki/2026-11-29-code-structure#problem)) found what that practice left behind:
 
