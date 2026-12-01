@@ -7,6 +7,7 @@
 
 - [Relinked code comments follow the formatter](2026-12-01-wiki-relink-format) · implemented
 - [Finished history to the wiki](2026-12-01-wiki-history) · implemented
+- [docs(review): no mathematics in a Lab pull request](2026-12-01-kinetra-136-docs-review-no-mathematics-in-a-lab-pull-request) · [#136](https://github.com/SMB-M87/Kinetra/pull/136)
 - [refactor(runtime): Runtime::Impl into Window, BatchRenderer, FrameReader and FramePacer](2026-12-01-kinetra-135-refactor-runtime-runtime-impl-into-window-batchr) · [#135](https://github.com/SMB-M87/Kinetra/pull/135)
 - [feat(view): LayerSet over an application's debug layers, with its menu rows](2026-12-01-kinetra-134-feat-view-layerset-over-an-application-s-debug-l) · [#134](https://github.com/SMB-M87/Kinetra/pull/134)
 - [feat(simulation): StateMachine with a Memory per state, EventLog and ContactTracker](2026-12-01-kinetra-133-feat-simulation-statemachine-with-a-memory-per-s) · [#133](https://github.com/SMB-M87/Kinetra/pull/133)
