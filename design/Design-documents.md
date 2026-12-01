@@ -1,9 +1,10 @@
 # Design documents
 
-The finished design documents of SMB-M87/Kinetra, newest first, moved here from `docs/design/` by the `wiki-history` workflow once their status was implemented or abandoned. The current ones are in the repository's [design index](https://github.com/SMB-M87/Kinetra/blob/main/docs/design/README.md#index).
+The finished design documents of SMB-M87/Kinetra, newest first, moved here from `docs/design/` by the `wiki-history` workflow once their status was implemented or abandoned. The current ones, the lifecycle and the template are in the [design guide](Design-guide).
 
 | Date | Document | Status |
 | --- | --- | --- |
+| 2026-12-01 | [All documentation in the wiki, the repository as its source](https://github.com/SMB-M87/Kinetra/wiki/2026-12-01-docs-in-the-wiki): every guide, module README, ADR, skill and the roadmap published to the wiki with a folded sidebar; agent rules into `.agents/`; Lab's `build.sh` and media tidied | implemented |
 | 2026-12-01 | [Relinked code comments follow the formatter](https://github.com/SMB-M87/Kinetra/wiki/2026-12-01-wiki-relink-format): after a relink, `wiki_history.sh` and `lab_pointer.sh` format the changed C and C++ files with CI's clang-format, so a wiki URL cannot overflow a comment line | implemented |
 | 2026-12-01 | [Finished history to the wiki](https://github.com/SMB-M87/Kinetra/wiki/2026-12-01-wiki-history): after each merge, the `wiki-history` workflow moves implemented and abandoned design documents and the `docs/wiki/` outbox to the repository's wiki and opens an auto-merge pull request that removes them and points every link at the wiki; `lab_pointer.sh` relinks Lab in the pointer move | implemented |
 | 2026-11-30 | [Refactor program, base step 1: the math sweep](https://github.com/SMB-M87/Kinetra/wiki/2026-11-30-math-sweep): the wrapped angle, a heading's unit vector, polyline and loop length, a box's center, half extents and margin, the Y mirror and `inner_radius` in Kinetra's public API, every lab and Kinetra itself on them with the same bits | implemented |

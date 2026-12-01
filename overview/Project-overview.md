@@ -1,0 +1,113 @@
+<!-- wiki_publish: README.md -->
+*Published from [`README.md`](https://github.com/SMB-M87/Kinetra/blob/main/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+
+<p align="center">
+  <img src="https://github.com/SMB-M87/Kinetra/raw/main/resources/kinetra-icon.png" alt="Kinetra icon" width="128" height="128">
+</p>
+
+# Kinetra
+
+Reusable C++20 2D simulation library with an optional SDL2/OpenGL 3.3 runtime.
+[Kinetra-Lab](https://github.com/SMB-M87/Kinetra-Lab) owns applications, the bundled launcher executable and experiments. Kinetra builds independently of Lab.
+
+## Table of contents
+
+- [Features](#features)
+- [Shared UI](#shared-ui)
+- [Modules](#modules)
+- [Quick start](#quick-start)
+- [Using Kinetra](#using-kinetra)
+- [Working with Kinetra-Lab](#working-with-kinetra-lab)
+- [Documentation](#documentation)
+- [Platform support](#platform-support)
+- [License](#license)
+
+[Documentation index](Home)
+
+Directory guides: [docs](Home), [media](Media), [tests](Tests), [tools](Tools).
+
+## Features
+
+- Headless geometry, collisions, physics, spatial queries, navigation and steering.
+- Optional window, input, camera, colored primitives, RGBA image drawing, bitmap text and direct sessions.
+- Public C++ headers under `include/kinetra/`, grouped by layer in `simulation/`, `view/` and `runtime/`; CMake targets `Kinetra::Simulation`, optional `Kinetra::Runtime` and `Kinetra::Launcher`.
+- Optional reusable launcher menu and session host in `<kinetra/runtime/launcher.h>`; application registration and gameplay remain in Lab.
+
+## Shared UI
+
+Every Kinetra-Lab application runs in the same shell: the launcher menu and session host of `Kinetra::Launcher`, and the runtime's overlays. The applications supply rows, content and actions; Kinetra lays them out, draws them and captures their input ([contracts](Engine-launcher-overlays)). The GIFs show them in Kinetra-Lab's Demo, with the pointer and keys a person would use ([how they are made](Media)).
+
+| Part | In use |
+| --- | --- |
+| **Launcher menu** (`LaunchMenu`, `SessionHost`) | ![The launcher menu with Demo, Dotio and i4sim, then Demo's configuration page with Terrain, Gravity, Maze and Doorway, Doorway starting, the settings panel's Scenarios back on the page with Doorway selected, and Launcher back to the list](https://github.com/SMB-M87/Kinetra/raw/main/docs/media/ui-launcher.gif) |
+| **Settings panel** (`SettingsOverlay`) | ![The settings panel over Demo: Statistics off and on, the help of Sim Controls and Debug Controls, and Resume](https://github.com/SMB-M87/Kinetra/raw/main/docs/media/ui-settings.gif) |
+| **Debug menu** (`DebugMenu`) | ![The debug menu over Demo: UPS and Max Speed stepped up, Avoidance switched to Legacy and back, and the Layers section](https://github.com/SMB-M87/Kinetra/raw/main/docs/media/ui-debug-menu.gif) |
+| **Agent inspector and frame times** (`InspectorView`, `draw_frame_times`) | ![A click on a Demo agent opens the inspector with its check Locked; Frame Times puts the graph below it; another agent is selected, and X closes the inspector](https://github.com/SMB-M87/Kinetra/raw/main/docs/media/ui-inspector.gif) |
+| **Debug layers** | ![Demo's terrain with Velocity, Forces (with its parts Seek, Avoidance and Result), Paths, Collision Shapes and Active Agents each toggled away from its default and back, Home Range on, and the view zooming out](https://github.com/SMB-M87/Kinetra/raw/main/docs/media/ui-debug-layers.gif) |
+
+## Modules
+
+| Module | CMake target | Public headers in `include/kinetra/<layer>/` | Guide |
+| --- | --- | --- | --- |
+| Simulation: geometry, physics, spatial queries, navigation, steering, avoidance, passing, stall detection, right of way and making way, traffic admission, the fixed clock | `Kinetra::Simulation` | `simulation/`: `math.h`, `physics.h`, `spatial_grid.h`, `collision_grid.h`, `navigation.h`, `weighted_grid.h`, `occupancy_raster.h`, `steering.h`, `avoidance.h`, `passing.h`, `passing_coordinator.h`, `stall_detector.h`, `right_of_way.h`, `traffic.h`, `clock.h` | [Simulation](Simulation) |
+| View: camera, input, debug-menu rows and frame statistics, usable headless | header-only, with `Kinetra::Simulation` | `view/`: `camera.h`, `input.h`, `debug_menu.h`, `inspector.h`, `timing.h` | [Runtime and launcher](Runtime) |
+| Runtime: window, drawing, sessions, overlays | `Kinetra::Runtime` (optional) | `runtime/`: `engine.h`, `session.h`, `settings_view.h`, `inspector_view.h`, `error_view.h`, and header-only `bitmap_text.h`, `hud_text.h`, `overlay_style.h`, `debug_view.h`, `help_view.h` | [Runtime and launcher](Runtime) |
+| Launcher: menu, session host and loop | `Kinetra::Launcher` (optional) | `runtime/launcher.h` | [Runtime and launcher](Runtime) |
+| Tests and the external consumer | | | [Core tests](Tests) |
+
+Include headers with their layer, as `<kinetra/simulation/physics.h>`; a headless consumer includes `simulation/` and `view/` only. The rule for both repositories is in [conventions](Conventions#directory-layout). `include/glad/` and `include/KHR/` hold the generated OpenGL loader; they are private to the runtime. The vendored test framework is described in [third_party/doctest](https://github.com/SMB-M87/Kinetra/blob/main/third_party/doctest/README.md).
+
+## Quick start
+
+Requires C++20, CMake 3.16+, a build tool. The default build is headless.
+
+```sh
+cmake --workflow --preset dev        # Debug, runtime, warnings; needs CMake 3.25+, Ninja, ccache
+cmake --workflow --preset headless   # simulation only, no SDL2/OpenGL needed
+```
+
+Without presets: `cmake -S . -B build -DCMAKE_BUILD_TYPE=Release && cmake --build build --parallel && ctest --test-dir build`. Enable `-DKINETRA_BUILD_RUNTIME=ON` for SDL2/OpenGL (development packages required).
+See [development](Development) for all presets, editor setup and graphics verification. Run applications from Kinetra-Lab.
+
+## Using Kinetra
+
+Source integration:
+
+```cmake
+set(BUILD_TESTING OFF CACHE BOOL "" FORCE)
+add_subdirectory(external/Kinetra)
+add_executable(my_simulation main.cpp)
+target_link_libraries(my_simulation PRIVATE Kinetra::Simulation)
+```
+
+```cpp
+#include <kinetra/simulation/physics.h>
+
+int main() {
+    kinetra::World world;
+    world.add({});
+    world.step(1.f / 120);
+}
+```
+
+Runtime consumers enable `KINETRA_BUILD_RUNTIME` and link `Kinetra::Runtime`. Kinetra also supplies `Kinetra::Launcher` for the generic menu, session host and launcher loop. Integration uses source targets; there is no installed CMake package.
+
+## Working with Kinetra-Lab
+
+Kinetra-Lab includes Kinetra as a Git submodule at `external/Kinetra` and records one exact engine commit. An engine change is made, committed and published here first; Lab then moves its pointer to that commit and verifies the applications against it. Application-only changes belong in Lab. Lab's [external dependencies guide](https://github.com/SMB-M87/Kinetra-Lab/wiki/External) has the steps and commands, including building Lab against an unpublished sibling checkout, and the [workflow](Workflow#changes-across-kinetra-and-lab) gives the merge order.
+
+## Documentation
+
+Read all of it in the [wiki](https://github.com/SMB-M87/Kinetra/wiki): every guide, module README, decision, skill and the roadmap, by section in its sidebar. The pages are published from this repository after each merge to `main`, so a change to them goes through a pull request here. Start with the [documentation index](Home) and the [architecture](Architecture); each [module guide](#modules) explains its own code.
+
+Contributors follow the [development workflow](Workflow): the implementing session plans the affected scenarios, adds and verifies regression tests, and reviews the final diff. Code changes have a [design document](Design-guide). Each change is verified at the [level its impact requires](Testing#verification-levels). The [agent guide](Agent-guide) records the rules for agents and developers; [conventions](Conventions) and the [documentation guide](Documentation) give the details.
+
+## Platform support
+
+Kinetra is built from source on Linux and on Windows in MSYS2. CI builds and tests it on Ubuntu 24.04 LTS, the Linux reference, and on Windows with GCC (UCRT64) and Clang (CLANG64). See the [dependencies per distribution](Development#dependencies-and-options) and [building on Windows](Development#windows).
+Continuous collision detection covers circles and nonrotating boxes and polygons; rotating boxes and polygons are checked discretely and can tunnel. Navigation does not guarantee arrival in moving crowds.
+Rendering supports standalone RGBA images supplied by the caller. Applications own pose interpolation. Cross-machine bitwise determinism is not promised.
+
+## License
+
+MIT; see [LICENSE](https://github.com/SMB-M87/Kinetra/blob/main/LICENSE). Generated GLAD retains embedded licenses.

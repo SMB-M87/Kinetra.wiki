@@ -1,0 +1,80 @@
+<!-- wiki_publish: docs/engine/math-physics.md -->
+# Math and physics
+
+*Published from [`docs/engine/math-physics.md`](https://github.com/SMB-M87/Kinetra/blob/main/docs/engine/math-physics.md). Edit it there: this page is rewritten after every merge to `main`.*
+
+Headless mechanisms use world units, seconds and radians. Positive rotation is counterclockwise; world Y points up.
+
+## Table of contents
+
+- [Public contracts](#public-contracts)
+- [Physics update flow](#physics-update-flow)
+- [Collision and queries](#collision-and-queries)
+- [Limits and verification](#limits-and-verification)
+
+[Project overview](Project-overview) · [Documentation index](Home)
+
+## Public contracts
+
+| API | Contract |
+| --- | --- |
+| [math.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/simulation/math.h) | Vec2 arithmetic and exact equality, dot/cross, normalization, rotation by an angle or by a kept `Rotation` (one sine and cosine for several vectors), signed angle, `sin`, `cos`, `exp`, `atan2` and `asin` that round the same on every C library, the lead angle with which a projectile meets a moving target (`lead_angle`), `advance`, which moves a position and keeps what the float sum drops for the next move, an angle wrapped to [-pi, pi] by whole turns (`wrapped_angle`), the unit vector of an angle (`unit_vector`), the Y mirror between a Y-down space and the world (`flip_y`), interpolation, distances, the length of a polyline or a closed loop (`polyline_length`, `loop_length`), bounds with their center, half extents and a margin (`Aabb::center`, `half_extents`, `expanded`) and shape values |
+| [physics.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/simulation/physics.h) | Body state, contacts, integration, impulses and World; a shape's envelope (`local_extents`, `bounding_radius`) and its largest centered inner circle (`inner_radius`) |
+| [spatial_grid.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/simulation/spatial_grid.h) | Rebuildable AABB index; sorted unique overlapping input indices |
+| [collision_grid.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/simulation/collision_grid.h) | Row-major occupancy collision and first blocked segment fraction; `grid_cell`, `grid_cell_center` and `contains` for the cell of a position and back |
+| [camera.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/view/camera.h) | Logical screen pixels Y-down ↔ world Y-up; validates finite positive viewport/zoom |
+
+`normalized({0,0})` returns zero; degenerate segment distance reduces to point distance. Arithmetic helpers generally follow IEEE floating-point propagation; `finite` lets boundaries reject invalid vectors. Body, camera, grid, navigation and clock entry points validate their contracts. A `ValidBody` is a body that `validate()` accepted, the default body included; besides an assignment of another `ValidBody`, only `move_to()` changes it, setting its position, velocity and acceleration and checking only that they are finite. Steering and the stall detector take it in place of a `Body` without validating it again, so a caller that passes the same bodies to several calls validates each once, and one whose bodies only move checks only their motion. AABB touching counts as overlap.
+
+| Motion enum | Integration | Contact translation | Collision rotation / restitution |
+| --- | --- | --- | --- |
+| fixed | No | No | No |
+| controlled | Yes | Yes | No |
+| dynamic | Yes | Yes | Yes |
+
+Body dimensions and mass must be finite and positive. `Shape::polygon` uses 3–32 strictly convex counterclockwise `Body::vertices` in local coordinates, centered at the area centroid. Edges shorter than 0.0001 world units, collinear vertices and concave/self-intersecting outlines are rejected. `radius` applies to circles and `half_extents` to boxes. `regular_polygon(sides, radius)` creates centered geometry. `local_extents` and `bounding_radius` provide conservative envelopes for all shapes; `inner_radius` is the radius of the largest circle around the center inside the shape, which bounds the resting tolerance of `World::step`. Polygon inertia integrates the uniform-density area about the local origin; contacts use SAT and a clipped representative point. Concave/compound bodies are not implemented. Acceleration persists until the caller changes it. `World::add` returns an index stable until `clear`; the engine has no body-removal API.
+
+## Physics update flow
+
+```mermaid
+flowchart TD
+    Validate[Validate dt, gravity and bodies] --> Substep[Two substeps per World::step]
+    Substep --> Forces[Apply gravity and persistent acceleration to velocity]
+    Forces --> Sweep[Repeated earliest-hit search, shared advance and swept impulses]
+    Sweep --> Bounds[Rebuild the grid of moving bodies; the fixed bodies' grid only when one changed]
+    Bounds --> Candidates[Query from movers; unique unordered candidate pairs]
+    Candidates --> Narrow[Circle / OBB / convex polygon narrow phase]
+    Narrow --> Contact{Contact?}
+    Contact -->|yes| Resolve[Linear/angular impulse, friction and positional correction]
+    Contact -->|no| Next[Next candidate]
+    Resolve --> Next
+    Next --> Pass[Repeat six resolution passes with rebuilt bounds]
+    Pass --> Continue[Next substep, then return updated bodies]
+```
+
+[World::step](https://github.com/SMB-M87/Kinetra/blob/main/src/simulation/physics.cpp) accepts finite `0 < dt <= 0.1`. It does not accumulate forces or clear acceleration for the caller. Rebuilding after each correction pass discovers contacts introduced by corrections. Fixed bodies never move during a step, so they have a grid of their own, rebuilt only when the caller has changed one of them since the last step; queries merge both grids in body-index order.
+
+## Collision and queries
+
+- `collide` returns a normal from the first body toward the second, contact point and penetration, including touching contacts.
+- `resolve_contact`, `apply_body_impulse` and `integrate` are independently callable. Consumers can use these without storing bodies in `kinetra::World`.
+- `sweep_circle(circle, end, obstacle)` returns the earliest hit fraction and contact against the obstacle's current pose, ignoring its velocity. It includes initial overlap/touch at fraction zero and supports circles, OBBs and convex polygons as obstacles. Normals point from the moving circle toward the obstacle. Offset faces and rounded corners avoid the false positives of an expanded box.
+- `sweep_translation(body, end, obstacle)` supports every circle/box/convex-polygon pair with fixed orientations. Velocities and angular velocities are not used by this query. Circle pairs reuse rounded-feature sweeps; convex pairs intersect the entry/exit time intervals for all separating axes (swept SAT). Contact reconstruction uses a floating-point tolerance scaled to geometry and world coordinates.
+- The four-argument `sweep_translation(a, end_a, b, end_b)` overload sweeps both bodies with fixed orientations, using relative travel and mapping the contact point back into world coordinates at the common hit fraction. Motion modes do not override these explicit endpoints.
+- `swept_box_overlaps(start, end, extent, other)` tests strict interior overlap for axis-aligned footprints. Touching is clear, and equal endpoints test static overlap. The caller supplies finite positions and positive half extents. The query reads only the other box's center and half extents.
+- `World::step` sweeps every supported fixed/moving or moving/moving pair on one shared timeline. It advances all bodies to the earliest approaching contact, resolves both velocities, and rebuilds the remaining swept bounds after each event. Acceleration/gravity are applied once per substep; angular motion follows the piecewise updated angular velocity. Sweep selection uses the same contact-point velocities (including angular motion) as impulse resolution, evaluated at the predicted impact poses. Separating contacts and closing speeds at or below `8 * float epsilon * max(1, contact-point speeds)` are deferred to discrete passes. This avoids repeatedly selecting zero-time contacts that the impulse solver leaves unchanged. Already-touching/overlapping contacts whose predicted normal travel stays within positional slop are handled by the bounded discrete passes rather than repeated zero-time events. This resting tolerance is at most 0.001 world units and at most 1% of either shape's centered inscribed radius; new future impacts still use continuous detection. Equal-time contacts use stable body-index pair order, not a simultaneous constraint solve. `candidate_pairs()` includes swept and discrete candidate checks, not distinct pairs.
+- Each substep has a shared event-iteration budget of `8 * max(1, moving body count)`. Exhausting it discards the remaining translation and rotation of **all** bodies while retaining their velocities, favoring containment over accurate elapsed travel in extreme repeated-bounce cases. `World::sweep_budget_exhausted()` reports whether either substep used this fallback; the flag resets on the next `step` or `clear`. Existing overlaps still receive discrete correction passes; the sweep is not a general overlap-recovery guarantee.
+- `segment_circle` returns the earliest fraction, including starts inside. Double intermediates protect grazing/small relative-motion hits.
+- `segment_grid` blocks solid cells and outside-view travel. `collide_grid` resolves overlapping cells using engine contacts.
+- `grid_cell(position, cell_size, origin)` floors `(position - origin) / cell_size` per axis in float, also outside any grid, so a position on an edge belongs to the cell after it and a negative offset to a negative index; `grid_cell_center` adds half a cell, so `grid_cell(grid_cell_center(cell))` is `cell`. Both validate the raster's origin and cell size, and `grid_cell` the position and an index beyond `int`. `contains` checks a cell against a `CollisionGrid`'s dimensions. An `OccupancyRaster` owns a raster with its planner ([navigation](Engine-navigation#occupancy-raster)).
+- `lead_angle(target_speed, projectile_speed, angle)` is `asin(sin(angle) * target_speed / projectile_speed)` with the sine clamped to [-1, 1], from this header's `sin` and `asin`, so a recorded game that aims with it is the same on every C library.
+- Navigation sweeps a circular envelope against circles and oriented boxes; polygon obstacles use conservative oriented local bounding boxes. Steering uses conservative expanded bounds for local prediction.
+- Callers select which bodies enter their queries; no general collision-layer/mask API is implemented.
+
+Application-specific math adapters and the scale between an application's pixels or millimeters and world units remain consumer-owned; the mirror between a Y-down space and the world is `flip_y`. A function the applications would otherwise each write, such as a wrapped angle, a polyline's length or a box's center, lives here, and an application calls it with the same bits it computed by hand ([design](https://github.com/SMB-M87/Kinetra/wiki/2026-11-30-math-sweep)).
+
+## Limits and verification
+
+The solver uses a representative contact point. Continuous detection covers circle and nonrotating box/polygon pairs, including moving/moving contacts. Pairs containing rotating boxes/polygons remain discrete and can tunnel. If an impact imparts angular velocity to a dynamic box/polygon, subsequent pairs containing that body also use discrete detection; the translation sweep is not rotational CCD. There are no joints, robust stacking manifolds or cross-machine bitwise determinism. `kinetra::sin`, `kinetra::cos`, `kinetra::exp`, `kinetra::atan2` and `kinetra::asin` close the gap that moved trajectories between C libraries: they return the correctly rounded float, except in rare double-rounding cases near a midpoint between two floats. The float functions themselves differ in the last bit: `atan2f` and `asinf` between glibc 2.39 and 2.41 ([design](https://github.com/SMB-M87/Kinetra/wiki/2026-11-22-linux-beyond-arch#problem)), and `sinf`, `cosf` and `expf` between glibc and Windows' C runtime ([Kinetra-Lab's design](https://github.com/SMB-M87/Kinetra-Lab/wiki/2026-11-30-golden-tests-on-windows#problem)). This needs IEEE-conforming float semantics: under `-ffast-math` or `-funsafe-math-optimizations` the compiler may narrow them back to the C library's float functions, and GCC does so for `sin`, `cos` and `asin`, and under `-ffast-math` for `exp`. Simulation code uses them instead of the `std::` functions on floats. It takes a length from `std::sqrt` of the sum of squares, which every platform rounds correctly, never from `std::hypot`, which differs between those two libraries as well. `pow` still comes from the C library; only the camera's zoom in `view/camera.h` calls it. Segment queries are not a complete scene raycasting API.
+
+[Simulation tests](https://github.com/SMB-M87/Kinetra/blob/main/tests/simulation_tests.cpp) cover shape boundaries, containment, momentum, rotation, material response, mixed modes, invalid inputs, grid queries and a 400-body workload. [Navigation tests](https://github.com/SMB-M87/Kinetra/blob/main/tests/navigation_tests.cpp) also exercise zero vectors, degenerate segments, finite-value checks and exact endpoints. Which suites to run for a change is in [testing](Testing#choosing-targeted-tests); every suite is listed in the [test map](Tests#test-map).

@@ -1,0 +1,162 @@
+<!-- wiki_publish: docs/engine/launcher-overlays.md -->
+# Launcher, sessions and overlays
+
+*Published from [`docs/engine/launcher-overlays.md`](https://github.com/SMB-M87/Kinetra/blob/main/docs/engine/launcher-overlays.md). Edit it there: this page is rewritten after every merge to `main`.*
+
+Contracts of the optional application shell: sessions and their requests, the launcher loop, and the screen-space overlays (settings, debug menu, help and bitmap text). Kinetra owns the layout, drawing and input capture of these pieces; applications supply rows, actions and content. [Kinetra-Lab](https://github.com/SMB-M87/Kinetra-Lab) registers the concrete applications; the README's [shared UI](Project-overview#shared-ui) shows them in use.
+
+## Table of contents
+
+- [Sessions and requests](#sessions-and-requests)
+- [Launcher](#launcher)
+- [Settings overlay](#settings-overlay)
+- [Debug menu, help and text](#debug-menu-help-and-text)
+- [Agent inspector](#agent-inspector)
+- [HUD text and errors](#hud-text-and-errors)
+- [Presentation helpers](#presentation-helpers)
+- [Tests](#tests)
+
+[Project overview](Project-overview) · [Documentation index](Home)
+
+## Sessions and requests
+
+A [Session](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/runtime/session.h) is the application behind a window: `advance`, `render` and `title`. After every advance the host reads `request()` ([ADR 0014](Decisions-0014-session-navigation-requests)):
+
+| `SessionRequest` | `run_session` (direct launch) | `run_launcher` |
+| --- | --- | --- |
+| `none` | Render and continue | Render and continue |
+| `menu` | End the run without rendering; there is no menu | Destroy the session and draw the menu in the same frame |
+| `configurations` | End the run without rendering, as `menu` | As `menu`, on the configuration page of the application that ran, with its configuration selected; the application list for an application without configurations |
+| `exit` | End the run without rendering | End the loop without rendering |
+
+A request is state, not an event: it stays set until the host acts on it, once, and a `menu` or `configurations` request destroys the session, so a session does not reset a request it passes on. `configurations` lets a session offer a way back to its own choice of variant, as Kinetra-Lab's Demo does from its settings panel, without knowing the menu. A session whose choice of variant is a screen of its own, such as Kinetra-Lab's i4sim, serves the settings panel's `configurations` itself and clears it with `SettingsOverlay::clear_request()` instead of returning it. `close_on_escape()` decides whether Escape closes the window while the session runs; sessions with their own exit action return false.
+
+## Launcher
+
+[`kinetra/runtime/launcher.h`](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/runtime/launcher.h) is the `Kinetra::Launcher` target, built with `KINETRA_BUILD_RUNTIME`. It publicly links Runtime. Consumers may use it or call `run_session` directly.
+
+- **`LaunchMenu`** draws the centered KINETRA LAUNCHER menu: up to six entries per page, Previous and Next buttons that wrap, arrow keys that reveal the selected page, and pointer hover that preselects without confirming. An application with configurations asks for one before launching. `show_configurations(selection)` opens that page with a given configuration selected, which `run_launcher` uses for a `configurations` request; a pointer that the session left over another row keeps that selection until it moves. The configuration page has a LAUNCHER button that returns to the application list, as the M key does. Exit sets `LaunchMenu::exit_requested()`, which custom loops must consume. An optional heading and error message let applications reuse the menu for their own resource selection: `draw(runtime, error)` shows a non-empty error in the [error panel](#hud-text-and-errors) over the menu, `update(input, viewport, error)` gives that panel the pointer first, and `error_closed()` reports a click on its close button, after which the application removes its message. Pass the same error to both: a panel that only `draw()` knows lets clicks through. The panel keeps clear of the footer (`MenuLayout::footer_bounds()`) when the message fits above it, so EXIT and LAUNCHER stay clickable; the wheel over the panel scrolls a message longer than the window, and a new message starts at its first line. The panel coming or going does not count as a pointer move. A nested menu passes `LauncherButton::every_page`, which shows LAUNCHER on every page and only sets `launcher_requested()`, for the owner to leave through its own request.
+- **Footer.** EXIT, LAUNCHER where the menu shows it, and PREVIOUS and NEXT when the list has more than one page. Without LAUNCHER they sit at panel x 50 (PREVIOUS), 150 (EXIT) and 250 (NEXT); with it at 100 (LAUNCHER) and 200 (EXIT), or with paging at 37.5, 112.5, 187.5 and 262.5 in the order PREVIOUS, LAUNCHER, EXIT, NEXT. Each is clickable `MenuLayout::footer_half_width` (36) panel pixels either side of its center. `LaunchMenu::footer_x(button)` gives a button's x on the current page, for `MenuLayout::footer_center()`.
+- **Previews.** Supply an immutable `RgbaImage` in at least one `LaunchChoice::preview` to enable the preview panel on the application list. It shows the highlighted application's image and up to four lines of its description. The panel sits beside the list in landscape windows and below it in portrait windows. Configuration pages use the centered list. Use `LaunchMenu::layout(viewport)` to position scripted clicks on the current page.
+- **`SessionHost`** owns one session and remembers its `selection()`. A factory that throws leaves the current session and camera untouched. The first advance after a transition gets zero elapsed time and empty input, so the selecting click and the construction time never reach the new session.
+  `SessionHost::step()` is one frame of the running session: it advances the session and serves its request, and returns a `SessionStep` (`running`, `menu` or `exit`). `menu` and `configurations` destroy the session, the latter on that application's page of the `LaunchMenu` it is given; `exit` is left to the caller. A loop of its own, such as a tool that records frames, calls it and so serves the requests as `run_launcher` does.
+- **`run_launcher`** is the standard loop over a `SessionHost` and a `LaunchMenu`:
+
+```mermaid
+stateDiagram-v2
+    direction LR
+    [*] --> Menu
+    Menu --> Running: selection, factory succeeds
+    Running --> Menu: request() == menu, or menu_key if bound
+    Running --> Menu: request() == configurations, on that application's page
+    Running --> Shutdown: request() == exit, window closed, or Escape if close_on_escape()
+    Menu --> Shutdown: Exit button, window closed, or Escape if escape_closes_menu
+    Shutdown --> [*]
+```
+
+*Takeaway:* a session leaves through its own request; the two keys the loop handles itself are configurable.
+
+`LauncherBindings` holds those keys: `menu_key` (M by default; `std::nullopt` leaves returning to the session's own `menu` and `configurations` requests) and `escape_closes_menu` (true by default). During a run, Escape follows `Session::close_on_escape()`. Kinetra-Lab passes `{std::nullopt, false}`, so only its sessions' own requests and the window's close button leave a run.
+
+The window title names what is on screen, nothing more: `launcher_window_title` ("Launcher") while the menu is open, and `Session::title()`, the application's name, while a session runs. The loop sets it on the first frame and on every transition, and otherwise refreshes it every 500 ms. Status such as pause state or counters belongs in the window, where the application draws it.
+
+## Settings overlay
+
+[`SettingsOverlay`](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/runtime/settings_view.h) is a modal settings panel ([ADR 0013](Decisions-0013-settings-overlay-in-kinetra)). Applications supply rows in display order:
+
+| Row | Shows | On click |
+| --- | --- | --- |
+| `ZoomRow` | ZOOM with a `[-]` and a `[+]` button | Zooms by one `zoom_factor` step (1.1), clamped to the limits the row's function returns at that moment |
+| `ToggleRow` | A check box and the label | Flips the borrowed flag |
+| `HelpSection` | An arrow and the label, and its lines while expanded | Expands or collapses; each section keeps its own state and starts collapsed |
+
+Kinetra supplies the rest:
+- the title bar: SETTINGS and the `CTRL` hint;
+- the closed-state toolbar: SETTINGS at screen pixels `x 0–64`, and DEBUG at `64–112` while the borrowed debug flag is true, both at `y 0–24`. DEBUG is lit while the debug menu shows;
+- the action row: the leave button, RESUME and EXIT.
+
+The leave button is the overlay's `LeaveAction`: LAUNCHER with `menu` by default, or the application's own choice of variant with `configurations`, such as Kinetra-Lab's SCENARIOS, DIFFICULTY and BLUEPRINTS. Its label has at most 11 characters, and the constructor throws `std::invalid_argument` for an empty or longer label and for any other request. A click on it sets `request()` to its request and closes the panel; EXIT sets `exit`, and RESUME closes the panel. A session returns the overlay's request from its own `request()`, or serves a `configurations` request itself and calls `clear_request()`.
+
+**Input.** A session calls `update()` and then `update_debug()` every frame.
+
+| Input | Effect |
+| --- | --- |
+| SETTINGS button | Opens the panel |
+| Ctrl | Opens or closes the panel when the key is released, unless Shift was down while it was held or the window lost focus (`Input::focus_lost`). A press whose key is not held, as scripted input sends it, acts at once |
+| Shift+Ctrl (`debug_chord`) | On the frame the second key goes down, in either order: sets the borrowed debug flag and shows the debug menu, or hides a showing menu. Nothing while the panel is open |
+| DEBUG button | Shows or hides the debug menu |
+
+`update()` returns true while the panel captures input: whenever it is open, including the frame of the click that closes it. Sessions then ignore gameplay input. `update_debug()` places the `DebugMenu` at screen pixels `(8, 32)`, below the toolbar, and returns true while the pointer is on the menu or its button. It hides the menu and captures nothing while the panel is open or the debug flag is false, so a session needs no conditions around it. An overlay without a debug flag has no debug menu.
+
+**Layout.** All positions are logical panel pixels and are shared by picking and drawing:
+
+| Element | Position |
+| --- | --- |
+| Panel | 208 wide, centered; scale `min(2, viewport.x / 228, viewport.y / 315)`, so expanding a section never rescales it |
+| Title bar | 22 high |
+| Rows | `row_y()` is the top edge of a row's text: the first at 33, then every 18 |
+| Help sections | 4 below where the next row would be; a collapsed section takes 18 |
+| Expanded help lines | every 12, the first 18 below their heading; the next row follows 4 below the last line |
+| Action row | `actions_y()`: 12 below where the next row would be; the panel ends 22 below it |
+| Buttons | The leave button (72 wide), RESUME and EXIT around `leave_x`, `resume_x` and `exit_x`; the zoom buttons around `zoom_out_x` and `zoom_in_x` |
+| Click band | across the whole panel, from 5 above to 13 below a row's `y` |
+
+Zoom and toggle rows must come before help sections; the constructor throws `std::invalid_argument` otherwise, and for a toggle without a flag or a zoom row without limits. `row_y()`, `actions_y()`, `half_extent()`, `expanded()` and the button centers expose the layout for tests and for callers that click or place things by it.
+
+## Debug menu, help and text
+
+- **Debug entries.** [`kinetra/view/debug_menu.h`](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/view/debug_menu.h) describes a menu as plain data, without `Runtime`, so an application's logic layer builds and tests its menu headless.
+
+  | Piece | Role |
+  | --- | --- |
+  | `DebugEntry` | One row: `label`, `kind`, `action`, `active`, `value`, `decrease` / `increase`, `set`, `depth`, `swatch`, `rule_above` |
+  | `DebugEntryKind` | `button` (a command), `check` (on or off), `choice` (one value of a list), `group` (a heading that opens rows) |
+  | `DebugFolds` | Keeps one section and one list open and makes their heading rows; a list closes with its section. `choices()` appends a whole list: its heading and, while it is open, one `choice` row per value |
+  | `DebugChoices<Value>` | What `DebugFolds::choices()` takes: a setting's `label`, its `values`, and the functions `name`, `current` and `choose`; a click on a value passes it to `choose` and closes the list |
+  | `debug_check`, `debug_number`, `debug_count` | Rows over a borrowed `bool`, `float` or `int`; a number steps by an amount or a factor within limits, rounded to four decimals so a step up and down returns to the same value |
+  | `debug_number_text` | Three significant digits, short enough to end before the buttons |
+
+  Rows are rebuilt for every update and every draw, because open sections, open lists and current settings decide which rows exist. The functions in a row borrow the object that made it.
+- **[DebugMenu](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/runtime/debug_view.h)** draws those rows and maps clicks to them. A row is indented 10 panel pixels per `depth`; its mark (an arrow for a group, a box for a check, a ring for a choice) sits in a 10-pixel column before the label; the value is right-aligned before the `[-]` and `[+]` buttons or the swatch. The row under the pointer gets a band when a click would run its action, and a button lights up on its own. A click on a button runs only `decrease` or `increase`; the gap between the buttons is split between them and the `[+]` zone runs to the panel edge. A row with `set` takes a typed number: digits typed while the pointer is on the row (`Input::text`) replace its value with the digits and a cursor, at most `max_typed_digits` (seven); Backspace removes one, Enter passes the whole number to `set`, which applies its own limits, and Escape, moving the pointer off the row or hiding the menu discards it, so a half-typed number never applies. The rows are built anew every frame, so the menu keeps the typed row's label as well as its index, and discards the number when another row takes that index. While a number is typed, and on the frame a digit starts one, Enter applies it or Escape discards it, `keys_captured()` is true: the owner ignores that frame's keys and text, so a digit or Escape does not also reach the application. `debug_rate(label, get, set, minimum, maximum)` in [debug_menu.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/view/debug_menu.h) builds such a row over a whole-number rate: `[-]` and `[+]` halve and double it, a typed number sets it, and every value is clamped to the limits, so the buttons work from a typed value; UPS rows use it, and `FrameRateSetting`'s FPS row ([runtime](Engine-runtime#sessions-and-timing)). The menu has no key of its own: `SettingsOverlay::update_debug` shows and hides it, and so may any other owner through `visible`; a menu it hides discards the number being typed (`discard_typing()`). `screen_origin` fixes the origin in screen pixels; a negative x keeps the menu right-aligned. The scale is `min(1.5, viewport.x / 300, viewport.y / 420)`. The layout constants (`panel_width`, `heading_height`, `row_height`, `row_top()`, `label_left()`, `height()` and the button edges) are public, in panel pixels, for tests that click a row.
+- **[Overlay style](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/runtime/overlay_style.h)** holds what the panels share: the colors, the mark glyphs, `draw_rectangle` with edges rounded to whole pixels, `draw_panel` (body, title bar, outline) and the two button drawings.
+- **[HelpOverlay](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/runtime/help_view.h)** and `draw_help` draw application-owned help text in an application-owned style. Help never captures input.
+- **[Bitmap text](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/runtime/bitmap_text.h).** `draw_text` draws a 5×7 bitmap font with runtime primitives, in logical screen pixels; `draw_glyph` draws one bitmap, and `text_width` measures a text. `glyph(char)` returns the bitmap. It covers `A`–`Z`, `0`–`9` and `/ + [ ] : - _ . , * { } ( ) ' " ;`; lowercase letters use the uppercase glyphs and every other character is blank.
+
+## Agent inspector
+
+An application supplies one `InspectorSnapshot` with a title and ordered groups of display rows. The value type owns all strings and is available to headless callers. Units belong to the row value. [Snapshot model](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/view/inspector.h)
+
+`InspectorView` anchors the snapshot to the top right of the available area. The view wraps rows to fit, scrolls them with the wheel and keeps the close button fixed. Use the same area when drawing and handling input. An input result with `captured` tells the caller to suppress pointer actions in the world. A result with `close` also asks the caller to clear its selection. A snapshot whose `lock` holds a value shows a check LOCKED left of the close button, checked when it is true; a click on it gives `toggle_lock`, and the caller turns its own lock over. What locking does is the application's: Kinetra-Lab's labs keep the camera on the selected body. Reset the view's scroll position on a selection change. [Runtime view](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/runtime/inspector_view.h)
+
+## HUD text and errors
+
+An application's HUD is the text it lays over its view, outside any panel. [hud_text.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/runtime/hud_text.h) gives every application the same HUD style, so an error reads the same everywhere:
+
+- **Lines.** HUD text uses `hud::text_scale` (1.5) and `hud::line_height` (20 screen pixels), at `hud::margin` from the left. `line_top(viewport, line)` counts lines from the bottom, 1 being the lowest; `draw_line` draws one. Statistics are yellow (`statistics_color`) on the lowest lines.
+- **Glyphs.** Besides letters and digits, the bitmap font has the punctuation of parser diagnostics, `{ } ( ) ' " ;`, so a message such as *expected '[', '{', or a literal;* shows the token it names.
+- **Errors.** An error is red (`error_color`), in the same font and size as the statistics, on the lines directly above them. `draw_error(runtime, message, line, max_lines)` wraps the message to the window (`wrap`, at spaces where it can), puts its last line on `line` and the others above, cuts a message that needs more than `max_lines` with `cut_mark`, and returns the lines drawn, so the caller places its next text above them. `error_lines` gives those lines without drawing, for tests.
+- **Error panel.** A screen without HUD lines to spare, such as a launch menu, shows its error in a panel instead ([error_view.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/runtime/error_view.h)): at the bottom of the window and as wide as it, as high as the message needs up to the whole window, with the inspector's title bar, close button and scroll bar. A message longer than the window scrolls: the caller keeps the first line shown, `error_panel::update` moves it with the wheel while the pointer is on the panel and returns it as `first_line`, a fraction so that a touchpad's small steps add up, and `draw` shows the lines from its whole part, so no part of a message is out of reach at any window size. A caller may name a region to keep clear, such as a menu's buttons: when the panel would cover it at the bottom, it sits directly above it if the whole message fits there, and only a longer message covers it. `error_panel::update` returns `captured` while the pointer is on the panel and `close` for a click on the button; the caller then removes the message. `LaunchMenu` uses it for its error.
+
+## Presentation helpers
+
+Header-only helpers for the glue every interactive session needs:
+- `zoom(camera, steps, limits)` ([camera.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/view/camera.h)) applies `zoom_factor` per wheel step and clamps to `ZoomLimits`. Zero steps still clamp, so new limits take effect at once.
+- `RateCounter` ([timing.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/view/timing.h)) turns counted frames, updates or decisions into a per-second rate over fixed windows (0.5 s by default).
+- **A session's frame.** Four small pieces serve the frame of any session with a debug menu and a settings panel. `entries_while_visible(menu, build)` ([debug_view.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/runtime/debug_view.h)) builds the menu's entries only while it shows. `without_keys(input)` ([input.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/view/input.h)) is the frame's input without the keys a typed number took. `ModalPause` ([modal_pause.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/view/modal_pause.h)) pauses while a modal panel is open and restores the earlier state. `timed_ticks(budget, advance)` ([timing.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/view/timing.h)) runs the frame's ticks and tells the `TickBudget` what they cost.
+- **Menu rows.** `DebugFolds::sections` appends every section's heading and the rows of the open one; `debug_layer` is a check row with a swatch of the layer's color; `ZoomControl` ([zoom_control.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/view/zoom_control.h)) is the zoom row, whose buttons collect steps for the frame's `zoom()`. The labels are the application's.
+- **The camera for one frame.** `ScopedCameraShift` ([camera.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/view/camera.h)) moves the camera for one frame's drawing and puts it back, also after a throw. `Camera2D::world_length(pixels)` is the world length that a number of pixels covers at the camera's zoom, for a line that keeps its width on screen, and `pan_step(camera, elapsed, pixels_per_second)` is how far a camera pans in a frame at a speed in pixels, with a long frame capped at a tenth of a second.
+- **A body's own lines over that body.** `polyline_within(start, points, radius)` ([math.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/simulation/math.h)) is the part of a route inside a circle, and `draw_debug_route`, `draw_debug_line_within` and `draw_debug_arrow_within` ([debug_view.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/runtime/debug_view.h)) draw a route at a width in pixels and the part of a line or arrow inside a radius. An application draws its routes under its bodies and then these starts over each body, so no route hides a neighbor and each stays visible on its owner. Kinetra-Lab draws its velocity and force arrows over the bodies instead: they are short, and one that ended under a neighbor would not say how it ends.
+- **Trails and labels.** `Trail` ([trail.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/view/trail.h)) keeps where a body was during the last seconds of a time the caller supplies, dropping older points on each `add` and starting again when the time goes back; the newest point's time replaces that point, so a caller that adds once per frame keeps one point per update. `draw_debug_trail` ([debug_view.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/runtime/debug_view.h)) draws it as a line a number of pixels wide that fades to transparent at its oldest point, and `draw_debug_label` draws a short text in screen pixels beside a world point, such as the time until a predicted contact.
+- **The inspector's place.** `inspector_area(menu, viewport, frame_times, bottom_space)` and `draw_inspector` ([inspector_layout.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/runtime/inspector_layout.h)) put the inspector right of the debug menu, above the frame-time graph and above a strip of `bottom_space` pixels that the application keeps for its own text.
+- **Debug arrows.** `debug_arrow(position, vector, reference, pixels_per_unit, style)` ([debug_arrow.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/view/debug_arrow.h)) gives an arrow's shaft and head in world coordinates without a window, so every application draws velocities and forces alike and can draw the part of an arrow within its own body from the same numbers. An arrow is exactly as long as its vector, with no shortest length, and its strokes are fractions of `reference`, a world length: it scales with the world as the bodies do, so the picture is the same at every zoom. Only a shaft thinner than one pixel is widened to one, because a thinner line is not drawn, and an arrow shorter than twice its head is the whole arrow scaled down. The application gives the length a meaning: `arrow_vector(value, limit, reference)` is the vector for a value as its share of a limit, one `reference` long at the limit, so a velocity reads against the top speed and a force against the largest acceleration. Three styles keep the roles apart: `velocity_arrow` (a thin shaft and a short filled head), `force_arrow` (a wider shaft and a longer filled head) for one part of what changes a velocity, and `result_arrow` (wider still) for the change that is applied. `draw_debug_arrow(runtime, position, vector, reference, color, style)` in [debug_view.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/runtime/debug_view.h) draws one; its overload for a `DebugArrow` draws an arrow already computed.
+
+## Tests
+
+| Behavior | Suite | Needs a window |
+| --- | --- | --- |
+| Menu paging and configuration, the error panel and its capture over the menu, `SessionHost` transitions and the requests its `step()` serves, debug-menu clicks, buttons and scale | `kinetra_launcher` ([launcher_tests.cpp](https://github.com/SMB-M87/Kinetra/blob/main/tests/launcher_tests.cpp)) | No |
+| Overlay layout, rows, capture and actions, Ctrl and Shift+Ctrl, showing and hiding the debug menu | `kinetra_settings_view` ([settings_view_tests.cpp](https://github.com/SMB-M87/Kinetra/blob/main/tests/settings_view_tests.cpp)) | No |
+| Glyph table, HUD lines and error wrapping, zoom stepping, rate counter, frame limiter, debug folds, choice lists and rows | `kinetra_presentation` ([presentation_tests.cpp](https://github.com/SMB-M87/Kinetra/blob/main/tests/presentation_tests.cpp)) | No |
+| `run_session` and `run_launcher` requests, menu key and Escape policy; the drawn panels, the error panel and a HUD error among them; frame pacing | `kinetra_engine_graphics` ([runtime_tests.cpp](https://github.com/SMB-M87/Kinetra/blob/main/tests/runtime_tests.cpp)) | Yes |
+
+The external consumer links the public launcher, session and overlay API. Commands are in [testing](Testing).
