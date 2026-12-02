@@ -5,6 +5,7 @@
 
 ## [2026-12-02](Design-2026-12-02)
 
+- [feat(simulation): DiagnosticRecord, per-body diagnostics that follow a choice made while paused](2026-12-02-kinetra-150-feat-simulation-diagnosticrecord-per-body-diagno) · [#150](https://github.com/SMB-M87/Kinetra/pull/150)
 - [feat(simulation): reciprocal_steer, steer's arrival as the preferred velocity of avoid_collisions](2026-12-02-kinetra-149-feat-simulation-reciprocal-steer-steer-s-arrival) · [#149](https://github.com/SMB-M87/Kinetra/pull/149)
 - [feat(simulation): turned rectangles and shaped mixed pairs in reciprocal avoidance](2026-12-02-kinetra-148-feat-simulation-turned-rectangles-and-shaped-mix) · [#148](https://github.com/SMB-M87/Kinetra/pull/148)
 - [feat(view): i4sim's label stack and menu rows through a setter: LabelStack, DebugLabels, DebugSetter](2026-12-02-kinetra-147-feat-view-i4sim-s-label-stack-and-menu-rows-thro) · [#147](https://github.com/SMB-M87/Kinetra/pull/147)
