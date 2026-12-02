@@ -1,0 +1,57 @@
+# feat(simulation): intercept_time, when a projectile meets a moving target
+
+*Pull request [SMB-M87/Kinetra#146](https://github.com/SMB-M87/Kinetra/pull/146), merged 2026-12-02 from `ccr-cbdc266d-pq56lc`.*
+
+## Problem
+
+Kinetra-Lab's capture tool solves the time at which a bolt meets a moving Dotio enemy by hand (`lead_offset`, `tools/capture/src/dotio_player.cpp:53`): a quadratic in float with an equal-speed fallback. That is mathematics in Lab, and the refactor program decided that it moves to Kinetra as `intercept_time` beside `lead_angle`, with its arithmetic, and that the tool uses it with no picture changing ([decision](https://github.com/SMB-M87/Kinetra-Lab/wiki/2026-11-30-refactor-program#follow-up-round-after-dotios-split-merged), row "The capture tool's lead"). `lead_angle` cannot replace it: it computes an angle by the law of sines, clamped, which would move the tour's aim.
+
+Goals: `kinetra::intercept_time` with the tool's arithmetic bit for bit; general (any units, under translation and scale); the capture tool on it with the same aim. Non-goals: the tool's cap on how long a shot is led (`longest_lead_ticks`), which is its policy and stays in Lab; any change to `lead_angle`.
+
+## Decisions
+
+| Decision | Choice | Why |
+| --- | --- | --- |
+| Name and place | `intercept_time` in `simulation/math.h`, beside `lead_angle` | The program's decision |
+| Result | `std::optional<float>`, the smallest t > 0; empty when there is none | Kinetra's convention for a time that may not exist (`segment_circle`, `passing_conflict_time`) |
+| The equal-speed tolerance | An argument, `equal_speed_tolerance`, on \|v\|² − s² in squared speed units; no default | It is unit-bound (1e-4 px²/tick² in the tool); the [conventions](https://github.com/SMB-M87/Kinetra/blob/main/docs/conventions.md) make such a tolerance an argument when a mechanism moves in. A relative tolerance would change the tool's arithmetic |
+| The aim point and the cap | Stay with the caller (`offset + velocity * t`, `longest_lead_ticks`) | The point is one line; the cap is application policy |
+| Arithmetic | As written, float, `std::sqrt` | Bit for bit what the tool did; `sqrt` is correctly rounded by IEEE on every C library, unlike `sinf` |
+
+## Test plan
+
+| Goal or scenario | Check | Level |
+| --- | --- | --- |
+| Met: resting, crossing, faster and approaching (earlier root) | `simulation_tests.cpp`, "the intercept time is when a projectile meets…" | Targeted |
+| Never met: outrun, passing too far, equal speed fleeing or crossing, target at the shooter, NaN | Same case | Targeted |
+| Equal speeds: linear path inside the tolerance, not with a negative one | Same case; mutation (path removed) fails it | Targeted |
+| General: translation and scales 0.25, 8, 1024 give the same bits | Same case | Targeted |
+| Bit for bit the tool's copy | 20,000 seeded draws in Dotio's range plus the equal-speed path, against a copy of `lead_offset`'s solver; mutations (later root only, one ulp on `c`) fail it | Targeted |
+| The tool's aim unchanged | Lab's `kinetra_capture` tests on the Lab branch | Targeted (Lab) |
+| Every platform | CI on Ubuntu and Windows | Full |
+
+## What and why
+
+`kinetra::intercept_time(offset, target_velocity, projectile_speed, equal_speed_tolerance)` returns the earliest time at which a projectile fired now meets a target that keeps its velocity, or nothing. It is the capture tool's solver moved in with its arithmetic; Lab's tool follows in SMB-M87/Kinetra-Lab#318. The math contract and the test map name it.
+
+Part of #123 (the capture tool's intercept time) and SMB-M87/Kinetra-Lab#240.
+
+## Verification
+
+- `cmake -S . -B build-headless -G Ninja -DCMAKE_BUILD_TYPE=Release -DKINETRA_BUILD_RUNTIME=OFF -DKINETRA_WARNINGS=ON -DKINETRA_WARNINGS_AS_ERRORS=ON`, `cmake --build build-headless`: no warnings.
+- `ctest` in `build-headless`: 601/601 passed. The new case: 38,409 assertions with `lead_angle`'s; 18,371 of the 20,000 draws are met.
+- Failure evidence: returning the later root only, one ulp on `c`, and removing the linear path each fail the new case; writing `b` as `dot(...) * 2` keeps the bits and passes.
+- Formatting: clang-format 23.1.5 (CI's pin) on both files, clean. `python3 tools/check_docs.py`: all links resolve.
+- Pending: CI on this head (Ubuntu, Windows GCC and Clang).
+
+## Review notes
+
+- Self-review: the first contract claimed what an infinite input does; an infinite tolerance does give a finite time, so the contract now names only NaN in the offset, velocity or speed, which the tests show.
+- The runtime half of Kinetra is not built locally; this header is used by it unchanged.
+- Kinetra `main` merged in after #145 (no conflict); headless build and 601/601 tests rerun on that head.
+- Merge order: this pull request first, then SMB-M87/Kinetra-Lab#318, which records this branch and moves to Kinetra `main` after the merge. Independent of #145 (runtime panels only).
+
+https://claude.ai/code/session_01X7aQDDdAzEJWHMSs2ZhVUk
+
+---
+_Generated by [Claude Code](https://claude.ai/code)_
