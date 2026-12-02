@@ -5,6 +5,7 @@
 
 ## [2026-12-02](Design-2026-12-02)
 
+- [feat(simulation): Navigation's index cell and tolerances from its resolution](2026-12-02-kinetra-152-feat-simulation-navigation-s-index-cell-and-tole) · [#152](https://github.com/SMB-M87/Kinetra/pull/152)
 - [docs(media): refresh the shared-UI clips for Demo's rotated obstacles and Dotio's preview](2026-12-02-kinetra-151-docs-media-refresh-the-shared-ui-clips-for-demo) · [#151](https://github.com/SMB-M87/Kinetra/pull/151)
 - [feat(simulation): DiagnosticRecord, per-body diagnostics that follow a choice made while paused](2026-12-02-kinetra-150-feat-simulation-diagnosticrecord-per-body-diagno) · [#150](https://github.com/SMB-M87/Kinetra/pull/150)
 - [feat(simulation): reciprocal_steer, steer's arrival as the preferred velocity of avoid_collisions](2026-12-02-kinetra-149-feat-simulation-reciprocal-steer-steer-s-arrival) · [#149](https://github.com/SMB-M87/Kinetra/pull/149)
