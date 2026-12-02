@@ -57,7 +57,7 @@ flowchart TD
     Nav["navigation.h<br/>Navigation, route_target"]
     WGrid["weighted_grid.h<br/>WeightedGrid, route_target"]
     Raster["occupancy_raster.h<br/>OccupancyRaster"]
-    Steer["steering.h<br/>steer, priority_steer, tangent_steer"]
+    Steer["steering.h<br/>steer, priority_steer, tangent_steer, reciprocal_steer"]
     Avoid["avoidance.h<br/>avoid_collisions"]
     Traffic["traffic.h<br/>TrafficGate"]
     Passing["passing.h<br/>passing lanes and guard"]
@@ -80,6 +80,7 @@ flowchart TD
     CGrid --> Physics
     Nav --> Physics
     Steer --> Physics
+    Steer --> Avoid
     WGrid --> Math
     BoxRoute --> WGrid
     BoxRoute --> Physics
@@ -95,7 +96,7 @@ flowchart TD
     Follower --> Math
 ```
 
-*Takeaway:* physics, planning and steering build on one geometry header; the weighted grid, avoidance, traffic admission, the clocks, the seeded uniform values, the pipeline, the state machine, the event log, the contact tracker and the route follower stand alone, so a consumer can use one without the others.
+*Takeaway:* physics, planning and steering build on one geometry header, and steering on avoidance for `reciprocal_steer`; the weighted grid, avoidance, traffic admission, the clocks, the seeded uniform values, the pipeline, the state machine, the event log, the contact tracker and the route follower stand alone, so a consumer can use one without the others.
 
 | Public header | Source | Responsibility | Contract |
 | --- | --- | --- | --- |
@@ -108,7 +109,7 @@ flowchart TD
 | [weighted_grid.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/simulation/weighted_grid.h) | [weighted_grid.cpp](https://github.com/SMB-M87/Kinetra/blob/main/src/simulation/weighted_grid.cpp) | Congestion-weighted A* with a rectangular footprint; merged free-space borders | [Navigation](Engine-navigation#weighted-grids-and-priority-steering) |
 | [box_route.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/simulation/box_route.h) | [box_route.cpp](https://github.com/SMB-M87/Kinetra/blob/main/src/simulation/box_route.cpp) | Routes of an axis-aligned box on a `WeightedGrid`: the point of a cell where it fits, the shortest path along edges a test accepts, and a grid route taken around boxes that stand on it | [Routes of a box among boxes](#routes-of-a-box-among-boxes) and [Navigation](Engine-navigation#weighted-grids-and-priority-steering) |
 | [occupancy_raster.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/simulation/occupancy_raster.h) | [occupancy_raster.cpp](https://github.com/SMB-M87/Kinetra/blob/main/src/simulation/occupancy_raster.cpp) | A raster of walls whose `WeightedGrid` and `CollisionGrid` view follow every write | [Navigation](Engine-navigation#occupancy-raster) |
-| [steering.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/simulation/steering.h) | [steering.cpp](https://github.com/SMB-M87/Kinetra/blob/main/src/simulation/steering.cpp), [priority_steering.cpp](https://github.com/SMB-M87/Kinetra/blob/main/src/simulation/priority_steering.cpp) | `steer` (arrival and predictive avoidance) and `steer_forces` (its parts, the wanted velocity and the encounter), `priority_steer`, `overlap_recovery` and `constrain_borders` (axis-aligned boxes and walls), `tangent_steer` (experimental); every one but `tangent_steer` also takes `ValidBody` | [Navigation](Engine-navigation#contracts) |
+| [steering.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/simulation/steering.h) | [steering.cpp](https://github.com/SMB-M87/Kinetra/blob/main/src/simulation/steering.cpp), [priority_steering.cpp](https://github.com/SMB-M87/Kinetra/blob/main/src/simulation/priority_steering.cpp) | `steer` (arrival and predictive avoidance) and `steer_forces` (its parts, the wanted velocity and the encounter), `priority_steer`, `overlap_recovery` and `constrain_borders` (axis-aligned boxes and walls), `tangent_steer` (experimental); every one but `tangent_steer` also takes `ValidBody`; `reciprocal_steer` and `reciprocal_steer_forces` (`steer`'s arrival as the preferred velocity of `avoid_collisions`) | [Navigation](Engine-navigation#contracts) |
 | [avoidance.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/simulation/avoidance.h) | [avoidance.cpp](https://github.com/SMB-M87/Kinetra/blob/main/src/simulation/avoidance.cpp) | ORCA-style velocity selection under speed and acceleration limits; `first_contact`, the neighbor that touches first | [Navigation](Engine-navigation#reciprocal-local-avoidance) |
 | [passing.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/simulation/passing.h) | [passing.cpp](https://github.com/SMB-M87/Kinetra/blob/main/src/simulation/passing.cpp) | Head-on conflict timing, lane candidates and obstruction checks | [Navigation](Engine-navigation#predictive-passing) |
 | [passing_coordinator.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/simulation/passing_coordinator.h) | [passing_coordinator.cpp](https://github.com/SMB-M87/Kinetra/blob/main/src/simulation/passing_coordinator.cpp) | Plan lifecycle of head-on passing: formation, waits, outcomes | [Navigation](Engine-navigation#predictive-passing) |
@@ -181,6 +182,7 @@ classDiagram
 | `steer` | Any bodies, seconds | Acceleration with arrival and predictive avoidance | General agents following `route_target` |
 | `priority_steer` | Axis-aligned boxes and walls, caller time units | Overlap, prediction and seek forces, wall-constrained; `overlap_recovery` gives the overlap force alone | Rectangular movers on a grid (i4sim) |
 | `avoid_collisions` | Circles and rectangles of fixed orientation, axis-aligned or turned, caller time units | A velocity and acceleration within limits, plus feasibility | Crowds that must share avoidance reciprocally |
+| `reciprocal_steer` | The agent and neighbors as `avoid_collisions` takes them, a target, caller time units | `avoid_collisions`' result for `steer`'s arrival as the preferred velocity, bit for bit the two called in turn | Agents that seek a target among neighbors that share avoidance (Demo) |
 | `tangent_steer` | Any bodies, caller time units | Acceleration from tangent springs | Experiments only; no collision-free guarantee |
 
 The four models overlap and take different inputs; a decision on one shared agent-motion interface is still open.
@@ -192,6 +194,7 @@ Each model can show a view what decided its acceleration, which Lab draws as for
 | `steer` | `steer_forces` returns `SteerForces`: `seek`, `separation`, `avoidance` (zero unless an obstacle lies ahead, which it then replaces the others with) and the `acceleration` that `steer` returns, bit for bit; `desired`, the velocity seek aims for; and `encounter`, the obstacle of the nearest hit with the time and both positions where the expanded bounds meet |
 | `priority_steer` | `SteeringForces`: `border`, `collision`, `predictive`, `seek` and the `acceleration`; `desired`; and `encounter`, the neighbor of the soonest first overlapping pair of steps, with the agent at its step and the neighbor at its own |
 | `avoid_collisions` | The bounded `acceleration` of the chosen velocity and `feasible`; the caller, which chose the preferred velocity, compares the acceleration toward it with the result. ORCA picks no neighbor, so `first_contact` names the one that touches first at the current velocities within the horizon, for the bodies a view draws |
+| `reciprocal_steer` | `reciprocal_steer_forces` returns `ReciprocalSteerForces`: `desired` and `seek` as `steer` has them, the `preferred` velocity, `alone` (what `avoid_collisions` chooses toward it with no neighbor) and the `result`, bit for bit; the neighbor to draw is `first_contact`'s |
 | `tangent_steer` | The acceleration alone |
 
 An encounter (`encounter.h`) names its neighbor by its index in the span the caller passed, so the caller maps it to its own bodies. `desired` and `encounter` are values the solvers' loops compute already: neither changes an acceleration.
@@ -365,6 +368,7 @@ sequenceDiagram
 | `kinetra_stall_detector` | `kinetra_stall_detector_tests` | Stall episodes at two world scales: threshold and end, every reason and its order, restarts, absent movers, invalid input, the movers asked for only at an onset |
 | `kinetra_avoidance` | `kinetra_avoidance_tests` | Limits, infeasibility, rectangles and crowds of 2 to 16 agents |
 | `kinetra_avoidance_shapes` | `kinetra_avoidance_shape_tests` | Turned rectangles and shaped mixed pairs: the axis-aligned results turned with the scene, a rounded corner left and passed along its diagonal, velocities that stay out of the swept envelope, a circle through a corridor of turned walls, rings of rectangles turned alike and apart, `first_contact`, reciprocal ties and invalid input; moved, turned and at other scales |
+| `kinetra_reciprocal_steering` | `kinetra_reciprocal_steering_tests` | `reciprocal_steer` and its parts against `steer` and `avoid_collisions` called in turn, both preferred velocities, `Steering`'s own avoidance ignored, two agents past a turned wall and a ring of eight, invalid input; moved, turned and at other scales |
 | `kinetra_traffic` | `kinetra_traffic_tests` | FIFO order, eligibility, occupancy and invalid snapshots |
 | `kinetra_pipeline` | `kinetra_pipeline_tests` | The tick pipeline: order, state between ticks, copies, switches and their invalid indices, the hook around each system that runs, a thrown system, `Every` on its N-th calls with its phase kept while switched off, and `SystemTimes` on a clock stepped by hand |
 | `kinetra_state_machine` | `kinetra_state_machine_tests` | The state machine: start state, visits, hooks with and without a context and their order, fresh data per visit, memory kept across visits and set from outside, changes during a visit, a hook that changes the state, states that cannot be built, left or entered, and copies |
