@@ -3,6 +3,11 @@
 
 [December 2026](Design-2026-12) · [November 2026](Design-2026-11) · [All design documents](Design-documents)
 
+## [2026-12-02](Design-2026-12-02)
+
+- [feat(simulation): stable body handles in World with swap-remove](2026-12-02-kinetra-141-feat-simulation-stable-body-handles-in-world-wit) · [#141](https://github.com/SMB-M87/Kinetra/pull/141)
+- [feat(simulation): BoundsCache, OverlapSweep and WideQuery, a broad phase outside World](2026-12-02-kinetra-140-feat-simulation-boundscache-overlapsweep-and-wid) · [#140](https://github.com/SMB-M87/Kinetra/pull/140)
+
 ## [2026-12-01](Design-2026-12-01)
 
 - [Relinked code comments follow the formatter](2026-12-01-wiki-relink-format) · implemented
