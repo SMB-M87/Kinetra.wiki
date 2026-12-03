@@ -5,6 +5,7 @@
 
 ## [2026-12-03](Design-2026-12-03)
 
+- [feat(runtime): draw_body and draw_heading from Demo](2026-12-03-kinetra-154-feat-runtime-draw-body-and-draw-heading-from-dem) · [#154](https://github.com/SMB-M87/Kinetra/pull/154)
 - [feat(simulation): ChunkCache, box_body and circle_body from Demo](2026-12-03-kinetra-153-feat-simulation-chunkcache-box-body-and-circle-b) · [#153](https://github.com/SMB-M87/Kinetra/pull/153)
 
 ## [2026-12-02](Design-2026-12-02)
