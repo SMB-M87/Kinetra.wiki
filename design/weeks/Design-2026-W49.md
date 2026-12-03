@@ -5,6 +5,7 @@
 
 ## [2026-12-03](Design-2026-12-03)
 
+- [perf(simulation): skip SpatialGrid's floors for a grid without cells](2026-12-03-kinetra-176-perf-simulation-skip-spatialgrid-s-floors-for-a) · [#176](https://github.com/SMB-M87/Kinetra/pull/176)
 - [refactor(steering): give tangent_steer its tuning in world units as TangentSteering (R6)](2026-12-03-kinetra-175-refactor-steering-give-tangent-steer-its-tuning) · [#175](https://github.com/SMB-M87/Kinetra/pull/175)
 - [refactor(steering): make steering's speed floors, the overlap push and the route lookahead parameters (R3, R4, R5)](2026-12-03-kinetra-174-refactor-steering-make-steering-s-speed-floors-t) · [#174](https://github.com/SMB-M87/Kinetra/pull/174)
 - [refactor(avoidance): make the solver's tolerances and the feasibility threshold parameters (R2)](2026-12-03-kinetra-173-refactor-avoidance-make-the-solver-s-tolerances) · [#173](https://github.com/SMB-M87/Kinetra/pull/173)
