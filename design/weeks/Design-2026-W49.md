@@ -5,6 +5,7 @@
 
 ## [2026-12-03](Design-2026-12-03)
 
+- [docs(tests): trim the test map to one line per suite](2026-12-03-kinetra-158-docs-tests-trim-the-test-map-to-one-line-per-sui) · [#158](https://github.com/SMB-M87/Kinetra/pull/158)
 - [docs(simulation): trim the module README to its core](2026-12-03-kinetra-157-docs-simulation-trim-the-module-readme-to-its-co) · [#157](https://github.com/SMB-M87/Kinetra/pull/157)
 - [refactor(runtime): remove debug_view.h and Runtime's own drawing, pacing and read-back, step 3 of 3](2026-12-03-kinetra-156-refactor-runtime-remove-debug-view-h-and-runtime) · [#156](https://github.com/SMB-M87/Kinetra/pull/156)
 - [refactor(runtime): public Runtime parts and debug_view.h split, step 1 of 3](2026-12-03-kinetra-155-refactor-runtime-public-runtime-parts-and-debug) · [#155](https://github.com/SMB-M87/Kinetra/pull/155)
