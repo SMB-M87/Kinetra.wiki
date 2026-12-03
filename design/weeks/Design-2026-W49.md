@@ -3,6 +3,10 @@
 
 [December 2026](Design-2026-12) · [November 2026](Design-2026-11) · [All design documents](Design-documents)
 
+## [2026-12-03](Design-2026-12-03)
+
+- [feat(simulation): ChunkCache, box_body and circle_body from Demo](2026-12-03-kinetra-153-feat-simulation-chunkcache-box-body-and-circle-b) · [#153](https://github.com/SMB-M87/Kinetra/pull/153)
+
 ## [2026-12-02](Design-2026-12-02)
 
 - [feat(simulation): Navigation's index cell and tolerances from its resolution](2026-12-02-kinetra-152-feat-simulation-navigation-s-index-cell-and-tole) · [#152](https://github.com/SMB-M87/Kinetra/pull/152)
