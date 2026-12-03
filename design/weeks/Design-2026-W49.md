@@ -5,6 +5,8 @@
 
 ## [2026-12-03](Design-2026-12-03)
 
+- [fix(launcher): no default footer place in MenuLayout::footer_center](2026-12-03-kinetra-180-fix-launcher-no-default-footer-place-in-menulayo) · [#180](https://github.com/SMB-M87/Kinetra/pull/180)
+- [fix(simulation): relative avoidance velocity tolerance of 4 float epsilons](2026-12-03-kinetra-179-fix-simulation-relative-avoidance-velocity-toler) · [#179](https://github.com/SMB-M87/Kinetra/pull/179)
 - [feat(simulation): rounding guards relative to their magnitudes behind ToleranceMode](2026-12-03-kinetra-178-feat-simulation-rounding-guards-relative-to-thei) · [#178](https://github.com/SMB-M87/Kinetra/pull/178)
 - [perf(simulation): read WeightedGrid cells as bytes and each A* point once](2026-12-03-kinetra-177-perf-simulation-read-weightedgrid-cells-as-bytes) · [#177](https://github.com/SMB-M87/Kinetra/pull/177)
 - [perf(simulation): skip SpatialGrid's floors for a grid without cells](2026-12-03-kinetra-176-perf-simulation-skip-spatialgrid-s-floors-for-a) · [#176](https://github.com/SMB-M87/Kinetra/pull/176)
