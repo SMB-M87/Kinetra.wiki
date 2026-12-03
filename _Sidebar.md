@@ -9,8 +9,9 @@
 </details>
 
 <details open>
-<summary><b>Modules and tools</b> (4)</summary>
+<summary><b>Modules and tools</b> (5)</summary>
 
+- [Experiment](Experiment)
 - [Runtime and launcher](Runtime)
 - [Simulation](Simulation)
 - [Core tests](Tests)
@@ -58,10 +59,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (110)</summary>
+<summary><b>Design documents</b> (111)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (35)
+- [December 2026](Design-2026-12) (36)
 - [November 2026](Design-2026-11) (75)
 
 </details>
