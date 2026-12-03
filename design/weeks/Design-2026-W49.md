@@ -5,6 +5,7 @@
 
 ## [2026-12-03](Design-2026-12-03)
 
+- [test(simulation): power-of-two scaling, bit for bit, and the constants that break it](2026-12-03-kinetra-164-test-simulation-power-of-two-scaling-bit-for-bit) · [#164](https://github.com/SMB-M87/Kinetra/pull/164)
 - [feat(experiment): run an experiment's matrix on a pool of threads](2026-12-03-kinetra-163-feat-experiment-run-an-experiment-s-matrix-on-a) · [#163](https://github.com/SMB-M87/Kinetra/pull/163)
 - [feat(simulation): ProgressWindows, waiting by displacement over windows of time](2026-12-03-kinetra-162-feat-simulation-progresswindows-waiting-by-displ) · [#162](https://github.com/SMB-M87/Kinetra/pull/162)
 - [feat(experiment): paired statistics for comparing builds over seeds](2026-12-03-kinetra-161-feat-experiment-paired-statistics-for-comparing) · [#161](https://github.com/SMB-M87/Kinetra/pull/161)
