@@ -6,6 +6,7 @@
 ## [2026-12-03](Design-2026-12-03)
 
 - [feat(experiment): run an experiment's matrix on a pool of threads](2026-12-03-kinetra-163-feat-experiment-run-an-experiment-s-matrix-on-a) · [#163](https://github.com/SMB-M87/Kinetra/pull/163)
+- [feat(simulation): ProgressWindows, waiting by displacement over windows of time](2026-12-03-kinetra-162-feat-simulation-progresswindows-waiting-by-displ) · [#162](https://github.com/SMB-M87/Kinetra/pull/162)
 - [feat(experiment): paired statistics for comparing builds over seeds](2026-12-03-kinetra-161-feat-experiment-paired-statistics-for-comparing) · [#161](https://github.com/SMB-M87/Kinetra/pull/161)
 - [docs(tools): trim the tools guide to what each script is for](2026-12-03-kinetra-160-docs-tools-trim-the-tools-guide-to-what-each-scr) · [#160](https://github.com/SMB-M87/Kinetra/pull/160)
 - [docs(runtime): trim the module README to its core](2026-12-03-kinetra-159-docs-runtime-trim-the-module-readme-to-its-core) · [#159](https://github.com/SMB-M87/Kinetra/pull/159)
