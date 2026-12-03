@@ -21,7 +21,7 @@ Choose a skill below to see example requests and expected results. Each guide li
 | --- | --- | --- |
 | [feature](Skill-feature) | Run a change through the full development cycle, up to an open pull request or a stack of them | At the start of every change, or `/feature` |
 | [grilling](Skill-grilling) | Settle open decisions with the user in rounds of forms | On request, or from `feature` |
-| [verify](Skill-verify) | Choose checks by impact and confirm pull request CI for full verification | After changes, before committing |
+| [verify](Skill-verify) | Choose checks by impact from the impact tables (in Lab with `verify_impact.py`) and confirm pull request CI for full verification | After changes, before committing |
 | [doc-module](Skill-doc-module) | Write a module README and `///` header summaries | On request, or from `feature` |
 | [refactor](Skill-refactor) | Behavior-preserving restructuring in tested steps | On request, or scheduled by a pull request's plan |
 | [pr-feedback](Skill-pr-feedback) | Process feedback already posted on GitHub | In the author’s session once there is feedback to handle |

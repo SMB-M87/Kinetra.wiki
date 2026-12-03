@@ -56,7 +56,7 @@ Every change follows the [workflow](Workflow); the `feature` skill walks through
 
 ## Verification by impact
 
-Choose the lowest level that covers the change; commands are in [testing](Testing#verification-levels), Lab's table in [Verification in Lab](https://github.com/SMB-M87/Kinetra-Lab/wiki/Agent-guide#verification-in-lab).
+Choose the lowest level that covers the change; commands are in [testing](Testing#verification-levels), Kinetra's targets in its [impact table](Tools-verify-impact), Lab's in [Verification in Lab](https://github.com/SMB-M87/Kinetra-Lab/wiki/Agent-guide#verification-in-lab).
 
 | Level | When | What to run |
 | --- | --- | --- |

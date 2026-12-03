@@ -31,7 +31,7 @@ On a stack, verification uses the pull request’s actual base and includes any 
 
 ## How it works
 
-1. The agent examines committed, uncommitted and untracked changes in each affected repository. The highest-impact file determines the level. Final verification of a code branch uses Full.
+1. The agent examines committed, uncommitted and untracked changes in each affected repository. The highest-impact file determines the level. Final verification of a code branch uses Full. The targets and tests come from each repository's impact table ([Kinetra's](Tools-verify-impact)); in Kinetra-Lab, its `verify_impact.py` reads both tables and prints, or runs, the commands.
 2. At every level it runs `tools/check_copies.py` to find old names and wording, and `git grep` for each key word the change makes stale, which also finds code comments. Then it runs the checks for that level. For Full it checks the pull request CI on Ubuntu and on Windows (GCC and Clang), and reports any checks still pending. A visual change also gets a screenshot and refreshed captures as required by the media guides. [Verification levels](Testing#verification-levels) · [Media rules](Agent-guide#repository-documentation)
 3. You get a result per command, with the failing test or blocker where applicable.
 

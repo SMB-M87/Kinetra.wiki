@@ -5,6 +5,7 @@
 
 ## [2026-12-03](Design-2026-12-03)
 
+- [feat(tools): Kinetra's targeted tests as a table in Lab's impact format](2026-12-03-kinetra-182-feat-tools-kinetra-s-targeted-tests-as-a-table-i) · [#182](https://github.com/SMB-M87/Kinetra/pull/182)
 - [fix(tools): cloud setup installs past a refused apt source and names a dpkg failure](2026-12-03-kinetra-181-fix-tools-cloud-setup-installs-past-a-refused-ap) · [#181](https://github.com/SMB-M87/Kinetra/pull/181)
 - [fix(launcher): no default footer place in MenuLayout::footer_center](2026-12-03-kinetra-180-fix-launcher-no-default-footer-place-in-menulayo) · [#180](https://github.com/SMB-M87/Kinetra/pull/180)
 - [fix(simulation): relative avoidance velocity tolerance of 4 float epsilons](2026-12-03-kinetra-179-fix-simulation-relative-avoidance-velocity-toler) · [#179](https://github.com/SMB-M87/Kinetra/pull/179)

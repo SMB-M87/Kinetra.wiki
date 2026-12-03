@@ -9,13 +9,14 @@
 </details>
 
 <details open>
-<summary><b>Modules and tools</b> (5)</summary>
+<summary><b>Modules and tools</b> (6)</summary>
 
 - [Experiment](Experiment)
 - [Runtime and launcher](Runtime)
 - [Simulation](Simulation)
 - [Core tests](Tests)
 - [Tools](Tools)
+- [Verification by impact: Kinetra's table](Tools-verify-impact)
 
 </details>
 
@@ -59,10 +60,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (124)</summary>
+<summary><b>Design documents</b> (125)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (49)
+- [December 2026](Design-2026-12) (50)
 - [November 2026](Design-2026-11) (75)
 
 </details>
