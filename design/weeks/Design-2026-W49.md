@@ -5,6 +5,7 @@
 
 ## [2026-12-04](Design-2026-12-04)
 
+- [feat(simulation): exact orientation predicates behind a Predicates setting](2026-12-04-kinetra-194-feat-simulation-exact-orientation-predicates-beh) · [#194](https://github.com/SMB-M87/Kinetra/pull/194)
 - [fix(steering): bounded escape backs off the way it came, not along the neighbor's heading](2026-12-04-kinetra-193-fix-steering-bounded-escape-backs-off-the-way-it) · [#193](https://github.com/SMB-M87/Kinetra/pull/193)
 - [fix(steering): bounded escape follows seek within the clearance of a neighbor that drives away](2026-12-04-kinetra-192-fix-steering-bounded-escape-follows-seek-within) · [#192](https://github.com/SMB-M87/Kinetra/pull/192)
 - [docs(agents): verify what a change touches, measure for decisions, refresh media on request](2026-12-04-kinetra-191-docs-agents-verify-what-a-change-touches-measure) · [#191](https://github.com/SMB-M87/Kinetra/pull/191)
