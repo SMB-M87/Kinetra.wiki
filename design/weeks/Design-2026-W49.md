@@ -5,6 +5,7 @@
 
 ## [2026-12-04](Design-2026-12-04)
 
+- [feat(simulation): any-angle routes (Theta*) on WeightedGrid and Navigation](2026-12-04-kinetra-208-feat-simulation-any-angle-routes-theta-on-weight) · [#208](https://github.com/SMB-M87/Kinetra/pull/208)
 - [feat(simulation): path smoothing by shortcut, funnel and centripetal Catmull-Rom](2026-12-04-kinetra-207-feat-simulation-path-smoothing-by-shortcut-funne) · [#207](https://github.com/SMB-M87/Kinetra/pull/207)
 - [feat(simulation): roadmap, reservations in space and time, and SIPP](2026-12-04-kinetra-206-feat-simulation-roadmap-reservations-in-space-an) · [#206](https://github.com/SMB-M87/Kinetra/pull/206)
 - [fix(simulation): step aside for a cornered neighbor whose goal the agent holds](2026-12-04-kinetra-205-fix-simulation-step-aside-for-a-cornered-neighbo) · [#205](https://github.com/SMB-M87/Kinetra/pull/205)

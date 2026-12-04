@@ -108,8 +108,8 @@ flowchart TD
 | [broad_phase.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/simulation/broad_phase.h) | `BoundsCache`, `OverlapSweep`, `WideQuery` |
 | [collision_grid.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/simulation/collision_grid.h) | Bodies and segments against an occupancy grid; cell of a position and back |
 | [chunk_cache.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/simulation/chunk_cache.h) | The resident chunks of a world generated around a view |
-| [navigation.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/simulation/navigation.h) | A* over swept circular clearance, string pulling, `route_target` |
-| [weighted_grid.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/simulation/weighted_grid.h) | Congestion-weighted A* with a rectangular footprint; merged free-space borders |
+| [navigation.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/simulation/navigation.h) | A* and Theta* over swept circular clearance, string pulling, `route_target` |
+| [weighted_grid.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/simulation/weighted_grid.h) | Congestion-weighted A* and Theta* with a rectangular footprint; merged free-space borders |
 | [box_route.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/simulation/box_route.h) | A box's grid route around other boxes; where a box fits in a cell |
 | [roadmap.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/simulation/roadmap.h) | A graph of positions and straight moves; the roadmap of a footprint on a `WeightedGrid`, any-angle within a sight range |
 | [reservations.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/simulation/reservations.h) | Reservations of trajectories in continuous space and time, their blocked departures, and SIPP on a roadmap |
