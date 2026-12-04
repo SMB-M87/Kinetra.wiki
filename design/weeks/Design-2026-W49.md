@@ -5,6 +5,7 @@
 
 ## [2026-12-04](Design-2026-12-04)
 
+- [fix(steering): bounded escape backs off the way it came, not along the neighbor's heading](2026-12-04-kinetra-193-fix-steering-bounded-escape-backs-off-the-way-it) · [#193](https://github.com/SMB-M87/Kinetra/pull/193)
 - [fix(steering): bounded escape follows seek within the clearance of a neighbor that drives away](2026-12-04-kinetra-192-fix-steering-bounded-escape-follows-seek-within) · [#192](https://github.com/SMB-M87/Kinetra/pull/192)
 - [docs(agents): verify what a change touches, measure for decisions, refresh media on request](2026-12-04-kinetra-191-docs-agents-verify-what-a-change-touches-measure) · [#191](https://github.com/SMB-M87/Kinetra/pull/191)
 - [feat(simulation): the bounded escape reads walls, backs off and lets one of two give way (Lab #244)](2026-12-04-kinetra-190-feat-simulation-the-bounded-escape-reads-walls-b) · [#190](https://github.com/SMB-M87/Kinetra/pull/190)
