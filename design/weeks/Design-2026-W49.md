@@ -5,6 +5,7 @@
 
 ## [2026-12-04](Design-2026-12-04)
 
+- [docs(agents): verify what a change touches, measure for decisions, refresh media on request](2026-12-04-kinetra-191-docs-agents-verify-what-a-change-touches-measure) · [#191](https://github.com/SMB-M87/Kinetra/pull/191)
 - [fix(simulation): the bounded escape slides instead of standing and shares the correction](2026-12-04-kinetra-189-fix-simulation-the-bounded-escape-slides-instead) · [#189](https://github.com/SMB-M87/Kinetra/pull/189)
 - [feat(simulation): SteerAvoidance::bounded_escape replaces the edge avoidance (Lab #244, step 8)](2026-12-04-kinetra-188-feat-simulation-steeravoidance-bounded-escape-re) · [#188](https://github.com/SMB-M87/Kinetra/pull/188)
 - [fix(simulation): FlushExit::at_touch, a box move leaves a flush axis only at touching (Lab #244, step 8)](2026-12-04-kinetra-187-fix-simulation-flushexit-at-touch-a-box-move-lea) · [#187](https://github.com/SMB-M87/Kinetra/pull/187)
