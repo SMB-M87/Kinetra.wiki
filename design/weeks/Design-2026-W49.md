@@ -5,6 +5,7 @@
 
 ## [2026-12-04](Design-2026-12-04)
 
+- [feat(simulation): rectangular min-cost assignment by the Hungarian method](2026-12-04-kinetra-204-feat-simulation-rectangular-min-cost-assignment) · [#204](https://github.com/SMB-M87/Kinetra/pull/204)
 - [feat(simulation): strongly connected components and a wait-for graph](2026-12-04-kinetra-203-feat-simulation-strongly-connected-components-an) · [#203](https://github.com/SMB-M87/Kinetra/pull/203)
 - [fix(simulation): a standing obstacle beyond the target blocks no way to it](2026-12-04-kinetra-202-fix-simulation-a-standing-obstacle-beyond-the-ta) · [#202](https://github.com/SMB-M87/Kinetra/pull/202)
 - [fix(simulation): one of two movers whose goals lie within each other steps aside](2026-12-04-kinetra-201-fix-simulation-one-of-two-movers-whose-goals-lie) · [#201](https://github.com/SMB-M87/Kinetra/pull/201)
