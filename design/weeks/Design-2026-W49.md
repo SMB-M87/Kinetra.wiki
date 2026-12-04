@@ -5,6 +5,7 @@
 
 ## [2026-12-04](Design-2026-12-04)
 
+- [fix(simulation): a standing obstacle beyond the target blocks no way to it](2026-12-04-kinetra-202-fix-simulation-a-standing-obstacle-beyond-the-ta) · [#202](https://github.com/SMB-M87/Kinetra/pull/202)
 - [fix(simulation): one of two movers whose goals lie within each other steps aside](2026-12-04-kinetra-201-fix-simulation-one-of-two-movers-whose-goals-lie) · [#201](https://github.com/SMB-M87/Kinetra/pull/201)
 - [feat(simulation): cooperative pairs brake together under the avoidance guarantee](2026-12-04-kinetra-200-feat-simulation-cooperative-pairs-brake-together) · [#200](https://github.com/SMB-M87/Kinetra/pull/200)
 - [fix(simulation): steer for a waypoint alike in every order of the obstacles](2026-12-04-kinetra-199-fix-simulation-steer-for-a-waypoint-alike-in-eve) · [#199](https://github.com/SMB-M87/Kinetra/pull/199)
