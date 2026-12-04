@@ -5,6 +5,7 @@
 
 ## [2026-12-04](Design-2026-12-04)
 
+- [feat(simulation): SteerAvoidance::edge, steer()'s avoidance without the limit cycle (Lab #244, step 8)](2026-12-04-kinetra-185-feat-simulation-steeravoidance-edge-steer-s-avoi) · [#185](https://github.com/SMB-M87/Kinetra/pull/185)
 - [feat(simulation): box_pair_time_of_impact, the time of impact of two moving boxes](2026-12-04-kinetra-184-feat-simulation-box-pair-time-of-impact-the-time) · [#184](https://github.com/SMB-M87/Kinetra/pull/184)
 - [feat(simulation): integrate_velocity and the exact relaxation of time constants](2026-12-04-kinetra-183-feat-simulation-integrate-velocity-and-the-exact) · [#183](https://github.com/SMB-M87/Kinetra/pull/183)
 
