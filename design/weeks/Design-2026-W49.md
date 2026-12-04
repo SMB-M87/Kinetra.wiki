@@ -5,6 +5,7 @@
 
 ## [2026-12-04](Design-2026-12-04)
 
+- [feat(simulation): roadmap, reservations in space and time, and SIPP](2026-12-04-kinetra-206-feat-simulation-roadmap-reservations-in-space-an) · [#206](https://github.com/SMB-M87/Kinetra/pull/206)
 - [fix(simulation): step aside for a cornered neighbor whose goal the agent holds](2026-12-04-kinetra-205-fix-simulation-step-aside-for-a-cornered-neighbo) · [#205](https://github.com/SMB-M87/Kinetra/pull/205)
 - [feat(simulation): rectangular min-cost assignment by the Hungarian method](2026-12-04-kinetra-204-feat-simulation-rectangular-min-cost-assignment) · [#204](https://github.com/SMB-M87/Kinetra/pull/204)
 - [feat(simulation): strongly connected components and a wait-for graph](2026-12-04-kinetra-203-feat-simulation-strongly-connected-components-an) · [#203](https://github.com/SMB-M87/Kinetra/pull/203)
