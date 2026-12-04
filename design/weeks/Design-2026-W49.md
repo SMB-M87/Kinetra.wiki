@@ -5,6 +5,7 @@
 
 ## [2026-12-04](Design-2026-12-04)
 
+- [feat(simulation): SteerAvoidance::bounded_escape replaces the edge avoidance (Lab #244, step 8)](2026-12-04-kinetra-188-feat-simulation-steeravoidance-bounded-escape-re) · [#188](https://github.com/SMB-M87/Kinetra/pull/188)
 - [fix(simulation): FlushExit::at_touch, a box move leaves a flush axis only at touching (Lab #244, step 8)](2026-12-04-kinetra-187-fix-simulation-flushexit-at-touch-a-box-move-lea) · [#187](https://github.com/SMB-M87/Kinetra/pull/187)
 - [feat(simulation): translate for PassingCoordinator and RouteFollower (floating origin)](2026-12-04-kinetra-186-feat-simulation-translate-for-passingcoordinator) · [#186](https://github.com/SMB-M87/Kinetra/pull/186)
 - [feat(simulation): SteerAvoidance::edge, steer()'s avoidance without the limit cycle (Lab #244, step 8)](2026-12-04-kinetra-185-feat-simulation-steeravoidance-edge-steer-s-avoi) · [#185](https://github.com/SMB-M87/Kinetra/pull/185)
