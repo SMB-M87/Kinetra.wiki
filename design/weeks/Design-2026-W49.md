@@ -3,6 +3,10 @@
 
 [December 2026](Design-2026-12) · [November 2026](Design-2026-11) · [All design documents](Design-documents)
 
+## [2026-12-04](Design-2026-12-04)
+
+- [feat(simulation): integrate_velocity and the exact relaxation of time constants](2026-12-04-kinetra-183-feat-simulation-integrate-velocity-and-the-exact) · [#183](https://github.com/SMB-M87/Kinetra/pull/183)
+
 ## [2026-12-03](Design-2026-12-03)
 
 - [feat(tools): Kinetra's targeted tests as a table in Lab's impact format](2026-12-03-kinetra-182-feat-tools-kinetra-s-targeted-tests-as-a-table-i) · [#182](https://github.com/SMB-M87/Kinetra/pull/182)
