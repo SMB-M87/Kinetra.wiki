@@ -5,6 +5,7 @@
 
 ## [2026-12-04](Design-2026-12-04)
 
+- [fix(simulation): steer for a waypoint alike in every order of the obstacles](2026-12-04-kinetra-199-fix-simulation-steer-for-a-waypoint-alike-in-eve) · [#199](https://github.com/SMB-M87/Kinetra/pull/199)
 - [feat(simulation): pass a waypoint within a neighbor's widened bounds under the bounded escape](2026-12-04-kinetra-198-feat-simulation-pass-a-waypoint-within-a-neighbo) · [#198](https://github.com/SMB-M87/Kinetra/pull/198)
 - [feat(simulation): guaranteed reciprocal avoidance behind AvoidanceGuarantee::hard](2026-12-04-kinetra-197-feat-simulation-guaranteed-reciprocal-avoidance) · [#197](https://github.com/SMB-M87/Kinetra/pull/197)
 - [feat(simulation): bounded escape steps out of the way of a neighbor given its goal](2026-12-04-kinetra-196-feat-simulation-bounded-escape-steps-out-of-the) · [#196](https://github.com/SMB-M87/Kinetra/pull/196)
