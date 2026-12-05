@@ -9,8 +9,10 @@
 </details>
 
 <details open>
-<summary><b>Modules and tools</b> (6)</summary>
+<summary><b>Modules and tools</b> (8)</summary>
 
+- [Contributing](CONTRIBUTING)
+- [Security policy](SECURITY)
 - [Experiment](Experiment)
 - [Runtime and launcher](Runtime)
 - [Simulation](Simulation)
@@ -33,12 +35,13 @@
 </details>
 
 <details open>
-<summary><b>Way of working</b> (6)</summary>
+<summary><b>Way of working</b> (7)</summary>
 
 - [Agent guide](Agent-guide)
 - [C++ and CMake conventions](Conventions)
 - [Development and verification](Development)
 - [Documentation guide](Documentation)
+- [GitHub in the process](Github)
 - [Testing and verification](Testing)
 - [Development workflow](Workflow)
 
@@ -60,10 +63,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (161)</summary>
+<summary><b>Design documents</b> (162)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (86)
+- [December 2026](Design-2026-12) (87)
 - [November 2026](Design-2026-11) (75)
 
 </details>

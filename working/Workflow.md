@@ -3,7 +3,7 @@
 
 *Published from [`docs/workflow.md`](https://github.com/SMB-M87/Kinetra/blob/main/docs/workflow.md). Edit it there: this page is rewritten after every merge to `main`.*
 
-How a change moves from idea to merge in Kinetra and Kinetra-Lab. The `feature` skill runs these steps; the rules behind them are in the [agent guide](Agent-guide).
+How a change moves from idea to merge in Kinetra and Kinetra-Lab. The `feature` skill runs these steps; the rules behind them are in the [agent guide](Agent-guide), and where each step leaves its trace on GitHub, including the work of agents, is in [GitHub in the process](Github).
 
 ## Table of contents
 
@@ -14,7 +14,7 @@ How a change moves from idea to merge in Kinetra and Kinetra-Lab. The `feature` 
 - [Stacked pull requests](#stacked-pull-requests)
 - [Changes across Kinetra and Lab](#changes-across-kinetra-and-lab)
 
-[Project overview](Project-overview) · [Documentation index](Home) · [Agent rules](Agent-guide)
+[Project overview](Project-overview) · [Documentation index](Home) · [Agent rules](Agent-guide) · [GitHub in the process](Github)
 
 ## The cycle
 
@@ -40,7 +40,7 @@ flowchart LR
 
 *Takeaway:* the pull request is the record of a change; after the merge its description is the change's page in the wiki.
 
-1. **Understand.** Work starts from an [issue](https://github.com/SMB-M87/Kinetra/issues) or a request from the user. Read the issue, the sections of the agent guide's routing table that the task needs, the code, tests and docs around the change, and the [review checklist](Skill-pr-review-checklist). Search the issues of both repositories for the topic. Facts you can look up are your job; decisions are the user's.
+1. **Understand.** Work starts from an [issue](https://github.com/SMB-M87/Kinetra/issues), a discussion or a request from the user; the pull request links the issue or discussion it came from ([linking](Github#linking-across-the-two-repositories)). Read the issue, the sections of the agent guide's routing table that the task needs, the code, tests and docs around the change, and the [review checklist](Skill-pr-review-checklist). Search the issues of both repositories for the topic. Facts you can look up are your job; decisions are the user's.
 2. **Plan, for a design choice.** A change with a design choice gets a written plan before the code: a new mechanism or public API, a boundary between modules or repositories, a data format, or a choice between real alternatives. Write it at the top of the pull request description ([template](#the-pull-request-description)) and open the pull request as a draft early, so the plan can be read. Settle load-bearing decisions with the user first (`grilling` when there are several). A decision that sets a rule for later changes (hard to reverse, surprising without context, a real trade-off) also goes into the current documentation as a rule: the [architecture](Architecture), the [conventions](Conventions) or a contract page. A bug fix, a small refactor or a tuning change needs no plan: its description says what and why.
 3. **Test plan.** List the scenarios each goal affects and the check that proves each one, following the [rules for tests](Testing#rules-for-tests). A bug fix starts with a test that fails; a refactor starts with tests that pin the current behavior.
 4. **Implement** in small steps that compile and keep the tests passing. Refactoring and behavior change go in separate commits. Write `///` summaries and *why*-comments while the reasoning is fresh ([guide](Documentation#code-comments)). An unrelated bug becomes an issue, not part of this change.
@@ -51,7 +51,7 @@ flowchart LR
 
 ## The pull request description
 
-Write it to a scratch file, never into the repository. After the merge, the `wiki-history` workflow copies it to the wiki as the change's design page ([tool](Tools#wiki_designpy)), so it must make sense on its own.
+Write it to a scratch file, never into the repository; a pull request opened in the browser starts from `.github/pull_request_template.md`, a copy of the template below that changes with it. After the merge, the `wiki-history` workflow copies it to the wiki as the change's design page ([tool](Tools#wiki_designpy)), so it must make sense on its own.
 
 ```markdown
 <!-- Only for a change with a design choice: -->
@@ -76,6 +76,7 @@ Commands and results, failure evidence for new critical tests, checks still pend
 
 ## Review notes
 The author's findings and how they were resolved; remaining limits, merge order.
+Sessions: a link to each agent session that wrote, reviewed or answered feedback on it.
 ```
 
 A step of a stack starts with its place in the stack and "merge after #<n>"; the plan sits on the first step.

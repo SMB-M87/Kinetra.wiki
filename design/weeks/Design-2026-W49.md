@@ -5,6 +5,7 @@
 
 ## [2026-12-05](Design-2026-12-05)
 
+- [docs(workflow): GitHub in the process and the trail of agent work](2026-12-05-kinetra-234-docs-workflow-github-in-the-process-and-the-trai) · [#234](https://github.com/SMB-M87/Kinetra/pull/234)
 - [feat(simulation): guarantee mutations for a check of the guarantee gates](2026-12-05-kinetra-225-feat-simulation-guarantee-mutations-for-a-check) · [#225](https://github.com/SMB-M87/Kinetra/pull/225)
 - [perf(simulation): pursuit game distances from a table built once](2026-12-05-kinetra-224-perf-simulation-pursuit-game-distances-from-a-ta) · [#224](https://github.com/SMB-M87/Kinetra/pull/224)
 - [feat(experiment): CMA-ES with ask and tell, and standard_normal (Kinetra-Lab#248 step 5)](2026-12-05-kinetra-216-feat-experiment-cma-es-with-ask-and-tell-and-sta) · [#216](https://github.com/SMB-M87/Kinetra/pull/216)
