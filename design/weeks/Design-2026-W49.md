@@ -5,6 +5,7 @@
 
 ## [2026-12-05](Design-2026-12-05)
 
+- [feat(simulation): Monte Carlo tree search over SearchGame](2026-12-05-kinetra-215-feat-simulation-monte-carlo-tree-search-over-sea) · [#215](https://github.com/SMB-M87/Kinetra/pull/215)
 - [feat(simulation): pursuit game on a graph and retrograde analysis](2026-12-05-kinetra-214-feat-simulation-pursuit-game-on-a-graph-and-retr) · [#214](https://github.com/SMB-M87/Kinetra/pull/214)
 - [feat(simulation): alpha-beta game search with iterative deepening](2026-12-05-kinetra-213-feat-simulation-alpha-beta-game-search-with-iter) · [#213](https://github.com/SMB-M87/Kinetra/pull/213)
 - [feat(simulation): a distance field that marches from several goals](2026-12-05-kinetra-212-feat-simulation-a-distance-field-that-marches-fr) · [#212](https://github.com/SMB-M87/Kinetra/pull/212)
