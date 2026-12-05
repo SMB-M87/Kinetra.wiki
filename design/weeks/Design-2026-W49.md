@@ -3,6 +3,11 @@
 
 [December 2026](Design-2026-12) · [November 2026](Design-2026-11) · [All design documents](Design-documents)
 
+## [2026-12-05](Design-2026-12-05)
+
+- [feat(simulation): alpha-beta game search with iterative deepening](2026-12-05-kinetra-213-feat-simulation-alpha-beta-game-search-with-iter) · [#213](https://github.com/SMB-M87/Kinetra/pull/213)
+- [feat(simulation): a distance field that marches from several goals](2026-12-05-kinetra-212-feat-simulation-a-distance-field-that-marches-fr) · [#212](https://github.com/SMB-M87/Kinetra/pull/212)
+
 ## [2026-12-04](Design-2026-12-04)
 
 - [feat(simulation): fast marching flow field and slot velocity tracking](2026-12-04-kinetra-211-feat-simulation-fast-marching-flow-field-and-slo) · [#211](https://github.com/SMB-M87/Kinetra/pull/211)
