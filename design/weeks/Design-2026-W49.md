@@ -5,6 +5,7 @@
 
 ## [2026-12-05](Design-2026-12-05)
 
+- [docs(media): the launcher clip shows Lab's four applications](2026-12-05-kinetra-235-docs-media-the-launcher-clip-shows-lab-s-four-ap) · [#235](https://github.com/SMB-M87/Kinetra/pull/235)
 - [docs(workflow): GitHub in the process and the trail of agent work](2026-12-05-kinetra-234-docs-workflow-github-in-the-process-and-the-trai) · [#234](https://github.com/SMB-M87/Kinetra/pull/234)
 - [feat(simulation): guarantee mutations for a check of the guarantee gates](2026-12-05-kinetra-225-feat-simulation-guarantee-mutations-for-a-check) · [#225](https://github.com/SMB-M87/Kinetra/pull/225)
 - [perf(simulation): pursuit game distances from a table built once](2026-12-05-kinetra-224-perf-simulation-pursuit-game-distances-from-a-ta) · [#224](https://github.com/SMB-M87/Kinetra/pull/224)
