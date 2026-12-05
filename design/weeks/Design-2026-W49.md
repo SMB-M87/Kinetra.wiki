@@ -5,6 +5,7 @@
 
 ## [2026-12-05](Design-2026-12-05)
 
+- [feat(simulation): guarantee mutations for a check of the guarantee gates](2026-12-05-kinetra-225-feat-simulation-guarantee-mutations-for-a-check) · [#225](https://github.com/SMB-M87/Kinetra/pull/225)
 - [feat(experiment): CMA-ES with ask and tell, and standard_normal (Kinetra-Lab#248 step 5)](2026-12-05-kinetra-216-feat-experiment-cma-es-with-ask-and-tell-and-sta) · [#216](https://github.com/SMB-M87/Kinetra/pull/216)
 - [feat(simulation): Monte Carlo tree search over SearchGame](2026-12-05-kinetra-215-feat-simulation-monte-carlo-tree-search-over-sea) · [#215](https://github.com/SMB-M87/Kinetra/pull/215)
 - [feat(simulation): pursuit game on a graph and retrograde analysis](2026-12-05-kinetra-214-feat-simulation-pursuit-game-on-a-graph-and-retr) · [#214](https://github.com/SMB-M87/Kinetra/pull/214)
