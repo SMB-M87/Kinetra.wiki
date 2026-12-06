@@ -48,7 +48,7 @@
 </details>
 
 <details>
-<summary><b>Skills</b> (9)</summary>
+<summary><b>Skills</b> (10)</summary>
 
 - [Agent skills](Skills)
 - [doc-module](Skill-doc-module) · [steps](Skill-doc-module-steps)
@@ -57,16 +57,17 @@
 - [pr-feedback](Skill-pr-feedback) · [steps](Skill-pr-feedback-steps)
 - [pr-review](Skill-pr-review) · [steps](Skill-pr-review-steps) · [checklist](Skill-pr-review-checklist)
 - [refactor](Skill-refactor) · [steps](Skill-refactor-steps)
+- [release-review](Skill-release-review) · [steps](Skill-release-review-steps)
 - [roadmap](Skill-roadmap) · [steps](Skill-roadmap-steps)
 - [verify](Skill-verify) · [steps](Skill-verify-steps)
 
 </details>
 
 <details>
-<summary><b>Design documents</b> (168)</summary>
+<summary><b>Design documents</b> (169)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (93)
+- [December 2026](Design-2026-12) (94)
 - [November 2026](Design-2026-11) (75)
 
 </details>
