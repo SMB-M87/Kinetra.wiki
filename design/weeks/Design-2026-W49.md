@@ -3,6 +3,10 @@
 
 [December 2026](Design-2026-12) · [November 2026](Design-2026-11) · [All design documents](Design-documents)
 
+## [2026-12-06](Design-2026-12-06)
+
+- [docs(github): plan by version, and what a cloud session reaches](2026-12-06-kinetra-238-docs-github-plan-by-version-and-what-a-cloud-ses) · [#238](https://github.com/SMB-M87/Kinetra/pull/238)
+
 ## [2026-12-05](Design-2026-12-05)
 
 - [docs(github): Lab releases versions only](2026-12-05-kinetra-236-docs-github-lab-releases-versions-only) · [#236](https://github.com/SMB-M87/Kinetra/pull/236)
