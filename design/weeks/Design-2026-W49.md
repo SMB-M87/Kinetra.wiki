@@ -5,6 +5,7 @@
 
 ## [2026-12-06](Design-2026-12-06)
 
+- [docs(github): the Projects board is the plan](2026-12-06-kinetra-241-docs-github-the-projects-board-is-the-plan) · [#241](https://github.com/SMB-M87/Kinetra/pull/241)
 - [feat(tools): a workflow keeps the Projects board in step with the issues](2026-12-06-kinetra-239-feat-tools-a-workflow-keeps-the-projects-board-i) · [#239](https://github.com/SMB-M87/Kinetra/pull/239)
 - [docs(github): plan by version, and what a cloud session reaches](2026-12-06-kinetra-238-docs-github-plan-by-version-and-what-a-cloud-ses) · [#238](https://github.com/SMB-M87/Kinetra/pull/238)
 
