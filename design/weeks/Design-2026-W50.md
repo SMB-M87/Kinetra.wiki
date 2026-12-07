@@ -5,4 +5,5 @@
 
 ## [2026-12-07](Design-2026-12-07)
 
+- [One milestone name per version in both repositories](2026-12-07-kinetra-246-one-milestone-name-per-version-in-both-repositor) · [#246](https://github.com/SMB-M87/Kinetra/pull/246)
 - [Backlog, sprint and release log on the board: a Horizon field](2026-12-07-kinetra-245-backlog-sprint-and-release-log-on-the-board-a-ho) · [#245](https://github.com/SMB-M87/Kinetra/pull/245)
