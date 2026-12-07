@@ -3,7 +3,7 @@
 
 *Published from [`.agents/skills/roadmap/README.md`](https://github.com/SMB-M87/Kinetra/blob/main/.agents/skills/roadmap/README.md). Edit it there: this page is rewritten after every merge to `main`.*
 
-Keeps the backlog of Kinetra and Kinetra-Lab in GitHub issues, planned by version: ideas from a brainstorm become issues, issues get shaped until they can be picked up and get the version that would show them, and a merged pull request closes its issue.
+Keeps the backlog of Kinetra and Kinetra-Lab in GitHub issues, planned two versions ahead (the sprint and the next version), with everything else in a backlog without a version: ideas from a brainstorm become issues, issues get shaped until they can be picked up and get the version that would show them, and a merged pull request closes its issue.
 
 ## Table of contents
 
