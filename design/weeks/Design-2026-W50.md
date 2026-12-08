@@ -3,6 +3,10 @@
 
 [December 2026](Design-2026-12) · [All design documents](Design-documents)
 
+## [2026-12-08](Design-2026-12-08)
+
+- [docs(skills): review the draft Video release before a tag](2026-12-08-kinetra-248-docs-skills-review-the-draft-video-release-befor) · [#248](https://github.com/SMB-M87/Kinetra/pull/248)
+
 ## [2026-12-07](Design-2026-12-07)
 
 - [Show the sprint's order on the roadmap board](2026-12-07-kinetra-247-show-the-sprint-s-order-on-the-roadmap-board) · [#247](https://github.com/SMB-M87/Kinetra/pull/247)
