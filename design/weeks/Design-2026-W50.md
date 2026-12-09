@@ -5,6 +5,7 @@
 
 ## [2026-12-09](Design-2026-12-09)
 
+- [feat(simulation): Reynolds flocking forces and box containment](2026-12-09-kinetra-253-feat-simulation-reynolds-flocking-forces-and-box) · [#253](https://github.com/SMB-M87/Kinetra/pull/253)
 - [feat(simulation): CellGrid and an exact integer spread (#653 step 0)](2026-12-09-kinetra-252-feat-simulation-cellgrid-and-an-exact-integer-sp) · [#252](https://github.com/SMB-M87/Kinetra/pull/252)
 - [feat(simulation): the step of a heading body](2026-12-09-kinetra-251-feat-simulation-the-step-of-a-heading-body) · [#251](https://github.com/SMB-M87/Kinetra/pull/251)
 - [feat(simulation): PointIndex, an index of points beside SpatialGrid](2026-12-09-kinetra-250-feat-simulation-pointindex-an-index-of-points-be) · [#250](https://github.com/SMB-M87/Kinetra/pull/250)
