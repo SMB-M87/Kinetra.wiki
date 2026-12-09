@@ -5,6 +5,7 @@
 
 ## [2026-12-09](Design-2026-12-09)
 
+- [feat(usage): read reviews in GraphQL batches and guard the API budget](2026-12-09-kinetra-275-feat-usage-read-reviews-in-graphql-batches-and-g) · [#275](https://github.com/SMB-M87/Kinetra/pull/275)
 - [docs(orchestrate): bare /orchestrate, the 97% line and the effort-line layout](2026-12-09-kinetra-271-docs-orchestrate-bare-orchestrate-the-97-line-an) · [#271](https://github.com/SMB-M87/Kinetra/pull/271)
 - [feat(project-sync): release log per release, previews included](2026-12-09-kinetra-270-feat-project-sync-release-log-per-release-previe) · [#270](https://github.com/SMB-M87/Kinetra/pull/270)
 - [fix(ci): give the usage wiki clone a committer identity for the retry](2026-12-09-kinetra-269-fix-ci-give-the-usage-wiki-clone-a-committer-ide) · [#269](https://github.com/SMB-M87/Kinetra/pull/269)
