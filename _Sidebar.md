@@ -35,9 +35,10 @@
 </details>
 
 <details open>
-<summary><b>Way of working</b> (7)</summary>
+<summary><b>Way of working</b> (8)</summary>
 
 - [Agent guide](Agent-guide)
+- [How agents work here](Agents)
 - [C++ and CMake conventions](Conventions)
 - [Development and verification](Development)
 - [Documentation guide](Documentation)
@@ -65,10 +66,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (182)</summary>
+<summary><b>Design documents</b> (183)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (107)
+- [December 2026](Design-2026-12) (108)
 - [November 2026](Design-2026-11) (75)
 
 </details>

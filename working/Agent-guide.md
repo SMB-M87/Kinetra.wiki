@@ -27,6 +27,7 @@ Read only what the task needs, and only the sections a row names.
 
 | Task | Read |
 | --- | --- |
+| Understand how agents and the user work together, from an idea to a release | [How agents work here](Agents) |
 | Start, plan or hand over a change | The `feature` skill, and the [workflow](Workflow) section of the step you are at |
 | Build or review a change | The [review checklist](Skill-pr-review-checklist): mistakes reviews found before |
 | Write C++ or CMake | [Conventions](Conventions) |

@@ -54,6 +54,7 @@ The detailed behavior of each subsystem: units, limits, edge cases and the reaso
 | How are READMEs, diagrams and `///` comments written? | [Documentation guide](Documentation) |
 | What is being changed now, and why? | The open pull requests, and issues labelled `now`; earlier changes under [Design documents](https://github.com/SMB-M87/Kinetra/wiki/Design-documents) in the wiki |
 | What is planned next, and which ideas are waiting? | The [issues](https://github.com/SMB-M87/Kinetra/issues), by label `next`, `later` and `idea`, planned by version on the board [Kinetra roadmap](https://github.com/users/SMB-M87/projects/8) |
+| How do agents and the user work together, from an idea to a release? | [How agents work here](Agents) |
 | What rules must agents follow? | [Agent guide](Agent-guide) and [agent skills](Skills) |
 | Which mistakes did reviews find before? | The [review checklist](Skill-pr-review-checklist); its history in the [review lessons](https://github.com/SMB-M87/Kinetra/wiki/Review-lessons) |
 | Which skill fits my situation, and what will it do? | [Skills overview](Skills) and each skill's README ([template](Documentation#skill-readme-template)) |

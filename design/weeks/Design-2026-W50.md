@@ -5,6 +5,7 @@
 
 ## [2026-12-09](Design-2026-12-09)
 
+- [docs(agents): How agents work here, one teaching guide](2026-12-09-kinetra-264-docs-agents-how-agents-work-here-one-teaching-gu) · [#264](https://github.com/SMB-M87/Kinetra/pull/264)
 - [docs(agents): previews, the review loop, videos, own code first, usage and the effort line](2026-12-09-kinetra-261-docs-agents-previews-the-review-loop-videos-own) · [#261](https://github.com/SMB-M87/Kinetra/pull/261)
 - [docs(agents): write to teach, visual first, and an orchestrate skill](2026-12-09-kinetra-258-docs-agents-write-to-teach-visual-first-and-an-o) · [#258](https://github.com/SMB-M87/Kinetra/pull/258)
 - [feat(runtime): make the settings overlay's toolbar row public](2026-12-09-kinetra-256-feat-runtime-make-the-settings-overlay-s-toolbar) · [#256](https://github.com/SMB-M87/Kinetra/pull/256)
