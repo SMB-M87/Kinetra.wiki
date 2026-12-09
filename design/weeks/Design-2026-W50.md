@@ -5,6 +5,7 @@
 
 ## [2026-12-09](Design-2026-12-09)
 
+- [docs(github): compact end for agent posts, no typed footer](2026-12-09-kinetra-279-docs-github-compact-end-for-agent-posts-no-typed) · [#279](https://github.com/SMB-M87/Kinetra/pull/279)
 - [docs(orchestrate): push-notification rule and a valid milestone search](2026-12-09-kinetra-277-docs-orchestrate-push-notification-rule-and-a-va) · [#277](https://github.com/SMB-M87/Kinetra/pull/277)
 - [feat(usage): read reviews in GraphQL batches and guard the API budget](2026-12-09-kinetra-275-feat-usage-read-reviews-in-graphql-batches-and-g) · [#275](https://github.com/SMB-M87/Kinetra/pull/275)
 - [fix(project-sync): a published milestone names an issue's release](2026-12-09-kinetra-274-fix-project-sync-a-published-milestone-names-an) · [#274](https://github.com/SMB-M87/Kinetra/pull/274)
