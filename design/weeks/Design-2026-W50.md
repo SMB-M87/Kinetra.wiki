@@ -5,6 +5,7 @@
 
 ## [2026-12-09](Design-2026-12-09)
 
+- [docs(workflow): leave the Release video section out when there is nothing to film](2026-12-09-kinetra-281-docs-workflow-leave-the-release-video-section-ou) · [#281](https://github.com/SMB-M87/Kinetra/pull/281)
 - [docs(github): compact end for agent posts, no typed footer](2026-12-09-kinetra-279-docs-github-compact-end-for-agent-posts-no-typed) · [#279](https://github.com/SMB-M87/Kinetra/pull/279)
 - [docs(orchestrate): push-notification rule and a valid milestone search](2026-12-09-kinetra-277-docs-orchestrate-push-notification-rule-and-a-va) · [#277](https://github.com/SMB-M87/Kinetra/pull/277)
 - [feat(usage): read reviews in GraphQL batches and guard the API budget](2026-12-09-kinetra-275-feat-usage-read-reviews-in-graphql-batches-and-g) · [#275](https://github.com/SMB-M87/Kinetra/pull/275)
