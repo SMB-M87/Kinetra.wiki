@@ -28,6 +28,7 @@ Choose a skill below to see example requests and expected results. Each guide li
 | [pr-review](Skill-pr-review) | Check an open pull request or stack independently; holds the [review checklist](Skill-pr-review-checklist) that `feature` reads too | On the user’s request |
 | [release-review](Skill-release-review) | Try a released version as a newcomer would, file its bugs as issues and post a review in the release's discussion | On the user's request after a release, or on the tour preview before the tag |
 | [roadmap](Skill-roadmap) | Keep the backlog in GitHub issues, planned by version: ideas from a brainstorm, issues to pick up, issues closed on merge | On request (`/roadmap`, a brainstorm), or from `feature` and `grilling` |
+| [orchestrate](Skill-orchestrate) | Drive a sprint as an orchestrator: one worker session per issue or step, every diff reviewed and merged, the course and the usage limits tracked, lessons kept in its [pitfalls](Skill-orchestrate-pitfalls) | On request (`/orchestrate`, a sprint or a version to run with workers) |
 
 The user's global skill set (book references such as refactoring, clean architecture and a philosophy of software design, plus `teach`, `grill-me` and `code-review`) is installed per machine and is not copied here.
 
@@ -50,9 +51,11 @@ flowchart LR
     G --> RM
     RM -->|item picked up| F
     RR[release-review] -->|bugs as issues, ideas| RM
+    O[orchestrate] -->|one worker per issue| F
+    O -->|issues, sprint log| RM
 ```
 
-`feature` drives the [workflow](Workflow), including test design, verification and the author’s final review. `roadmap` keeps the issues that supply agreed work and follow-ups. Use `pr-review` on request and `pr-feedback` for feedback on GitHub. After a release, `release-review` tries it as a newcomer would, and `roadmap` reads its review when the next version is shaped.
+`feature` drives the [workflow](Workflow), including test design, verification and the author’s final review. `roadmap` keeps the issues that supply agreed work and follow-ups. Use `pr-review` on request and `pr-feedback` for feedback on GitHub. After a release, `release-review` tries it as a newcomer would, and `roadmap` reads its review when the next version is shaped. `orchestrate` runs a sprint above all of this: it starts a worker per issue, each running `feature`, and reviews and merges their pull requests.
 
 ## Maintenance
 

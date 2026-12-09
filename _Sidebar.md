@@ -48,12 +48,13 @@
 </details>
 
 <details>
-<summary><b>Skills</b> (10)</summary>
+<summary><b>Skills</b> (11)</summary>
 
 - [Agent skills](Skills)
 - [doc-module](Skill-doc-module) · [steps](Skill-doc-module-steps)
 - [feature](Skill-feature) · [steps](Skill-feature-steps)
 - [grilling](Skill-grilling) · [steps](Skill-grilling-steps)
+- [orchestrate](Skill-orchestrate) · [steps](Skill-orchestrate-steps) · [brief-template](Skill-orchestrate-brief-template) · [pitfalls](Skill-orchestrate-pitfalls)
 - [pr-feedback](Skill-pr-feedback) · [steps](Skill-pr-feedback-steps)
 - [pr-review](Skill-pr-review) · [steps](Skill-pr-review-steps) · [checklist](Skill-pr-review-checklist)
 - [refactor](Skill-refactor) · [steps](Skill-refactor-steps)
@@ -64,10 +65,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (180)</summary>
+<summary><b>Design documents</b> (181)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (105)
+- [December 2026](Design-2026-12) (106)
 - [November 2026](Design-2026-11) (75)
 
 </details>

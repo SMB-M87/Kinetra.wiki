@@ -5,6 +5,7 @@
 
 ## [2026-12-09](Design-2026-12-09)
 
+- [docs(agents): write to teach, visual first, and an orchestrate skill](2026-12-09-kinetra-258-docs-agents-write-to-teach-visual-first-and-an-o) · [#258](https://github.com/SMB-M87/Kinetra/pull/258)
 - [feat(runtime): make the settings overlay's toolbar row public](2026-12-09-kinetra-256-feat-runtime-make-the-settings-overlay-s-toolbar) · [#256](https://github.com/SMB-M87/Kinetra/pull/256)
 - [feat(simulation): Reynolds flocking forces and box containment](2026-12-09-kinetra-253-feat-simulation-reynolds-flocking-forces-and-box) · [#253](https://github.com/SMB-M87/Kinetra/pull/253)
 - [feat(simulation): CellGrid and an exact integer spread (#653 step 0)](2026-12-09-kinetra-252-feat-simulation-cellgrid-and-an-exact-integer-sp) · [#252](https://github.com/SMB-M87/Kinetra/pull/252)
