@@ -5,6 +5,7 @@
 
 ## [2026-12-09](Design-2026-12-09)
 
+- [fix(ci): give the usage wiki clone a committer identity for the retry](2026-12-09-kinetra-269-fix-ci-give-the-usage-wiki-clone-a-committer-ide) · [#269](https://github.com/SMB-M87/Kinetra/pull/269)
 - [feat(tools): usage ledger collected by a GitHub Action](2026-12-09-kinetra-265-feat-tools-usage-ledger-collected-by-a-github-ac) · [#265](https://github.com/SMB-M87/Kinetra/pull/265)
 - [docs(agents): How agents work here, one teaching guide](2026-12-09-kinetra-264-docs-agents-how-agents-work-here-one-teaching-gu) · [#264](https://github.com/SMB-M87/Kinetra/pull/264)
 - [docs(agents): previews, the review loop, videos, own code first, usage and the effort line](2026-12-09-kinetra-261-docs-agents-previews-the-review-loop-videos-own) · [#261](https://github.com/SMB-M87/Kinetra/pull/261)
