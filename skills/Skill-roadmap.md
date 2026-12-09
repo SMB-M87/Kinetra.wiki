@@ -51,4 +51,4 @@ stateDiagram-v2
 
 ## Related skills
 
-[Feature](Skill-feature) picks up `next` issues and labels them `now`. [Grilling](Skill-grilling) settles open questions before an issue moves up.
+[Feature](Skill-feature) picks up `next` issues and claims them as `now` before the first commit ([claiming an issue](Github#claiming-an-issue)). [Grilling](Skill-grilling) settles open questions before an issue moves up.

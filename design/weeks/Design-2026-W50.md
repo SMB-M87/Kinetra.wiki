@@ -3,6 +3,10 @@
 
 [December 2026](Design-2026-12) · [All design documents](Design-documents)
 
+## [2026-12-09](Design-2026-12-09)
+
+- [docs(agents): claim an issue as now before the first commit](2026-12-09-kinetra-249-docs-agents-claim-an-issue-as-now-before-the-fir) · [#249](https://github.com/SMB-M87/Kinetra/pull/249)
+
 ## [2026-12-08](Design-2026-12-08)
 
 - [docs(skills): review the draft Video release before a tag](2026-12-08-kinetra-248-docs-skills-review-the-draft-video-release-befor) · [#248](https://github.com/SMB-M87/Kinetra/pull/248)
