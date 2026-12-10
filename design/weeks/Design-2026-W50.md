@@ -5,6 +5,9 @@
 
 ## [2026-12-10](Design-2026-12-10)
 
+- [ui: the UI kit train K4, K6, K7, K8, Calm theme (Lab#701)](2026-12-10-kinetra-319-ui-the-ui-kit-train-k4-k6-k7-k8-calm-theme-lab-7) · [#319](https://github.com/SMB-M87/Kinetra/pull/319)
+- [merge: main into the UI kit train (carry #316 into the kit)](2026-12-10-kinetra-318-merge-main-into-the-ui-kit-train-carry-316-into) · [#318](https://github.com/SMB-M87/Kinetra/pull/318)
+- [feat(ui): make style "Calm" the default theme](2026-12-10-kinetra-317-feat-ui-make-style-calm-the-default-theme) · [#317](https://github.com/SMB-M87/Kinetra/pull/317)
 - [fix(runtime): measure aligned text as drawn, with the bitmap fallback](2026-12-10-kinetra-316-fix-runtime-measure-aligned-text-as-drawn-with-t) · [#316](https://github.com/SMB-M87/Kinetra/pull/316)
 - [feat(runtime): UI kit tour, hints and the ? button (#701 K7)](2026-12-10-kinetra-315-feat-runtime-ui-kit-tour-hints-and-the-button-70) · [#315](https://github.com/SMB-M87/Kinetra/pull/315)
 - [feat(launcher): Learn, Play and Build sections and the preview card](2026-12-10-kinetra-314-feat-launcher-learn-play-and-build-sections-and) · [#314](https://github.com/SMB-M87/Kinetra/pull/314)
