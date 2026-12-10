@@ -3,6 +3,10 @@
 
 [December 2026](Design-2026-12) · [All design documents](Design-documents)
 
+## [2026-12-10](Design-2026-12-10)
+
+- [build(presets): add a dev-fast test preset that skips soak and slow tests](2026-12-10-kinetra-286-build-presets-add-a-dev-fast-test-preset-that-sk) · [#286](https://github.com/SMB-M87/Kinetra/pull/286)
+
 ## [2026-12-09](Design-2026-12-09)
 
 - [docs(orchestrate): mockups at a hard design choice](2026-12-09-kinetra-283-docs-orchestrate-mockups-at-a-hard-design-choice) · [#283](https://github.com/SMB-M87/Kinetra/pull/283)
