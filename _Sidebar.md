@@ -24,9 +24,8 @@
 </details>
 
 <details open>
-<summary><b>Architecture and guides</b> (7)</summary>
+<summary><b>Architecture and guides</b> (6)</summary>
 
-- [Agent map](Agent-map)
 - [Architecture](Architecture)
 - [Launcher, sessions and overlays](Engine-launcher-overlays)
 - [Math and physics](Engine-math-physics)
@@ -69,10 +68,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (204)</summary>
+<summary><b>Design documents</b> (205)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (129)
+- [December 2026](Design-2026-12) (130)
 - [November 2026](Design-2026-11) (75)
 
 </details>

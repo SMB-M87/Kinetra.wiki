@@ -5,6 +5,7 @@
 
 ## [2026-12-10](Design-2026-12-10)
 
+- [fix(tools): write the agent map per session instead of committing it](2026-12-10-kinetra-305-fix-tools-write-the-agent-map-per-session-instea) · [#305](https://github.com/SMB-M87/Kinetra/pull/305)
 - [fix(board): one unique Order over the sprint, Done first](2026-12-10-kinetra-304-fix-board-one-unique-order-over-the-sprint-done) · [#304](https://github.com/SMB-M87/Kinetra/pull/304)
 - [docs(skills): set effort on every create_session](2026-12-10-kinetra-303-docs-skills-set-effort-on-every-create-session) · [#303](https://github.com/SMB-M87/Kinetra/pull/303)
 - [docs(skills): a worker skill and a reviewer mode in pr-review](2026-12-10-kinetra-298-docs-skills-a-worker-skill-and-a-reviewer-mode-i) · [#298](https://github.com/SMB-M87/Kinetra/pull/298)

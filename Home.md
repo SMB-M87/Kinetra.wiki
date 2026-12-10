@@ -25,7 +25,7 @@ Directory guide: [media](Media).
 | How are a candidate and a baseline compared over seeded runs? | [Experiment](Experiment) |
 | How do the window, sessions, overlays and launcher work? | [Runtime and launcher](Runtime) |
 | Which test suites exist, and how does the external consumer work? | [Core tests](Tests) |
-| Which file or module holds a name or a capability, in one line each? | [Agent map](Agent-map), generated |
+| Which file or module holds a name or a capability, in one line each? | The agent map, `docs/agent-map.md`, written at a session's start by [agent_map.py](Tools#agent_mappy) |
 | What exactly does one function promise? | The `///` summary in its header in [include/kinetra](https://github.com/SMB-M87/Kinetra/tree/main/include/kinetra) |
 | What depends on what? Who owns objects? | [Architecture](Architecture) |
 
