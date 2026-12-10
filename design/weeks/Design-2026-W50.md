@@ -5,6 +5,7 @@
 
 ## [2026-12-10](Design-2026-12-10)
 
+- [docs(skills): set effort on every create_session](2026-12-10-kinetra-303-docs-skills-set-effort-on-every-create-session) · [#303](https://github.com/SMB-M87/Kinetra/pull/303)
 - [docs(skills): a worker skill and a reviewer mode in pr-review](2026-12-10-kinetra-298-docs-skills-a-worker-skill-and-a-reviewer-mode-i) · [#298](https://github.com/SMB-M87/Kinetra/pull/298)
 - [feat(runtime): the UI kit's theme, layout and frame drawing (K1, Lab#701)](2026-12-10-kinetra-296-feat-runtime-the-ui-kit-s-theme-layout-and-frame) · [#296](https://github.com/SMB-M87/Kinetra/pull/296)
 - [docs(orchestrate): manager for multi-step tasks](2026-12-10-kinetra-295-docs-orchestrate-manager-for-multi-step-tasks) · [#295](https://github.com/SMB-M87/Kinetra/pull/295)
