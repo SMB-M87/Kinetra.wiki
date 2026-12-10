@@ -47,7 +47,7 @@ flowchart TD
 *Takeaway:* sessions do not share memory with each other; they share GitHub, so everything that must outlive a session is written there.
 
 - **The user** decides what only they can decide ([deciding and asking](#deciding-and-asking)) and checks merged work afterwards.
-- **The orchestrator** plans a sprint, starts workers, has each code pull request reviewed by a reviewer session and merges; it writes no product code ([orchestrate, roles](Skill-orchestrate-steps#0-roles)).
+- **The orchestrator** plans a sprint, starts workers, merges each code pull request once the reviewer session its worker started approves; it writes no product code ([orchestrate, roles](Skill-orchestrate-steps#0-roles)).
 - **A worker** takes one issue or one step to a merged pull request, with the [feature](Skill-feature) skill.
 - **Reviewers** are sessions that did not build the work: [pr-review](Skill-pr-review) on the user's request or, for a code pull request in a sprint, the orchestrator's, [release-review](Skill-release-review) for a released version.
 - **GitHub** holds each kind of record in its own part ([what each part holds](Github#what-each-part-holds)); what a cloud session can and cannot reach there is [measured](Github#what-a-cloud-session-reaches).
