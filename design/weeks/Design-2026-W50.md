@@ -5,6 +5,7 @@
 
 ## [2026-12-10](Design-2026-12-10)
 
+- [fix(launcher): keep BACK apart from the page buttons and number the pages](2026-12-10-kinetra-324-fix-launcher-keep-back-apart-from-the-page-butto) · [#324](https://github.com/SMB-M87/Kinetra/pull/324)
 - [feat(runtime): force the bitmap text fallback for tests](2026-12-10-kinetra-323-feat-runtime-force-the-bitmap-text-fallback-for) · [#323](https://github.com/SMB-M87/Kinetra/pull/323)
 - [fix(ui): place the tour card beside its target, else below it](2026-12-10-kinetra-322-fix-ui-place-the-tour-card-beside-its-target-els) · [#322](https://github.com/SMB-M87/Kinetra/pull/322)
 - [fix(ui): keep a card's blank lines and indentation](2026-12-10-kinetra-321-fix-ui-keep-a-card-s-blank-lines-and-indentation) · [#321](https://github.com/SMB-M87/Kinetra/pull/321)
