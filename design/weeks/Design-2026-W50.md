@@ -5,6 +5,9 @@
 
 ## [2026-12-10](Design-2026-12-10)
 
+- [ui: the UI kit train K2, K3, K5 (Lab#701)](2026-12-10-kinetra-311-ui-the-ui-kit-train-k2-k3-k5-lab-701) · [#311](https://github.com/SMB-M87/Kinetra/pull/311)
+- [feat(runtime): text field, card, legend, named bar and object tag (K3)](2026-12-10-kinetra-310-feat-runtime-text-field-card-legend-named-bar-an) · [#310](https://github.com/SMB-M87/Kinetra/pull/310)
+- [feat(ui): card blocks in the docs and make_cards.py (#701 K5)](2026-12-10-kinetra-309-feat-ui-card-blocks-in-the-docs-and-make-cards-p) · [#309](https://github.com/SMB-M87/Kinetra/pull/309)
 - [Re-render UI GIFs with SDF text](2026-12-10-kinetra-308-re-render-ui-gifs-with-sdf-text) · [#308](https://github.com/SMB-M87/Kinetra/pull/308)
 - [fix(tools): write the agent map per session instead of committing it](2026-12-10-kinetra-305-fix-tools-write-the-agent-map-per-session-instea) · [#305](https://github.com/SMB-M87/Kinetra/pull/305)
 - [fix(board): one unique Order over the sprint, Done first](2026-12-10-kinetra-304-fix-board-one-unique-order-over-the-sprint-done) · [#304](https://github.com/SMB-M87/Kinetra/pull/304)
