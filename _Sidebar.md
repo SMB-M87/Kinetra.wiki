@@ -51,7 +51,7 @@
 </details>
 
 <details>
-<summary><b>Skills</b> (11)</summary>
+<summary><b>Skills</b> (12)</summary>
 
 - [Agent skills](Skills)
 - [doc-module](Skill-doc-module) · [steps](Skill-doc-module-steps)
@@ -64,14 +64,15 @@
 - [release-review](Skill-release-review) · [steps](Skill-release-review-steps)
 - [roadmap](Skill-roadmap) · [steps](Skill-roadmap-steps)
 - [verify](Skill-verify) · [steps](Skill-verify-steps)
+- [worker](Skill-worker) · [steps](Skill-worker-steps)
 
 </details>
 
 <details>
-<summary><b>Design documents</b> (200)</summary>
+<summary><b>Design documents</b> (201)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (125)
+- [December 2026](Design-2026-12) (126)
 - [November 2026](Design-2026-11) (75)
 
 </details>

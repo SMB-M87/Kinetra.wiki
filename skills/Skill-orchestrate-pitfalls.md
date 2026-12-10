@@ -3,7 +3,7 @@
 
 *Published from [`.agents/skills/orchestrate/pitfalls.md`](https://github.com/SMB-M87/Kinetra/blob/main/.agents/skills/orchestrate/pitfalls.md). Edit it there: this page is rewritten after every merge to `main`.*
 
-General lessons from earlier sprints, which every worker reads after the [brief template](Skill-orchestrate-brief-template); the short brief points here. Lessons of one sprint's subject stay in that sprint's issue; this page keeps only what holds for any work in Kinetra or Kinetra-Lab. The orchestrator adds a lesson here itself ([skill, step 10](Skill-orchestrate-steps#10-learn-and-adapt)).
+General lessons from earlier sprints, which every worker reads at the start, as the [worker skill](Skill-worker-steps) says. Lessons of one sprint's subject stay in that sprint's issue; this page keeps only what holds for any work in Kinetra or Kinetra-Lab. The orchestrator adds a lesson here itself ([skill, step 10](Skill-orchestrate-steps#10-learn-and-adapt)).
 
 ## Table of contents
 

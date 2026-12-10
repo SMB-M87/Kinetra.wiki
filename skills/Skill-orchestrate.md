@@ -64,7 +64,7 @@ sequenceDiagram
 - Only `vX.Y.0` is official. Each milestone is first a public preview on the previous version's number, which the user plays and roasts; the version is the last preview plus its feedback, with the videos picked from a shot list that every pull request feeds ([step 8](Skill-orchestrate-steps#8-previews-and-the-release)).
 - Every post ends with a compact [effort line](Github#the-effort-line) (tokens written, tokens read and dollars of the session that wrote it) and its hidden block; the posting tool adds the only footer.
 - The orchestrator keeps its context lean, because every tool call reads it again: short briefs by reference, verdicts instead of diffs, a merge in one call ([merge_pr.py](Tools#merge_prpy)), and one orchestrator per milestone with a handover in the sprint log.
-- Every lesson goes somewhere: [pitfalls.md](Skill-orchestrate-pitfalls) for workers, a skill or the [brief template](Skill-orchestrate-brief-template) for recurring work, and a form to the user for the orchestrator's own boundaries.
+- Every lesson goes somewhere: [pitfalls.md](Skill-orchestrate-pitfalls) for workers, a skill (often the [worker skill](Skill-worker)) for recurring work, and a form to the user for the orchestrator's own boundaries.
 - It never merges against the [merge rule](Agent-guide#git) and never force-pushes.
 
 ## Related skills

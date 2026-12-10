@@ -48,8 +48,8 @@ flowchart TD
 
 - **The user** decides what only they can decide ([deciding and asking](#deciding-and-asking)) and checks merged work afterwards.
 - **The orchestrator** plans a sprint, starts workers, merges each code pull request once the reviewer session its worker started approves; it writes no product code ([orchestrate, roles](Skill-orchestrate-steps#0-roles)).
-- **A worker** takes one issue or one step to a merged pull request, with the [feature](Skill-feature) skill.
-- **Reviewers** are sessions that did not build the work: [pr-review](Skill-pr-review) on the user's request or, for a code pull request in a sprint, the orchestrator's, [release-review](Skill-release-review) for a released version.
+- **A worker** takes one issue or one step to a merged pull request, with the [worker](Skill-worker) and [feature](Skill-feature) skills.
+- **Reviewers** are sessions that did not build the work: [pr-review](Skill-pr-review) on the user's request or, for a code pull request in a sprint, in reviewer mode started by its worker, [release-review](Skill-release-review) for a released version.
 - **GitHub** holds each kind of record in its own part ([what each part holds](Github#what-each-part-holds)); what a cloud session can and cannot reach there is [measured](Github#what-a-cloud-session-reaches).
 
 ## One change, from issue to merge
@@ -117,7 +117,7 @@ stateDiagram-v2
 
 - The orchestrator checks in about every half hour and posts the course in the sprint issue; a large deviation is a course change for the user ([track the course](Skill-orchestrate-steps#7-track-the-course)).
 - Related pull requests ride one `integration/<concept>` branch with one CI run; independent ones merge alone ([merge alone or by train](Skill-orchestrate-steps#5-merge-alone-or-by-train)).
-- Every worker gets a short brief and reads the [brief template](Skill-orchestrate-brief-template) and the [pitfalls](Skill-orchestrate-pitfalls) itself.
+- Every worker gets a one-line [brief](Skill-orchestrate-brief-template) that invokes the [worker skill](Skill-worker); it reads the skill and the [pitfalls](Skill-orchestrate-pitfalls) itself, and its reviewer runs [pr-review in reviewer mode](Skill-pr-review-steps#reviewer-mode).
 
 ## One real day
 
@@ -252,6 +252,7 @@ flowchart LR
     AG --> DC["Documentation guide"]
     SK --> FE[feature]
     SK --> OR[orchestrate]
+    SK --> WK[worker]
     SK --> RV["pr-review, release-review"]
     G --> LAB["Lab's agents page"]
 ```
@@ -266,6 +267,7 @@ flowchart LR
 | Where does each kind of record live on GitHub? | [GitHub in the process](Github) |
 | Which checks does a change need? | [Testing](Testing#verification-levels) |
 | How do I run a sprint? | [orchestrate](Skill-orchestrate-steps) |
+| How do I work as a worker in a sprint? | [worker](Skill-worker-steps) |
 | How do I write a page or a diagram? | [Documentation guide](Documentation) |
 | What does Lab add? | [Lab's agents page](https://github.com/SMB-M87/Kinetra-Lab/wiki/Agents) |
 

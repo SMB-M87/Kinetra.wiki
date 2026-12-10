@@ -5,6 +5,7 @@
 
 ## [2026-12-10](Design-2026-12-10)
 
+- [docs(skills): a worker skill and a reviewer mode in pr-review](2026-12-10-kinetra-298-docs-skills-a-worker-skill-and-a-reviewer-mode-i) · [#298](https://github.com/SMB-M87/Kinetra/pull/298)
 - [docs(orchestrate): manager for multi-step tasks](2026-12-10-kinetra-295-docs-orchestrate-manager-for-multi-step-tasks) · [#295](https://github.com/SMB-M87/Kinetra/pull/295)
 - [tools(agents): generated agent map and reading rules](2026-12-10-kinetra-293-tools-agents-generated-agent-map-and-reading-rul) · [#293](https://github.com/SMB-M87/Kinetra/pull/293)
 - [docs(orchestrate): workers start their own reviewer; terse session chats](2026-12-10-kinetra-291-docs-orchestrate-workers-start-their-own-reviewe) · [#291](https://github.com/SMB-M87/Kinetra/pull/291)
