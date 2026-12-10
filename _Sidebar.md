@@ -9,10 +9,11 @@
 </details>
 
 <details open>
-<summary><b>Modules and tools</b> (8)</summary>
+<summary><b>Modules and tools</b> (9)</summary>
 
 - [Contributing](CONTRIBUTING)
 - [Security policy](SECURITY)
+- [Fonts](Resources-fonts)
 - [Experiment](Experiment)
 - [Runtime and launcher](Runtime)
 - [Simulation](Simulation)
@@ -66,10 +67,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (197)</summary>
+<summary><b>Design documents</b> (198)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (122)
+- [December 2026](Design-2026-12) (123)
 - [November 2026](Design-2026-11) (75)
 
 </details>
