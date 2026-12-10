@@ -7,6 +7,7 @@ General lessons from earlier sprints, which every worker reads after the [brief 
 
 ## Table of contents
 
+- [Reading](#reading)
 - [Messages and turns](#messages-and-turns)
 - [Git and GitHub](#git-and-github)
 - [CI and compilers](#ci-and-compilers)
@@ -15,6 +16,10 @@ General lessons from earlier sprints, which every worker reads after the [brief 
 - [Reviews and UI](#reviews-and-ui)
 
 [Instructions for agents](Skill-orchestrate-steps) · [Skill guide](Skill-orchestrate) · [Skills overview](Skills)
+
+## Reading
+
+Every token read stays in the context and is read again on each later turn, so the cheapest file is the one not opened. The [reading rules](Agent-guide#where-to-read-what) of the agent guide hold the how: start from the [agent map](Agent-map), `grep -n` before opening a file, read one section by its heading, and cap long output. A whole-file read of a long page or a full `gh api` response costs more than the rest of a small task.
 
 ## Messages and turns
 
