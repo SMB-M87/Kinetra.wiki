@@ -68,17 +68,18 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (218)</summary>
+<summary><b>Design documents</b> (219)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (143)
+- [December 2026](Design-2026-12) (144)
 - [November 2026](Design-2026-11) (75)
 
 </details>
 
 <details>
-<summary><b>History</b> (1)</summary>
+<summary><b>History</b> (2)</summary>
 
 - [Review lessons](Review-lessons)
+- [Usage](Usage)
 
 </details>
