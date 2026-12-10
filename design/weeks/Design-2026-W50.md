@@ -5,6 +5,7 @@
 
 ## [2026-12-10](Design-2026-12-10)
 
+- [docs(orchestrate): a lean orchestrator: short briefs, reviewer sessions, one-step merge](2026-12-10-kinetra-288-docs-orchestrate-a-lean-orchestrator-short-brief) · [#288](https://github.com/SMB-M87/Kinetra/pull/288)
 - [build(presets): add a dev-fast test preset that skips soak and slow tests](2026-12-10-kinetra-286-build-presets-add-a-dev-fast-test-preset-that-sk) · [#286](https://github.com/SMB-M87/Kinetra/pull/286)
 
 ## [2026-12-09](Design-2026-12-09)
