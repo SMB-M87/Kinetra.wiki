@@ -5,6 +5,7 @@
 
 ## [2026-12-11](Design-2026-12-11)
 
+- [feat(ui): on-screen touch controls and the settings gear](2026-12-11-kinetra-346-feat-ui-on-screen-touch-controls-and-the-setting) · [#346](https://github.com/SMB-M87/Kinetra/pull/346)
 - [feat(view): touch input, gestures and finger-driven overlays](2026-12-11-kinetra-344-feat-view-touch-input-gestures-and-finger-driven) · [#344](https://github.com/SMB-M87/Kinetra/pull/344)
 - [docs(skills): a newcomer test before every version's tag](2026-12-11-kinetra-342-docs-skills-a-newcomer-test-before-every-version) · [#342](https://github.com/SMB-M87/Kinetra/pull/342)
 - [refactor(runtime): Kinetra's overlays read actions](2026-12-11-kinetra-341-refactor-runtime-kinetra-s-overlays-read-actions) · [#341](https://github.com/SMB-M87/Kinetra/pull/341)
