@@ -5,6 +5,7 @@
 
 ## [2026-12-11](Design-2026-12-11)
 
+- [ci: catch a Kinetra change that breaks Lab before it merges](2026-12-11-kinetra-370-ci-catch-a-kinetra-change-that-breaks-lab-before) · [#370](https://github.com/SMB-M87/Kinetra/pull/370)
 - [feat(simulation): merge two boxes with Aabb::merged()](2026-12-11-kinetra-368-feat-simulation-merge-two-boxes-with-aabb-merged) · [#368](https://github.com/SMB-M87/Kinetra/pull/368)
 - [feat: proximity clusters and a minimap widget for the UI kit](2026-12-11-kinetra-365-feat-proximity-clusters-and-a-minimap-widget-for) · [#365](https://github.com/SMB-M87/Kinetra/pull/365)
 - [refactor(runtime): drop the Key overloads of HelpOverlay and LauncherBindings](2026-12-11-kinetra-364-refactor-runtime-drop-the-key-overloads-of-helpo) · [#364](https://github.com/SMB-M87/Kinetra/pull/364)
