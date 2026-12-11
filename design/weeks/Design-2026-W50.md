@@ -5,6 +5,7 @@
 
 ## [2026-12-11](Design-2026-12-11)
 
+- [refactor(runtime): drop the Key overloads of HelpOverlay and LauncherBindings](2026-12-11-kinetra-364-refactor-runtime-drop-the-key-overloads-of-helpo) · [#364](https://github.com/SMB-M87/Kinetra/pull/364)
 - [fix(tools): merge_pr.py waits for the record run its own edit starts](2026-12-11-kinetra-362-fix-tools-merge-pr-py-waits-for-the-record-run-i) · [#362](https://github.com/SMB-M87/Kinetra/pull/362)
 - [fix(record): look for the Sessions line in the Review notes only](2026-12-11-kinetra-360-fix-record-look-for-the-sessions-line-in-the-rev) · [#360](https://github.com/SMB-M87/Kinetra/pull/360)
 - [ci(record): check each pull request's record](2026-12-11-kinetra-359-ci-record-check-each-pull-request-s-record) · [#359](https://github.com/SMB-M87/Kinetra/pull/359)
