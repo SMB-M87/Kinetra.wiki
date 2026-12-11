@@ -5,6 +5,7 @@
 
 ## [2026-12-11](Design-2026-12-11)
 
+- [fix(record): look for the Sessions line in the Review notes only](2026-12-11-kinetra-360-fix-record-look-for-the-sessions-line-in-the-rev) · [#360](https://github.com/SMB-M87/Kinetra/pull/360)
 - [ci(record): check each pull request's record](2026-12-11-kinetra-359-ci-record-check-each-pull-request-s-record) · [#359](https://github.com/SMB-M87/Kinetra/pull/359)
 - [feat(runtime): OpenGL ES 3.0 rendering path beside OpenGL 3.3](2026-12-11-kinetra-353-feat-runtime-opengl-es-3-0-rendering-path-beside) · [#353](https://github.com/SMB-M87/Kinetra/pull/353)
 - [feat(runtime): procedural sound effects and an audio device](2026-12-11-kinetra-352-feat-runtime-procedural-sound-effects-and-an-aud) · [#352](https://github.com/SMB-M87/Kinetra/pull/352)
