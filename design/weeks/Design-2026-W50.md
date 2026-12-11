@@ -5,6 +5,7 @@
 
 ## [2026-12-11](Design-2026-12-11)
 
+- [fix(runtime): give the bitmap font every printable ASCII character](2026-12-11-kinetra-374-fix-runtime-give-the-bitmap-font-every-printable) · [#374](https://github.com/SMB-M87/Kinetra/pull/374)
 - [ci: catch a Kinetra change that breaks Lab before it merges](2026-12-11-kinetra-370-ci-catch-a-kinetra-change-that-breaks-lab-before) · [#370](https://github.com/SMB-M87/Kinetra/pull/370)
 - [feat(simulation): merge two boxes with Aabb::merged()](2026-12-11-kinetra-368-feat-simulation-merge-two-boxes-with-aabb-merged) · [#368](https://github.com/SMB-M87/Kinetra/pull/368)
 - [feat: proximity clusters and a minimap widget for the UI kit](2026-12-11-kinetra-365-feat-proximity-clusters-and-a-minimap-widget-for) · [#365](https://github.com/SMB-M87/Kinetra/pull/365)
