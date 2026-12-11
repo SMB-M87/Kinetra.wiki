@@ -173,6 +173,8 @@ The [Lab pointer workflow](https://github.com/SMB-M87/Kinetra/blob/main/.github/
 
 The [wiki-history workflow](https://github.com/SMB-M87/Kinetra/blob/main/.github/workflows/wiki-history.yml) keeps the wiki current after each merge to `main`, also hourly: it publishes the documentation, records each merged pull request as a design page and moves the `docs/wiki/` outbox, with a pull request with auto-merge that removes the moved files. Pull requests that change it run a dry run. [Wiki tools](Tools#wiki_historypy)
 
+The [record workflow](https://github.com/SMB-M87/Kinetra/blob/main/.github/workflows/record.yml) checks each pull request's description for its required sections and warns about agent commits without a session trailer, also after the description is edited. It is not part of `CI / checks`. [Record tool](Tools#check_recordpy)
+
 ## Reporting
 
 Report each check as: command, result (passed / failed / not run), and the reason for anything not run. For graphics runs, also report the backend (desktop, Xvfb, SDL offscreen with software Mesa). Software rendering does not verify desktop feel or performance.
