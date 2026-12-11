@@ -3,6 +3,10 @@
 
 [December 2026](Design-2026-12) · [All design documents](Design-documents)
 
+## [2026-12-11](Design-2026-12-11)
+
+- [docs(skills): pitfalls on pushes after approval, Closes lines, effort placeholder](2026-12-11-kinetra-326-docs-skills-pitfalls-on-pushes-after-approval-cl) · [#326](https://github.com/SMB-M87/Kinetra/pull/326)
+
 ## [2026-12-10](Design-2026-12-10)
 
 - [fix(launcher): keep BACK apart from the page buttons and number the pages](2026-12-10-kinetra-324-fix-launcher-keep-back-apart-from-the-page-butto) · [#324](https://github.com/SMB-M87/Kinetra/pull/324)
