@@ -5,6 +5,7 @@
 
 ## [2026-12-11](Design-2026-12-11)
 
+- [ci(dependabot): keep the GitHub Actions current](2026-12-11-kinetra-349-ci-dependabot-keep-the-github-actions-current) · [#349](https://github.com/SMB-M87/Kinetra/pull/349)
 - [ci: mirror code-scanning alerts into issues](2026-12-11-kinetra-348-ci-mirror-code-scanning-alerts-into-issues) · [#348](https://github.com/SMB-M87/Kinetra/pull/348)
 - [docs(doctest): record CodeQL use-after-free alert as a false positive](2026-12-11-kinetra-347-docs-doctest-record-codeql-use-after-free-alert) · [#347](https://github.com/SMB-M87/Kinetra/pull/347)
 - [feat(ui): on-screen touch controls and the settings gear](2026-12-11-kinetra-346-feat-ui-on-screen-touch-controls-and-the-setting) · [#346](https://github.com/SMB-M87/Kinetra/pull/346)
