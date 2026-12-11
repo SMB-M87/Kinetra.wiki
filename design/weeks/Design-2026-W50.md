@@ -5,6 +5,7 @@
 
 ## [2026-12-11](Design-2026-12-11)
 
+- [docs(github): clang-tidy findings are in the Security and quality tab](2026-12-11-kinetra-386-docs-github-clang-tidy-findings-are-in-the-secur) · [#386](https://github.com/SMB-M87/Kinetra/pull/386)
 - [docs(github): attestations, release notes and the labeler exist now](2026-12-11-kinetra-384-docs-github-attestations-release-notes-and-the-l) · [#384](https://github.com/SMB-M87/Kinetra/pull/384)
 - [feat(ui): time controls widget and toolbar buttons](2026-12-11-kinetra-383-feat-ui-time-controls-widget-and-toolbar-buttons) · [#383](https://github.com/SMB-M87/Kinetra/pull/383)
 - [fix(tools): merge_pr ignores a cancelled run with a later good twin](2026-12-11-kinetra-382-fix-tools-merge-pr-ignores-a-cancelled-run-with) · [#382](https://github.com/SMB-M87/Kinetra/pull/382)
