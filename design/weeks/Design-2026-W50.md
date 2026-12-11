@@ -6,6 +6,7 @@
 ## [2026-12-11](Design-2026-12-11)
 
 - [feat(view): calm mode as a setting, and the theme motion it switches off (Kinetra-Lab#501 K2)](2026-12-11-kinetra-329-feat-view-calm-mode-as-a-setting-and-the-theme-m) · [#329](https://github.com/SMB-M87/Kinetra/pull/329)
+- [feat(view): color vision check, and the theme passes it (Kinetra-Lab#501 K1)](2026-12-11-kinetra-328-feat-view-color-vision-check-and-the-theme-passe) · [#328](https://github.com/SMB-M87/Kinetra/pull/328)
 - [feat(runtime): give launcher sections a preview text](2026-12-11-kinetra-327-feat-runtime-give-launcher-sections-a-preview-te) · [#327](https://github.com/SMB-M87/Kinetra/pull/327)
 - [docs(skills): pitfalls on pushes after approval, Closes lines, effort placeholder](2026-12-11-kinetra-326-docs-skills-pitfalls-on-pushes-after-approval-cl) · [#326](https://github.com/SMB-M87/Kinetra/pull/326)
 
