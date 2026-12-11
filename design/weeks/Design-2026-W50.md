@@ -5,6 +5,7 @@
 
 ## [2026-12-11](Design-2026-12-11)
 
+- [feat(view): add TimeControl for pause, single tick and slow motion](2026-12-11-kinetra-379-feat-view-add-timecontrol-for-pause-single-tick) · [#379](https://github.com/SMB-M87/Kinetra/pull/379)
 - [docs(media): re-capture ui-launcher.gif with Lab's new Evo still](2026-12-11-kinetra-378-docs-media-re-capture-ui-launcher-gif-with-lab-s) · [#378](https://github.com/SMB-M87/Kinetra/pull/378)
 - [docs(github): orchestrator merges Dependabot pull requests](2026-12-11-kinetra-377-docs-github-orchestrator-merges-dependabot-pull) · [#377](https://github.com/SMB-M87/Kinetra/pull/377)
 - [docs(orchestrate): hand over at 230k-300k, the old orchestrator starts the new one](2026-12-11-kinetra-375-docs-orchestrate-hand-over-at-230k-300k-the-old) · [#375](https://github.com/SMB-M87/Kinetra/pull/375)
