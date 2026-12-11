@@ -5,6 +5,7 @@
 
 ## [2026-12-11](Design-2026-12-11)
 
+- [feat(runtime): give launcher sections a preview text](2026-12-11-kinetra-327-feat-runtime-give-launcher-sections-a-preview-te) · [#327](https://github.com/SMB-M87/Kinetra/pull/327)
 - [docs(skills): pitfalls on pushes after approval, Closes lines, effort placeholder](2026-12-11-kinetra-326-docs-skills-pitfalls-on-pushes-after-approval-cl) · [#326](https://github.com/SMB-M87/Kinetra/pull/326)
 
 ## [2026-12-10](Design-2026-12-10)
