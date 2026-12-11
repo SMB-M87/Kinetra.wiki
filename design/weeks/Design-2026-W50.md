@@ -5,6 +5,7 @@
 
 ## [2026-12-11](Design-2026-12-11)
 
+- [feat(runtime): OpenGL ES 3.0 rendering path beside OpenGL 3.3](2026-12-11-kinetra-353-feat-runtime-opengl-es-3-0-rendering-path-beside) · [#353](https://github.com/SMB-M87/Kinetra/pull/353)
 - [feat(launcher): the menu in the theme, each application in its accent](2026-12-11-kinetra-351-feat-launcher-the-menu-in-the-theme-each-applica) · [#351](https://github.com/SMB-M87/Kinetra/pull/351)
 - [ci(dependabot): keep the GitHub Actions current](2026-12-11-kinetra-349-ci-dependabot-keep-the-github-actions-current) · [#349](https://github.com/SMB-M87/Kinetra/pull/349)
 - [ci: mirror code-scanning alerts into issues](2026-12-11-kinetra-348-ci-mirror-code-scanning-alerts-into-issues) · [#348](https://github.com/SMB-M87/Kinetra/pull/348)
