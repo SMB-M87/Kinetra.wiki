@@ -5,6 +5,7 @@
 
 ## [2026-12-11](Design-2026-12-11)
 
+- [docs(skills): brief reviewers with Lab source and context](2026-12-11-kinetra-340-docs-skills-brief-reviewers-with-lab-source-and) · [#340](https://github.com/SMB-M87/Kinetra/pull/340)
 - [feat(view): the action layer over keyboard and mouse](2026-12-11-kinetra-338-feat-view-the-action-layer-over-keyboard-and-mou) · [#338](https://github.com/SMB-M87/Kinetra/pull/338)
 - [feat(runtime): a theme the application supplies at runtime](2026-12-11-kinetra-337-feat-runtime-a-theme-the-application-supplies-at) · [#337](https://github.com/SMB-M87/Kinetra/pull/337)
 - [docs(skills): start reviewers with Kinetra-Lab as source](2026-12-11-kinetra-332-docs-skills-start-reviewers-with-kinetra-lab-as) · [#332](https://github.com/SMB-M87/Kinetra/pull/332)
