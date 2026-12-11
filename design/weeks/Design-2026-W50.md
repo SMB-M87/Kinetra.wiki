@@ -5,6 +5,7 @@
 
 ## [2026-12-11](Design-2026-12-11)
 
+- [docs(skills): start reviewers with Kinetra-Lab as source](2026-12-11-kinetra-332-docs-skills-start-reviewers-with-kinetra-lab-as) · [#332](https://github.com/SMB-M87/Kinetra/pull/332)
 - [fix(discussion): announce gives a linked discussion its release's title and text](2026-12-11-kinetra-331-fix-discussion-announce-gives-a-linked-discussio) · [#331](https://github.com/SMB-M87/Kinetra/pull/331)
 - [feat(view): calm mode as a setting, and the theme motion it switches off (Kinetra-Lab#501 K2)](2026-12-11-kinetra-329-feat-view-calm-mode-as-a-setting-and-the-theme-m) · [#329](https://github.com/SMB-M87/Kinetra/pull/329)
 - [feat(view): color vision check, and the theme passes it (Kinetra-Lab#501 K1)](2026-12-11-kinetra-328-feat-view-color-vision-check-and-the-theme-passe) · [#328](https://github.com/SMB-M87/Kinetra/pull/328)
