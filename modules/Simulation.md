@@ -113,7 +113,7 @@ flowchart TD
 
 | Public header | Responsibility |
 | --- | --- |
-| [math.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/simulation/math.h) | Vectors, segments, bounds, angles and polylines; `sin`, `cos`, `exp`, `atan2`, `asin` that round the same on every C library |
+| [math.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/simulation/math.h) | Vectors, segments, bounds (`Aabb`, moved out by a margin or merged with another), angles and polylines; `sin`, `cos`, `exp`, `atan2`, `asin` that round the same on every C library |
 | [spatial_grid.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/simulation/spatial_grid.h) | Rebuildable AABB index with sorted, unique results |
 | [point_index.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/simulation/point_index.h) | Rebuildable index of points: `SpatialGrid`'s results for points, for less, and every close pair or every point's neighbors in one pass |
 | [clusters.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/simulation/clusters.h) | `proximity_clusters()`: the connected components of points joined within a reach, by union-find over the point index's close pairs; per cluster its count, center and bounds, largest first, and a label per point |
