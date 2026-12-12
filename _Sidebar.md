@@ -2,22 +2,28 @@
 **[Home](Home)** · [Repository](https://github.com/SMB-M87/Kinetra) · [Issues](https://github.com/SMB-M87/Kinetra/issues)
 
 <details open>
-<summary><b>Overview</b> (1)</summary>
+<summary><b>Overview</b> (3)</summary>
 
 - [Kinetra](Project-overview)
+- [Contributing](CONTRIBUTING)
+- [Security policy](SECURITY)
 
 </details>
 
 <details open>
-<summary><b>Modules and tools</b> (9)</summary>
+<summary><b>Modules</b> (5)</summary>
 
-- [Contributing](CONTRIBUTING)
-- [Security policy](SECURITY)
 - [Fonts](Resources-fonts)
 - [Experiment](Experiment)
 - [Runtime and launcher](Runtime)
 - [Simulation](Simulation)
 - [Core tests](Tests)
+
+</details>
+
+<details>
+<summary><b>Tools</b> (2)</summary>
+
 - [Tools](Tools)
 - [Verification by impact: Kinetra's table](Tools-verify-impact)
 
@@ -68,10 +74,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (261)</summary>
+<summary><b>Design documents</b> (262)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (186)
+- [December 2026](Design-2026-12) (187)
 - [November 2026](Design-2026-11) (75)
 
 </details>
