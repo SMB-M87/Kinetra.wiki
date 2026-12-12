@@ -5,6 +5,7 @@
 
 ## [2026-12-12](Design-2026-12-12)
 
+- [feat(runtime): play the click sound when the launcher menu takes a click](2026-12-12-kinetra-392-feat-runtime-play-the-click-sound-when-the-launc) · [#392](https://github.com/SMB-M87/Kinetra/pull/392)
 - [fix(docs): parse issue forms in check_docs and quote the worker form description](2026-12-12-kinetra-390-fix-docs-parse-issue-forms-in-check-docs-and-quo) · [#390](https://github.com/SMB-M87/Kinetra/pull/390)
 - [docs(agents): worker task form and next-worker heading in the PR template](2026-12-12-kinetra-388-docs-agents-worker-task-form-and-next-worker-hea) · [#388](https://github.com/SMB-M87/Kinetra/pull/388)
 
