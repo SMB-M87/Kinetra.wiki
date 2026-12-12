@@ -28,7 +28,7 @@ flowchart LR
 
 ## The brief
 
-The orchestrator writes the brief straight into `create_session`'s prompt; it never prints it first. Replace every `<placeholder>`; add a second line only for what differs from the [worker skill](Skill-worker-steps).
+The issue carries the task, in the headings of the *Worker task* form ([worker-brief.yml](https://github.com/SMB-M87/Kinetra/blob/main/.github/ISSUE_TEMPLATE/worker-brief.yml)); the worker writes its *For the next worker* notes in the [pull request template](https://github.com/SMB-M87/Kinetra/blob/main/.github/pull_request_template.md)'s heading for them. The orchestrator writes the brief straight into `create_session`'s prompt; it never prints it first. Replace every `<placeholder>`; add a second line only for what differs from the [worker skill](Skill-worker-steps).
 
 ```markdown
 /worker <repo>#<issue>, branch <branch>, <small | plan first>, verify <docs | code | lab>, report to <orchestrator session id>

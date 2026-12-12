@@ -3,6 +3,10 @@
 
 [December 2026](Design-2026-12) · [All design documents](Design-documents)
 
+## [2026-12-12](Design-2026-12-12)
+
+- [docs(agents): worker task form and next-worker heading in the PR template](2026-12-12-kinetra-388-docs-agents-worker-task-form-and-next-worker-hea) · [#388](https://github.com/SMB-M87/Kinetra/pull/388)
+
 ## [2026-12-11](Design-2026-12-11)
 
 - [docs(github): clang-tidy findings are in the Security and quality tab](2026-12-11-kinetra-386-docs-github-clang-tidy-findings-are-in-the-secur) · [#386](https://github.com/SMB-M87/Kinetra/pull/386)
