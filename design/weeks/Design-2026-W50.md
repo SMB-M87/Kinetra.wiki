@@ -5,6 +5,7 @@
 
 ## [2026-12-12](Design-2026-12-12)
 
+- [fix(docs): parse issue forms in check_docs and quote the worker form description](2026-12-12-kinetra-390-fix-docs-parse-issue-forms-in-check-docs-and-quo) · [#390](https://github.com/SMB-M87/Kinetra/pull/390)
 - [docs(agents): worker task form and next-worker heading in the PR template](2026-12-12-kinetra-388-docs-agents-worker-task-form-and-next-worker-hea) · [#388](https://github.com/SMB-M87/Kinetra/pull/388)
 
 ## [2026-12-11](Design-2026-12-11)
