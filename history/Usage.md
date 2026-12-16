@@ -2,7 +2,7 @@
 
 What the agents' work on Kinetra and Kinetra-Lab cost, next to the share of the user's limits it used. The [usage ledger workflow](https://github.com/SMB-M87/Kinetra/blob/main/.github/workflows/usage.yml) writes this page from the hidden usage blocks under every effort line ([how](https://github.com/SMB-M87/Kinetra/wiki/Github#the-usage-ledger)); an edit here is lost at the next run.
 
-Collected at 2026-12-15T10:11:15Z: 315 post blocks from 184 sessions, 31 limit points. The data is `usage/ledger.jsonl` in this wiki's repository: `git clone https://github.com/SMB-M87/Kinetra.wiki.git`.
+Collected at 2026-12-16T06:01:22Z: 315 post blocks from 184 sessions, 31 limit points. The data is `usage/ledger.jsonl` in this wiki's repository: `git clone https://github.com/SMB-M87/Kinetra.wiki.git`.
 
 ## The ratio
 
