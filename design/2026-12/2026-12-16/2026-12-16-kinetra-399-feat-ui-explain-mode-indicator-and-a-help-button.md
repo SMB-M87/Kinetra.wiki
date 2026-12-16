@@ -1,0 +1,52 @@
+# feat(ui): explain-mode indicator and a help_button without the tour
+
+*Pull request [SMB-M87/Kinetra#399](https://github.com/SMB-M87/Kinetra/pull/399), merged 2026-12-16 from `feat/kinetra-lab-938-explain-indicator`.*
+
+## What and why
+
+Part of SMB-M87/Kinetra-Lab#938
+
+Step 1 of the plan in SMB-M87/Kinetra-Lab#956: while explain mode is on, `explain_mode()` now shows it, with no text and no pop-up, and a `help_button` exists that only turns explain mode over, without the tour.
+
+- `explain_mode()` draws, after the card and on top of everything, a border of `explain_border_width` (2 panel pixels times the scale, at least 1) in `theme.colors.accent` inside `camera.viewport`, and a `?` badge (`Icon::help` on a lit `control_frame`, `explain_mark_size` 14) at `explain_mark_offset` {10, 14} below and right of the pointer's tip, flipped to the pointer's other side at the viewport's edge.
+- No badge while the last device was a finger, nor for a pointer outside the viewport. `ExplainModeState` gains `actions` (the last frame's `Actions<>`, read with `read_actions(input, bindings, previous)`), because `ui_actions(input).device` alone forgets the device on every frame without an event and never sees a mouse move.
+- The geometry is the pure `explain_indicator(viewport, pointer, scale, device)`, tested without a window.
+- While the badge shows, the card's offset grows by `explain_mark_size`, so the card never covers the badge (except in a viewport too small for both; said in the header).
+- New `help_button(Frame &, Rect, ExplainModeState &, std::string_view card)` in `explain_mode.h` / `.cpp`. The old `TourState` overload in `tour.h` stays, marked as going with the tour in step 3, so Kinetra's `lab` job keeps building Lab main.
+
+Screenshot (window-free render, SDL offscreen + software GL, 480 × 320 shown at 2×): https://claude.ai/artifact/SjH3fvVx9wup2MAcD8npF1. It shows the border, the lit `?` button, the badge where the pointer rests and the card clear of it; the OS pointer itself is not captured.
+
+## Release video
+
+- **Title card** Explain mode shows that it is on.
+- **Plain narration** Press `?`: a blue border lines the screen and a small `?` follows the pointer, so you know resting on something will explain it. Press `?` again and both go.
+- **Programmer narration** The kit draws the indicator in `explain_mode()` itself, from a pure `explain_indicator()`; it registers no card and takes no input, and hides the badge after a touch.
+
+## Verification
+
+Level `code` (runtime: Full by the impact table, window-free suites in `dev`):
+
+- `cmake --build --preset dev --target kinetra_launcher_tests kinetra_settings_view_tests kinetra_presentation_tests kinetra_sound_tests kinetra_ui_widgets_tests kinetra_ui_explain_tests kinetra_ui_tour_tests kinetra_ui_touch_controls_tests`, then `ctest --preset dev-fast -R '^kinetra_(launcher|presentation|settings_view|sound|ui_explain|ui_touch_controls|ui_tour|ui_widgets):'`: 238 of 238 passed.
+- New tests in `tests/ui_explain_tests.cpp`: the help button turns explain mode over without a tour; the indicator's rectangles for a mouse (scale 2), flipped at the far corner, and no badge for a finger or a pointer outside; the last device across mouse, tap and mouse; a card near the pointer clear of the badge in all four corners' flips.
+- `clang-format --dry-run --Werror` on the four changed C++ files; Clang `-fsyntax-only -Wall -Wextra -Wpedantic -Wshadow -Wconversion -Wsign-conversion -Werror` on `explain_mode.cpp` and the tests: clean.
+- `cmake --build --preset graphics --target kinetra_runtime` and an offscreen render for the screenshot.
+- `python3 -B tools/check_docs.py`, `python3 -B tools/check_copies.py --base origin/main` (exit 0; it notes `unexplained(registry, catalog)` on a changed line, which is still there), `python3 -B -m unittest discover -s tools/tests`: OK.
+
+## Review notes
+
+- `ExplainModeState` gains a member `actions{}` at the end; Lab's designated initializers stay valid.
+- The launcher files are untouched (#937 rebuilds them).
+
+### For the next worker
+
+- The new button: `ui::help_button(frame, rect, explain, card)` in `include/kinetra/runtime/ui/explain_mode.h`. No colour constant was added; the indicator uses `theme.colors.accent`. Constants: `explain_border_width`, `explain_mark_size`, `explain_mark_offset`.
+- Step 3 deletes the `TourState` overload with `tour.*`; the new one has no dependency on `tour.h`.
+- `ui_actions(input).device` is per frame only; keep the device in state (as `ExplainModeState::actions` does) where it must last.
+
+Sessions: [worker](https://claude.ai/code/session_01PNJvEo3i5vdobJgdVX3TtB) · [manager](https://claude.ai/code/session_01PNJvEkpZVqShLFf9xT6pzE)
+
+Effort: 28.6k tokens written (≈ 44 pages) · 8.7M read · $3.13 at 2026-12 prices, 15:58 UTC
+<!-- kinetra-usage {"kind":"post","session":"session_01PNJvEo3i5vdobJgdVX3TtB","role":"worker","written":28596,"read":8702786,"usd":3.12626648,"at":"2026-12-16T15:58:30Z"} -->
+
+---
+_Generated by [Claude Code](https://claude.ai/code)_
