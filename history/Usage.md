@@ -2,11 +2,11 @@
 
 What the agents' work on Kinetra and Kinetra-Lab cost, next to the share of the user's limits it used. The [usage ledger workflow](https://github.com/SMB-M87/Kinetra/blob/main/.github/workflows/usage.yml) writes this page from the hidden usage blocks under every effort line ([how](https://github.com/SMB-M87/Kinetra/wiki/Github#the-usage-ledger)); an edit here is lost at the next run.
 
-Collected at 2026-12-16T17:26:02Z: 327 post blocks from 195 sessions, 33 limit points. The data is `usage/ledger.jsonl` in this wiki's repository: `git clone https://github.com/SMB-M87/Kinetra.wiki.git`.
+Collected at 2026-12-17T00:23:44Z: 330 post blocks from 198 sessions, 36 limit points. The data is `usage/ledger.jsonl` in this wiki's repository: `git clone https://github.com/SMB-M87/Kinetra.wiki.git`.
 
 ## The ratio
 
-**1% of the weekly limit ≈ $7.92 ≈ 100 pages written.** That is 0.126% of the week per dollar and 1.00% per 100 pages, fitted over 30 windows between 33 limit points ($1,085.25 spent in them).
+**1% of the weekly limit ≈ $8.01 ≈ 101 pages written.** That is 0.125% of the week per dollar and 0.99% per 100 pages, fitted over 33 windows between 36 limit points ($1,121.37 spent in them).
 
 *Caveat:* the user's percentage covers all their Claude use, also outside these repositories, so the ratio is an upper bound on what this work costs of the limit until many points agree.
 
@@ -15,9 +15,9 @@ Collected at 2026-12-16T17:26:02Z: 327 post blocks from 195 sessions, 33 limit p
 ```mermaid
 xychart-beta
     title "Weekly limit used against dollars spent"
-    x-axis "Spent so far ($)" ["0", "0", "69", "87", "87", "95", "98", "128", "136", "140", "152", "167", "194", "212", "212", "212", "522", "529", "575", "591", "612", "616", "665", "665", "691", "727", "771", "961", "964", "1042", "1066", "1081", "1116"]
+    x-axis "Spent so far ($)" ["0", "0", "69", "87", "87", "95", "98", "128", "136", "140", "152", "167", "194", "212", "212", "212", "522", "529", "575", "591", "612", "616", "665", "665", "691", "727", "771", "961", "964", "1042", "1066", "1081", "1116", "1151", "1151", "1152"]
     y-axis "Week %" 0 --> 100
-    line [92, 93, 94, 95, 95, 96, 97, 4, 5, 7, 7, 10, 14, 41, 41, 0, 30, 30, 36, 37, 38, 39, 44, 44, 47, 51, 56, 76, 76, 82, 86, 88, 95]
+    line [92, 93, 94, 95, 95, 96, 97, 4, 5, 7, 7, 10, 14, 41, 41, 0, 30, 30, 36, 37, 38, 39, 44, 44, 47, 51, 56, 76, 76, 82, 86, 88, 95, 97, 97, 98]
 ```
 
 *Takeaway:* a steeper line means each dollar costs more of the week.
@@ -57,19 +57,23 @@ xychart-beta
 | 2026-12-12T12:37:00Z | 86 | 3 | $23.62, 298 pages |
 | 2026-12-16T13:59:00Z | 88 | 8 | $15.09, 162 pages |
 | 2026-12-16T16:25:00Z | 95 | — | $34.83, 468 pages |
+| 2026-12-16T18:00:00Z | 97 | 71 | $35.80, 344 pages |
+| 2026-12-16T18:10:00Z | 97 | 71 | $0.00, 0 pages |
+| 2026-12-16T21:02:00Z | 98 | 0 | $0.33, 3 pages |
 
 ## Per sprint
 
 | Sprint | Spent | Pages written | Read |
 |---|---|---|---|
-| no milestone | $649.88 | 8,659 | 1,926.3M |
-| v0.3.0 | $478.86 | 5,672 | 1,364.5M |
+| no milestone | $672.56 | 8,848 | 2,012.3M |
+| v0.3.0 | $479.19 | 5,675 | 1,365.3M |
 
 ## Per worker
 
 | Session | Posted on | Spent | Pages written |
 |---|---|---|---|
 | `session_01PNJvEoQXUmf6bbSYLqgEsd` | [Kinetra-Lab#899](https://github.com/SMB-M87/Kinetra-Lab/issues/899) | $23.89 | 266 |
+| `session_01PNJvEpNirLxuQ8ncDKdxW8` | [Kinetra-Lab#961](https://github.com/SMB-M87/Kinetra-Lab/issues/961) | $22.68 | 189 |
 | `session_01PNJvEnA2pAjLAFbY2KeNjH` | [Kinetra-Lab#909](https://github.com/SMB-M87/Kinetra-Lab/issues/909) | $19.59 | 267 |
 | `session_01PNJvEmUkf8N3N7uYwkJe5W` | [Kinetra#365](https://github.com/SMB-M87/Kinetra/issues/365), [Kinetra#368](https://github.com/SMB-M87/Kinetra/issues/368), [Kinetra-Lab#836](https://github.com/SMB-M87/Kinetra-Lab/issues/836) | $18.88 | 218 |
 | `session_01PNJvEmpY3b6gPCuGTcqPKi` | [Kinetra-Lab#699](https://github.com/SMB-M87/Kinetra-Lab/issues/699), [Kinetra-Lab#848](https://github.com/SMB-M87/Kinetra-Lab/issues/848) | $18.36 | 202 |
@@ -251,6 +255,7 @@ xychart-beta
 | `session_01X7aQDEUyeBUY8AEFW97R7b` | [Kinetra-Lab#725](https://github.com/SMB-M87/Kinetra-Lab/issues/725) | $0.58 | 6 |
 | `session_01X7aQDEUJCteg3GT2reoqAG` | [Kinetra#281](https://github.com/SMB-M87/Kinetra/issues/281) | $0.53 | 7 |
 | `session_01PNJvEkcuXL2gTp5ctH3nEB` | [Kinetra#326](https://github.com/SMB-M87/Kinetra/issues/326) | $0.45 | 4 |
+| `session_01PNJvEpiDNuDngZqeJcqiHo` | [Kinetra-Lab#960](https://github.com/SMB-M87/Kinetra-Lab/issues/960) | $0.33 | 3 |
 
 ## Per pull request or issue
 
@@ -260,6 +265,7 @@ xychart-beta
 | [Kinetra#262](https://github.com/SMB-M87/Kinetra/issues/262) | no milestone | $58.86 | 688 |
 | [Kinetra-Lab#644](https://github.com/SMB-M87/Kinetra-Lab/issues/644) | v0.3.0 | $29.02 | 190 |
 | [Kinetra-Lab#899](https://github.com/SMB-M87/Kinetra-Lab/issues/899) | no milestone | $23.89 | 266 |
+| [Kinetra-Lab#961](https://github.com/SMB-M87/Kinetra-Lab/issues/961) | no milestone | $22.68 | 189 |
 | [Kinetra-Lab#909](https://github.com/SMB-M87/Kinetra-Lab/issues/909) | no milestone | $19.59 | 267 |
 | [Kinetra-Lab#892](https://github.com/SMB-M87/Kinetra-Lab/issues/892) | no milestone | $16.93 | 198 |
 | [Kinetra-Lab#896](https://github.com/SMB-M87/Kinetra-Lab/issues/896) | no milestone | $16.50 | 205 |
@@ -458,6 +464,7 @@ xychart-beta
 | [Kinetra-Lab#725](https://github.com/SMB-M87/Kinetra-Lab/issues/725) | v0.3.0 | $0.58 | 6 |
 | [Kinetra#281](https://github.com/SMB-M87/Kinetra/issues/281) | v0.3.0 | $0.53 | 7 |
 | [Kinetra#326](https://github.com/SMB-M87/Kinetra/issues/326) | v0.3.0 | $0.45 | 4 |
+| [Kinetra-Lab#960](https://github.com/SMB-M87/Kinetra-Lab/issues/960) | v0.3.0 | $0.33 | 3 |
 | [Kinetra-Lab#713](https://github.com/SMB-M87/Kinetra-Lab/issues/713) | v0.3.0 | $0.18 | 1 |
 | [Kinetra-Lab#818](https://github.com/SMB-M87/Kinetra-Lab/issues/818) | no milestone | $0.01 | 0 |
 | [Kinetra#266](https://github.com/SMB-M87/Kinetra/issues/266) | v0.3.0 | $0.00 | 0 |
