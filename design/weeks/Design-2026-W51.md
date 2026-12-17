@@ -5,6 +5,7 @@
 
 ## [2026-12-17](Design-2026-12-17)
 
+- [docs(skills): a tester session between the worker and the reviewer](2026-12-17-kinetra-404-docs-skills-a-tester-session-between-the-worker) · [#404](https://github.com/SMB-M87/Kinetra/pull/404)
 - [refactor(ui): delete the tour and the hint strip](2026-12-17-kinetra-400-refactor-ui-delete-the-tour-and-the-hint-strip) · [#400](https://github.com/SMB-M87/Kinetra/pull/400)
 
 ## [2026-12-16](Design-2026-12-16)
