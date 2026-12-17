@@ -5,6 +5,7 @@
 
 ## [2026-12-17](Design-2026-12-17)
 
+- [feat(runtime): toolbar holds SETTINGS, a help cell and DEBUG, no time controls](2026-12-17-kinetra-407-feat-runtime-toolbar-holds-settings-a-help-cell) · [#407](https://github.com/SMB-M87/Kinetra/pull/407)
 - [docs(skills): every code pull request gets a tester](2026-12-17-kinetra-406-docs-skills-every-code-pull-request-gets-a-teste) · [#406](https://github.com/SMB-M87/Kinetra/pull/406)
 - [docs(skills): a tester session between the worker and the reviewer](2026-12-17-kinetra-404-docs-skills-a-tester-session-between-the-worker) · [#404](https://github.com/SMB-M87/Kinetra/pull/404)
 - [refactor(ui): delete the tour and the hint strip](2026-12-17-kinetra-400-refactor-ui-delete-the-tour-and-the-hint-strip) · [#400](https://github.com/SMB-M87/Kinetra/pull/400)
