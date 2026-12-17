@@ -3,6 +3,10 @@
 
 [December 2026](Design-2026-12) · [All design documents](Design-documents)
 
+## [2026-12-17](Design-2026-12-17)
+
+- [refactor(ui): delete the tour and the hint strip](2026-12-17-kinetra-400-refactor-ui-delete-the-tour-and-the-hint-strip) · [#400](https://github.com/SMB-M87/Kinetra/pull/400)
+
 ## [2026-12-16](Design-2026-12-16)
 
 - [feat(ui): explain-mode indicator and a help_button without the tour](2026-12-16-kinetra-399-feat-ui-explain-mode-indicator-and-a-help-button) · [#399](https://github.com/SMB-M87/Kinetra/pull/399)
