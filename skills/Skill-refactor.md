@@ -1,7 +1,7 @@
-<!-- wiki_publish: wiki:Skill-refactor.md -->
+<!-- wiki_publish: wiki:skills/Skill-refactor.md -->
 # refactor
 
-*Published from [`Skill-refactor.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Skill-refactor.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
+*Published from [`skills/Skill-refactor.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/skills/Skill-refactor.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Use `refactor` for a structural change that preserves observable behavior. You get a plan to approve, evidence of the starting behavior and a sequence of small, tested commits.
 

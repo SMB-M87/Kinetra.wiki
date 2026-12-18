@@ -1,11 +1,11 @@
-<!-- wiki_publish: wiki:Skills.md -->
+<!-- wiki_publish: wiki:skills/Skills.md -->
 # Agent skills
 
-*Published from [`Skills.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Skills.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
+*Published from [`skills/Skills.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/skills/Skills.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Procedures that agents (Claude Code, Codex) load on demand. This page is the overview of all repository skills. Codex reads `.agents/skills/` and Claude Code reads `.claude/skills/`, which is a symlink to this directory. Kinetra-Lab links to the same directory, so both repositories use one set of skills.
 
-Choose a skill below to see example requests and expected results. Each guide links to the agent's procedure in its sibling `SKILL.md`, which follows the [Agent Skills format](https://agentskills.io). [Skill README template](Documentation#skill-readme-template) · How the skills fit together in a sprint: [how agents work here](Agents)
+Choose a skill below to see example requests and expected results. Each guide links to the agent's procedure in its sibling `SKILL.md`, which follows the [Agent Skills format](https://agentskills.io). [Skill README template](Work-documentation#skill-readme-template) · How the skills fit together in a sprint: [how agents work here](Work-agents)
 
 ## Table of contents
 
@@ -13,7 +13,7 @@ Choose a skill below to see example requests and expected results. Each guide li
 - [How they fit the cycle](#how-they-fit-the-cycle)
 - [Maintenance](#maintenance)
 
-[Agent rules](Agent-guide) · [Project overview](Project-overview) · [Documentation index](Home)
+[Agent rules](Work-agent-guide) · [Project overview](Project-overview) · [Documentation index](Home)
 
 ## Skills
 
@@ -61,11 +61,11 @@ flowchart LR
     O -->|issues, sprint log| RM
 ```
 
-`feature` drives the [workflow](Workflow), including test design, verification and the author’s final review. `roadmap` keeps the issues that supply agreed work and follow-ups. Use `pr-review` on request (in a sprint, in reviewer mode from a worker) and `pr-feedback` for feedback on GitHub. After a release, `release-review` tries it as a newcomer would, and `roadmap` reads its review when the next version is shaped. `orchestrate` runs a sprint above all of this: it starts a worker per issue, each running `worker` and `feature`; a worker starts `tester` and then `pr-review` in reviewer mode for its code pull request, and the orchestrator merges.
+`feature` drives the [workflow](Work-workflow), including test design, verification and the author’s final review. `roadmap` keeps the issues that supply agreed work and follow-ups. Use `pr-review` on request (in a sprint, in reviewer mode from a worker) and `pr-feedback` for feedback on GitHub. After a release, `release-review` tries it as a newcomer would, and `roadmap` reads its review when the next version is shaped. `orchestrate` runs a sprint above all of this: it starts a worker per issue, each running `worker` and `feature`; a worker starts `tester` and then `pr-review` in reviewer mode for its code pull request, and the orchestrator merges.
 
 ## Maintenance
 
-- Skills follow the rules in the [agent guide](Agent-guide) and link to the docs pages instead of copying them, so a rule changes in one place.
+- Skills follow the rules in the [agent guide](Work-agent-guide) and link to the docs pages instead of copying them, so a rule changes in one place.
 - Skill names must not collide with the global skills or with Claude Code built-ins (`code-review`, `simplify`, `init`, …).
 - Skills stay agent-neutral, so Claude Code, Codex and other agents can follow them: they name no model, and a step that uses one agent's command or tool names it as an example next to a description of the action, or gives the equivalent for the others.
 - A skill that reaches outside the repository (push, PR, network) needs an explicit rule in the agent guide first.

@@ -1,7 +1,7 @@
-<!-- wiki_publish: wiki:Skill-roadmap.md -->
+<!-- wiki_publish: wiki:skills/Skill-roadmap.md -->
 # roadmap
 
-*Published from [`Skill-roadmap.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Skill-roadmap.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
+*Published from [`skills/Skill-roadmap.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/skills/Skill-roadmap.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Keeps the backlog of Kinetra and Kinetra-Lab in GitHub issues, planned two versions ahead (the sprint and the next version), with everything else in a backlog without a version: ideas from a brainstorm become issues, issues get shaped until they can be picked up and get the version that would show them, and a merged pull request closes its issue.
 
@@ -47,8 +47,8 @@ stateDiagram-v2
 *Takeaway:* an issue only moves up on the user's agreement, and its pull request closes it.
 
 - It searches both repositories' issues before adding one, so work in both stays one issue with `with-kinetra` or `with-lab`.
-- It writes through `gh api` and never closes an idea of the user without asking. An issue's own fields stay the source: the label is its state, the milestone its version and the parent issue its bundle. A Projects board only shows them, and an idea from a discussion links back to it ([GitHub in the process](Github)).
+- It writes through `gh api` and never closes an idea of the user without asking. An issue's own fields stay the source: the label is its state, the milestone its version and the parent issue its bundle. A Projects board only shows them, and an idea from a discussion links back to it ([GitHub in the process](Work-github)).
 
 ## Related skills
 
-[Feature](Skill-feature) picks up `next` issues and claims them as `now` before the first commit ([claiming an issue](Github#claiming-an-issue)). [Grilling](Skill-grilling) settles open questions before an issue moves up.
+[Feature](Skill-feature) picks up `next` issues and claims them as `now` before the first commit ([claiming an issue](Work-github#claiming-an-issue)). [Grilling](Skill-grilling) settles open questions before an issue moves up.

@@ -5,6 +5,7 @@
 
 ## [2026-12-18](Design-2026-12-18)
 
+- [docs(wiki): pages into theme folders with prefixed names](2026-12-18-kinetra-487-docs-wiki-pages-into-theme-folders-with-prefixed) · [#487](https://github.com/SMB-M87/Kinetra/pull/487)
 - [docs(wiki): baseline the diagram and table failures](2026-12-18-kinetra-486-docs-wiki-baseline-the-diagram-and-table-failure) · [#486](https://github.com/SMB-M87/Kinetra/pull/486)
 - [docs: the wiki's structure checks: diagrams, table pages, themes](2026-12-18-kinetra-480-docs-the-wiki-s-structure-checks-diagrams-table) · [#480](https://github.com/SMB-M87/Kinetra/pull/480)
 - [docs(wiki): the board's Done runs newest closed first](2026-12-18-kinetra-479-docs-wiki-the-board-s-done-runs-newest-closed-fi) · [#479](https://github.com/SMB-M87/Kinetra/pull/479)

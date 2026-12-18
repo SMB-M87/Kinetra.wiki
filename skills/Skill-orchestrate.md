@@ -1,7 +1,7 @@
-<!-- wiki_publish: wiki:Skill-orchestrate.md -->
+<!-- wiki_publish: wiki:skills/Skill-orchestrate.md -->
 # orchestrate
 
-*Published from [`Skill-orchestrate.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Skill-orchestrate.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
+*Published from [`skills/Skill-orchestrate.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/skills/Skill-orchestrate.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Use `orchestrate` to run a sprint or a version with one orchestrator session and a worker session per issue or step. You get merged pull requests one by one, a sprint issue that logs the course and the cost, and lessons that make the next worker faster.
 
@@ -62,10 +62,10 @@ sequenceDiagram
 - A new screen, panel, menu or way of operating is seen before built: the orchestrator puts two or three sketches to the user in a form, and the issue carries *Seen by the user* before a worker starts. At an unsure choice of look or UX on the way, the worker makes 2–3 mockups and reports "mockups ready".
 - Usage limits come first: work is delivered, never cut off halfway, and the user's percentage decides how much may still start. The sprint log records every worker's dollars and duration, and the retro turns them into "a release costs X dollars and Y% of a week".
 - Only `vX.Y.0` is official. Previews are public releases on the previous version's number, published only when the user says go on a proposal, which the user plays and roasts; the version is the last preview plus its feedback, with the videos picked from a shot list that every pull request feeds ([step 8](Skill-orchestrate-steps#8-previews-and-the-release)).
-- Every post ends with a compact [effort line](Github#the-effort-line) (tokens written, tokens read and dollars of the session that wrote it) and its hidden block; the posting tool adds the only footer.
+- Every post ends with a compact [effort line](Work-github#the-effort-line) (tokens written, tokens read and dollars of the session that wrote it) and its hidden block; the posting tool adds the only footer.
 - The orchestrator keeps its context lean, because every tool call reads it again: short briefs by reference, verdicts instead of diffs, a merge in one call ([merge_pr.py](Tools#merge_prpy)), and one orchestrator per epic with a handover in the sprint log.
 - Every lesson goes somewhere: [pitfalls.md](Skill-orchestrate-pitfalls) for workers, a skill (often the [worker skill](Skill-worker)) for recurring work, and a form to the user for the orchestrator's own boundaries.
-- It never merges against the [merge rule](Agent-guide#git) and never force-pushes.
+- It never merges against the [merge rule](Work-agent-guide#git) and never force-pushes.
 
 ## Related skills
 

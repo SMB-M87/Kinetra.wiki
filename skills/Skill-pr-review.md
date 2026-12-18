@@ -1,7 +1,7 @@
-<!-- wiki_publish: wiki:Skill-pr-review.md -->
+<!-- wiki_publish: wiki:skills/Skill-pr-review.md -->
 # pr-review
 
-*Published from [`Skill-pr-review.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Skill-pr-review.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
+*Published from [`skills/Skill-pr-review.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/skills/Skill-pr-review.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Use `pr-review` to request an independent review of an open pull request or stack; a worker session in a sprint starts it in reviewer mode for its *Full* code pull request, and at *Targeted* the worker's check subagent runs its reviewer mode after the tests ([reviewer mode](Skill-pr-review-steps#reviewer-mode)). The reviewer reads the diff and checks the author’s scenario evidence and verification. It posts findings and a conclusion. The author handles the findings with `pr-feedback`.
 
@@ -46,7 +46,7 @@ flowchart LR
 
 *Takeaway:* the reviewer reviews and accepts; the author changes, argues and merges, rules, CI and releases included; what they cannot settle in two rounds goes the author's way and is listed for you to check after the merge.
 
-- It needs write access to the repository of every pull request it reviews, both repositories for a change across Kinetra and Lab: posting a review writes through the GitHub API. In a Claude Code cloud session it attaches the other repository itself, because both repositories' `.claude/settings.json` allow that and the review tools without a prompt ([review access](Workflow#review)); when you start it yourself for such a change, you can also select both repositories. Without write access it stops before reviewing and tells you, so that no pull request merges while its review sits unposted in a session.
+- It needs write access to the repository of every pull request it reviews, both repositories for a change across Kinetra and Lab: posting a review writes through the GitHub API. In a Claude Code cloud session it attaches the other repository itself, because both repositories' `.claude/settings.json` allow that and the review tools without a prompt ([review access](Work-workflow#review)); when you start it yourself for such a change, you can also select both repositories. Without write access it stops before reviewing and tells you, so that no pull request merges while its review sits unposted in a session.
 - It reads the rules, the [review checklist](Skill-pr-review-checklist) and the description with its plan, and checks every goal of the issue and the description against the diff, with a test or recorded run as wide as the goal's wording.
 - It runs the agent's code review (Claude Code's `/code-review`, or a global `code-review` skill) for correctness and checks every finding itself. Then it walks a checklist from the rules: tests, verification level, docs, every copy of a changed rule or procedure, issues, conventions, description (including the links to the agent sessions) and merge order.
 - Its depth follows the change: the reviewer's session runs on the most capable model at high reasoning effort, one level higher for a large pull request with much logic, and the code review at `low` for docs, `medium` for code in one module, `high` for public headers, simulation behavior, CMake, CI and releases ([levels](Skill-pr-review-steps#levels)). It names no model or product, so it works with any agent.

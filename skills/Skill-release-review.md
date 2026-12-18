@@ -1,7 +1,7 @@
-<!-- wiki_publish: wiki:Skill-release-review.md -->
+<!-- wiki_publish: wiki:skills/Skill-release-review.md -->
 # release-review
 
-*Published from [`Skill-release-review.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Skill-release-review.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
+*Published from [`skills/Skill-release-review.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/skills/Skill-release-review.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 An agent that did not build a version tries its release as a newcomer would, files each bug it finds as an issue, and posts a review in a fixed form in the release's discussion. Later sessions turn that review into work.
 

@@ -1,7 +1,7 @@
-<!-- wiki_publish: wiki:Skill-worker.md -->
+<!-- wiki_publish: wiki:skills/Skill-worker.md -->
 # worker
 
-*Published from [`Skill-worker.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Skill-worker.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
+*Published from [`skills/Skill-worker.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/skills/Skill-worker.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Use `worker` for a session that an orchestrator or a manager starts for one issue or one plan step. The session takes it to a merged pull request, reports in one line at each milestone, and keeps its context small so each tool call costs little. As a manager it runs a task of several steps, with one fresh session per step.
 

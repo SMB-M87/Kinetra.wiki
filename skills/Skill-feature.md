@@ -1,9 +1,9 @@
-<!-- wiki_publish: wiki:Skill-feature.md -->
+<!-- wiki_publish: wiki:skills/Skill-feature.md -->
 # feature
 
-*Published from [`Skill-feature.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Skill-feature.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
+*Published from [`skills/Skill-feature.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/skills/Skill-feature.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
-Use `feature` when you want a change delivered in Kinetra or Kinetra-Lab. The implementing session plans the scenarios, provides regression evidence, and reviews its final diff before pushing. The pull request description is the record; for a design choice it starts with the plan, and it links the agent sessions that worked on it ([trace](Github#tracing-the-work-of-agents)).
+Use `feature` when you want a change delivered in Kinetra or Kinetra-Lab. The implementing session plans the scenarios, provides regression evidence, and reviews its final diff before pushing. The pull request description is the record; for a design choice it starts with the plan, and it links the agent sessions that worked on it ([trace](Work-github#tracing-the-work-of-agents)).
 
 ## Table of contents
 
@@ -30,7 +30,7 @@ Use `roadmap` to save an idea for later. For an existing branch that only needs 
 
 1. The agent reads the issue, the review checklist, affected code and tests. For a design choice it writes the plan in a draft pull request and asks you about choices that affect the design or its contracts.
 2. The author adds tests for uncovered scenarios and shows that the critical cases fail with the wrong behavior. It checks the final diff, including docs and verification claims, fixes findings and pushes once the local checks pass.
-3. GitHub runs the required checks. The author merges under the [merge rule](Agent-guide#git). You can request an independent review or check the result after the merge.
+3. GitHub runs the required checks. The author merges under the [merge rule](Work-agent-guide#git). You can request an independent review or check the result after the merge.
 4. In Kinetra-Lab, Kinetra’s `lab-pointer` workflow opens a separate pull request to move the submodule pointer to the Kinetra merge commit, and GitHub merges that update once its gate passes.
 
 ## Related skills

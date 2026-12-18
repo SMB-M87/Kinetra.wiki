@@ -1,7 +1,7 @@
-<!-- wiki_publish: wiki:Skill-verify.md -->
+<!-- wiki_publish: wiki:skills/Skill-verify.md -->
 # verify
 
-*Published from [`Skill-verify.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Skill-verify.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
+*Published from [`skills/Skill-verify.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/skills/Skill-verify.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Use `verify` to find out which checks a change needs and what actually passed. The report names the commands, results and any checks still blocked or pending.
 
@@ -32,7 +32,7 @@ On a stack, verification uses the pull request’s actual base and includes any 
 ## How it works
 
 1. The agent examines committed, uncommitted and untracked changes in each affected repository. The highest-impact file determines the level. Final verification of a code branch uses Full. The targets and tests come from each repository's impact table ([Kinetra's](Tools-verify-impact)); in Kinetra-Lab, its `verify_impact.py` reads both tables and prints, or runs, the commands.
-2. At every level it runs `tools/check_copies.py` to find old names and wording, and `git grep` for each key word the change makes stale, which also finds code comments. Then it runs the checks for that level. For Full it runs only the affected suites locally, checks the pull request's gate on Ubuntu and on Windows (GCC and Clang), and reports any checks still pending. Captures and measurements only on request or when a decision needs them. [Verification levels](Testing#verification-levels) · [Media rules](Agent-guide#repository-documentation)
+2. At every level it runs `tools/check_copies.py` to find old names and wording, and `git grep` for each key word the change makes stale, which also finds code comments. Then it runs the checks for that level. For Full it runs only the affected suites locally, checks the pull request's gate on Ubuntu and on Windows (GCC and Clang), and reports any checks still pending. Captures and measurements only on request or when a decision needs them. [Verification levels](Tools-testing#verification-levels) · [Media rules](Work-agent-guide#repository-documentation)
 3. You get a result per command, with the failing test or blocker where applicable.
 
 ## Related skills

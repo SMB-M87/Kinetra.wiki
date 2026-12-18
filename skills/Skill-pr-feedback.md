@@ -1,7 +1,7 @@
-<!-- wiki_publish: wiki:Skill-pr-feedback.md -->
+<!-- wiki_publish: wiki:skills/Skill-pr-feedback.md -->
 # pr-feedback
 
-*Published from [`Skill-pr-feedback.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Skill-pr-feedback.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
+*Published from [`skills/Skill-pr-feedback.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/skills/Skill-pr-feedback.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Use `pr-feedback` in the author's session to act on review comments on an open pull request. Reviewers get a reply on each point with the fix, the answer or the evidence for a disagreement.
 
@@ -30,7 +30,7 @@ Use `pr-review` to inspect a pull request as its independent reviewer. Use `feat
 
 1. The author reads unresolved feedback on the specified pull request or the current branches. Feedback from outside the owner and collaborators goes to you for a decision.
 2. The author fixes or answers each point, records the round and the sessions in the pull request description, brings along the description and the other repository's copy that name a changed part, and adds the checks the agent review proposes to the review checklist. It verifies and pushes the commits and replies in the original threads.
-3. The reviewer resolves accepted threads, and those that reached two rounds. The author checks the current review conclusion, CI and merge conditions, and merges whatever the pull request changes; a pointer-only pull request, and a docs-only one that leaves the agent rules alone, have no review conclusion to wait for. You check merged work afterwards. [Merge rule](Agent-guide#git)
+3. The reviewer resolves accepted threads, and those that reached two rounds. The author checks the current review conclusion, CI and merge conditions, and merges whatever the pull request changes; a pointer-only pull request, and a docs-only one that leaves the agent rules alone, have no review conclusion to wait for. You check merged work afterwards. [Merge rule](Work-agent-guide#git)
 
 ## Related skills
 

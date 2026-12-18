@@ -1,7 +1,7 @@
-<!-- wiki_publish: wiki:Skill-grilling.md -->
+<!-- wiki_publish: wiki:skills/Skill-grilling.md -->
 # grilling
 
-*Published from [`Skill-grilling.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Skill-grilling.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
+*Published from [`skills/Skill-grilling.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/skills/Skill-grilling.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Use `grilling` when several plausible answers would lead to different designs. You get the decisions, the reasons for them and a plan you can confirm before implementation.
 
