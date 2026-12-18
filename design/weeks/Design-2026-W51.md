@@ -5,6 +5,7 @@
 
 ## [2026-12-18](Design-2026-12-18)
 
+- [ci(tools): prune branches that hold no commits, weekly](2026-12-18-kinetra-451-ci-tools-prune-branches-that-hold-no-commits-wee) · [#451](https://github.com/SMB-M87/Kinetra/pull/451)
 - [feat: a run log by level and category (engine)](2026-12-18-kinetra-442-feat-a-run-log-by-level-and-category-engine) · [#442](https://github.com/SMB-M87/Kinetra/pull/442)
 - [docs(agents): plan of Kinetra as a workbench for agents (#420)](2026-12-18-kinetra-422-docs-agents-plan-of-kinetra-as-a-workbench-for-a) · [#422](https://github.com/SMB-M87/Kinetra/pull/422)
 - [feat(runtime): a grip and title-row buttons for movable HUD elements](2026-12-18-kinetra-419-feat-runtime-a-grip-and-title-row-buttons-for-mo) · [#419](https://github.com/SMB-M87/Kinetra/pull/419)
