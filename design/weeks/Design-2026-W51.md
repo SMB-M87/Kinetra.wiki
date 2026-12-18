@@ -6,6 +6,7 @@
 ## [2026-12-18](Design-2026-12-18)
 
 - [fix(web): fit the canvas to the phone's visible viewport](2026-12-18-kinetra-475-fix-web-fit-the-canvas-to-the-phone-s-visible-vi) · [#475](https://github.com/SMB-M87/Kinetra/pull/475)
+- [feat(simulation): a fingerprint, a snapshot contract, mechanism state and a fault dump](2026-12-18-kinetra-472-feat-simulation-a-fingerprint-a-snapshot-contrac) · [#472](https://github.com/SMB-M87/Kinetra/pull/472)
 - [ci(project-sync): no run per label change; one dispatch after a round](2026-12-18-kinetra-471-ci-project-sync-no-run-per-label-change-one-disp) · [#471](https://github.com/SMB-M87/Kinetra/pull/471)
 - [feat(control): the agent channel: interpreter, step N and run-to, typed inspector rows and a local socket](2026-12-18-kinetra-470-feat-control-the-agent-channel-interpreter-step) · [#470](https://github.com/SMB-M87/Kinetra/pull/470)
 - [chore(tools): the setup script installs, the session hook only checks](2026-12-18-kinetra-469-chore-tools-the-setup-script-installs-the-sessio) · [#469](https://github.com/SMB-M87/Kinetra/pull/469)
