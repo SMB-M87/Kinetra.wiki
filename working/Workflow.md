@@ -1,7 +1,7 @@
-<!-- wiki_publish: docs/workflow.md -->
+<!-- wiki_publish: wiki:Workflow.md -->
 # Development workflow
 
-*Published from [`docs/workflow.md`](https://github.com/SMB-M87/Kinetra/blob/main/docs/workflow.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Workflow.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Workflow.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 How a change moves from idea to merge in Kinetra and Kinetra-Lab. The `feature` skill runs these steps; the rules behind them are in the [agent guide](Agent-guide), and where each step leaves its trace on GitHub, including the work of agents, is in [GitHub in the process](Github).
 

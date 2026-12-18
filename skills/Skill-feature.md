@@ -1,7 +1,7 @@
-<!-- wiki_publish: .agents/skills/feature/README.md -->
+<!-- wiki_publish: wiki:Skill-feature.md -->
 # feature
 
-*Published from [`.agents/skills/feature/README.md`](https://github.com/SMB-M87/Kinetra/blob/main/.agents/skills/feature/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Skill-feature.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Skill-feature.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Use `feature` when you want a change delivered in Kinetra or Kinetra-Lab. The implementing session plans the scenarios, provides regression evidence, and reviews its final diff before pushing. The pull request description is the record; for a design choice it starts with the plan, and it links the agent sessions that worked on it ([trace](Github#tracing-the-work-of-agents)).
 

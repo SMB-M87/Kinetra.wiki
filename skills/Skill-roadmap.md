@@ -1,7 +1,7 @@
-<!-- wiki_publish: .agents/skills/roadmap/README.md -->
+<!-- wiki_publish: wiki:Skill-roadmap.md -->
 # roadmap
 
-*Published from [`.agents/skills/roadmap/README.md`](https://github.com/SMB-M87/Kinetra/blob/main/.agents/skills/roadmap/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Skill-roadmap.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Skill-roadmap.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Keeps the backlog of Kinetra and Kinetra-Lab in GitHub issues, planned two versions ahead (the sprint and the next version), with everything else in a backlog without a version: ideas from a brainstorm become issues, issues get shaped until they can be picked up and get the version that would show them, and a merged pull request closes its issue.
 

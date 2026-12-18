@@ -3,9 +3,9 @@
 
 *Published from [`resources/fonts/README.md`](https://github.com/SMB-M87/Kinetra/blob/main/resources/fonts/README.md). Edit it there: this page is rewritten after every merge to `main`.*
 
-The font that Kinetra's text is baked from. `tools/make_font.py` reads it and writes the signed-distance-field atlas and its metric tables (`src/runtime/font_atlas.inc`, `include/kinetra/runtime/detail/font_metrics.inc`); nothing reads the font file at runtime ([tools](Tools#make_fontpy)).
+The font that Kinetra's text is baked from. `tools/make_font.py` reads it and writes the signed-distance-field atlas and its metric tables (`src/runtime/font_atlas.inc`, `include/kinetra/runtime/detail/font_metrics.inc`); nothing reads the font file at runtime ([tools](https://github.com/SMB-M87/Kinetra/wiki/Tools#make_fontpy)).
 
-[Project overview](Project-overview#license) · [Runtime](Runtime)
+[Project overview](Project-overview#license) · [Runtime](https://github.com/SMB-M87/Kinetra/wiki/Runtime)
 
 ## Files
 

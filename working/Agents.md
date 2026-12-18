@@ -1,7 +1,7 @@
-<!-- wiki_publish: docs/agents.md -->
+<!-- wiki_publish: wiki:Agents.md -->
 # How agents work here
 
-*Published from [`docs/agents.md`](https://github.com/SMB-M87/Kinetra/blob/main/docs/agents.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Agents.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Agents.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 The story of how agent sessions and the user build Kinetra and Kinetra-Lab together, from an idea to a release. This page explains who does what and why, and links each rule to the one page that holds it; it copies no rule.
 

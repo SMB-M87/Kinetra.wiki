@@ -14,7 +14,7 @@ The forms of the short brief that starts a worker session: the orchestrator's br
 - [The step brief](#the-step-brief)
 - [The check prompt](#the-check-prompt)
 
-[Instructions for agents](Skill-orchestrate-steps) · [Skill guide](Skill-orchestrate) · [Skills overview](Skills)
+[Instructions for agents](Skill-orchestrate-steps) · [Skill guide](https://github.com/SMB-M87/Kinetra/wiki/Skill-orchestrate) · [Skills overview](https://github.com/SMB-M87/Kinetra/wiki/Skills)
 
 ## How the brief is used
 
@@ -43,7 +43,7 @@ The issue carries the task, in the headings of the *Worker task* form ([worker-b
 ```markdown
 /worker SMB-M87/Kinetra#297, branch docs/297-worker-skill, small, verify docs, report to session_01X7aQDEZaiLd3oscaKVkshn
 
-Differs: SMB-M87/Kinetra#293 (the agent map, open) touches pitfalls.md and .agents/README.md: name the map by its planned path docs/agent-map.md, and merge origin/main in once #293 merges.
+Differs: SMB-M87/Kinetra#293 (the agent map, open) touches pitfalls.md and https://github.com/SMB-M87/Kinetra/wiki/Agent-guide: name the map by its planned path docs/agent-map.md, and merge origin/main in once #293 merges.
 ```
 
 An agent without skill commands gets the same line as "Run the `worker` skill (`.agents/skills/worker/SKILL.md`) with: <arguments>".
@@ -54,7 +54,7 @@ An agent without skill commands gets the same line as "Run the `worker` skill (`
 
 ## The manager brief
 
-For a task whose plan has several steps, one pull request each, where [the Git rules](Agent-guide#git) allow a split ([how a manager works](Skill-worker-steps#how-you-manage)), the orchestrator's brief with `manager` in place of `small` or `plan first`:
+For a task whose plan has several steps, one pull request each, where [the Git rules](https://github.com/SMB-M87/Kinetra/wiki/Agent-guide#git) allow a split ([how a manager works](Skill-worker-steps#how-you-manage)), the orchestrator's brief with `manager` in place of `small` or `plan first`:
 
 ```markdown
 /worker <repo>#<issue>, branch <branch>, manager, verify <docs | code | lab>, report to <orchestrator session id>

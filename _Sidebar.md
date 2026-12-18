@@ -4,8 +4,8 @@
 <details open>
 <summary><b>Overview</b> (3)</summary>
 
-- [Kinetra](Project-overview)
 - [Contributing](CONTRIBUTING)
+- [Kinetra](Project-overview)
 - [Security policy](SECURITY)
 
 </details>
@@ -13,12 +13,12 @@
 <details open>
 <summary><b>Modules</b> (6)</summary>
 
-- [Fonts](Resources-fonts)
 - [Control](Control)
 - [Experiment](Experiment)
 - [Runtime and launcher](Runtime)
 - [Simulation](Simulation)
 - [Core tests](Tests)
+- [Fonts](Resources-fonts)
 
 </details>
 
@@ -77,10 +77,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (304)</summary>
+<summary><b>Design documents</b> (305)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (229)
+- [December 2026](Design-2026-12) (230)
 - [November 2026](Design-2026-11) (75)
 
 </details>

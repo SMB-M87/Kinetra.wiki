@@ -1,7 +1,7 @@
-<!-- wiki_publish: docs/development.md -->
+<!-- wiki_publish: wiki:Development.md -->
 # Development and verification
 
-*Published from [`docs/development.md`](https://github.com/SMB-M87/Kinetra/blob/main/docs/development.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Development.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Development.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 How to build Kinetra, which options and presets exist, and how to set up the tools around the code: editor, warnings, static analysis and sanitizers. Core builds need no Kinetra-Lab checkout; application builds and tests belong to Lab. Which checks a change needs is decided by its [verification level](Testing#verification-levels).
 

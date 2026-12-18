@@ -1,7 +1,7 @@
-<!-- wiki_publish: docs/conventions.md -->
+<!-- wiki_publish: wiki:Conventions.md -->
 # C++ and CMake conventions
 
-*Published from [`docs/conventions.md`](https://github.com/SMB-M87/Kinetra/blob/main/docs/conventions.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Conventions.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Conventions.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 How code in Kinetra and Kinetra-Lab is written and structured. The rules apply to new and changed code. Existing code is brought in line when a change touches it, or through a planned refactor; there are no drive-by mass rewrites.
 

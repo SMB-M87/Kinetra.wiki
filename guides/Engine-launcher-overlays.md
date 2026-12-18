@@ -1,7 +1,7 @@
-<!-- wiki_publish: docs/engine/launcher-overlays.md -->
+<!-- wiki_publish: wiki:Engine-launcher-overlays.md -->
 # Launcher, sessions and overlays
 
-*Published from [`docs/engine/launcher-overlays.md`](https://github.com/SMB-M87/Kinetra/blob/main/docs/engine/launcher-overlays.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Engine-launcher-overlays.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Engine-launcher-overlays.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Contracts of the optional application shell: sessions and their requests, the launcher loop, and the screen-space overlays (settings, debug menu, help and text). Kinetra owns the layout, drawing and input capture of these pieces; applications supply rows, actions and content. [Kinetra-Lab](https://github.com/SMB-M87/Kinetra-Lab) registers the concrete applications; the README's [shared UI](Project-overview#shared-ui) shows them in use.
 

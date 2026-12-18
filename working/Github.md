@@ -1,7 +1,7 @@
-<!-- wiki_publish: docs/github.md -->
+<!-- wiki_publish: wiki:Github.md -->
 # GitHub in the process
 
-*Published from [`docs/github.md`](https://github.com/SMB-M87/Kinetra/blob/main/docs/github.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Github.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Github.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 How Kinetra and Kinetra-Lab use GitHub so that every change can be traced from the question that started it to the release that ships it, including the work of agents. The [workflow](Workflow) gives the steps of one change; this page says where each step leaves its trace, how the work is planned by version, how the two repositories link, and what agents can and cannot reach.
 

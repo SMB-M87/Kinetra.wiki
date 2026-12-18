@@ -1,7 +1,7 @@
-<!-- wiki_publish: .agents/skills/orchestrate/README.md -->
+<!-- wiki_publish: wiki:Skill-orchestrate.md -->
 # orchestrate
 
-*Published from [`.agents/skills/orchestrate/README.md`](https://github.com/SMB-M87/Kinetra/blob/main/.agents/skills/orchestrate/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Skill-orchestrate.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Skill-orchestrate.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Use `orchestrate` to run a sprint or a version with one orchestrator session and a worker session per issue or step. You get merged pull requests one by one, a sprint issue that logs the course and the cost, and lessons that make the next worker faster.
 

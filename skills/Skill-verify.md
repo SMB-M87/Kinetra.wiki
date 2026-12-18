@@ -1,7 +1,7 @@
-<!-- wiki_publish: .agents/skills/verify/README.md -->
+<!-- wiki_publish: wiki:Skill-verify.md -->
 # verify
 
-*Published from [`.agents/skills/verify/README.md`](https://github.com/SMB-M87/Kinetra/blob/main/.agents/skills/verify/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Skill-verify.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Skill-verify.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Use `verify` to find out which checks a change needs and what actually passed. The report names the commands, results and any checks still blocked or pending.
 

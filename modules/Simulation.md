@@ -1,7 +1,7 @@
-<!-- wiki_publish: src/simulation/README.md -->
+<!-- wiki_publish: wiki:Simulation.md -->
 # Simulation
 
-*Published from [`src/simulation/README.md`](https://github.com/SMB-M87/Kinetra/blob/main/src/simulation/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Simulation.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Simulation.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 The headless half of Kinetra (`Kinetra::Simulation`). Applications such as those in Kinetra-Lab link it to move bodies and agents without a window, so their rules can be tested in plain unit tests.
 

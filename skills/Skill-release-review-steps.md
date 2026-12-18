@@ -75,7 +75,7 @@ Effort: <this session's numbers, by the effort line's rules>
 <!-- kinetra-usage {…} -->
 ```
 
-Leave a heading with "None." rather than dropping it. The [effort line](Github#the-effort-line) says where its numbers come from. Write no `---` and no footer: the posting tool adds its own.
+Leave a heading with "None." rather than dropping it. The [effort line](https://github.com/SMB-M87/Kinetra/wiki/Github#the-effort-line) says where its numbers come from. Write no `---` and no footer: the posting tool adds its own.
 
 ## 4. File the bugs
 
@@ -83,7 +83,7 @@ Each bug is a fact, so it becomes an issue at once, with the `roadmap` skill's r
 
 ## 5. Post it
 
-Through the `discussion` workflow, which finds the release's discussion by its tag ([discussion.py](Tools#discussionpy)):
+Through the `discussion` workflow, which finds the release's discussion by its tag ([discussion.py](https://github.com/SMB-M87/Kinetra/wiki/Tools#discussionpy)):
 
 ```sh
 gh api -X POST repos/SMB-M87/Kinetra-Lab/actions/workflows/discussion.yml/dispatches \

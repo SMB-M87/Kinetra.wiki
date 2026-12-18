@@ -1,7 +1,7 @@
-<!-- wiki_publish: .agents/skills/README.md -->
+<!-- wiki_publish: wiki:Skills.md -->
 # Agent skills
 
-*Published from [`.agents/skills/README.md`](https://github.com/SMB-M87/Kinetra/blob/main/.agents/skills/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Skills.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Skills.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Procedures that agents (Claude Code, Codex) load on demand. This page is the overview of all repository skills. Codex reads `.agents/skills/` and Claude Code reads `.claude/skills/`, which is a symlink to this directory. Kinetra-Lab links to the same directory, so both repositories use one set of skills.
 

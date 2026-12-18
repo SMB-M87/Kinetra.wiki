@@ -1,7 +1,7 @@
-<!-- wiki_publish: src/experiment/README.md -->
+<!-- wiki_publish: wiki:Experiment.md -->
 # Experiment
 
-*Published from [`src/experiment/README.md`](https://github.com/SMB-M87/Kinetra/blob/main/src/experiment/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Experiment.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Experiment.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 The headless library `Kinetra::Experiment`: the runner of an experiment over seeded runs, the statistics that judge a candidate against a baseline from its results, and CMA-ES, which searches tuning parameters against such runs. Kinetra-Lab's harness (`kinetra_bench`) and its tuning command use it, so the mathematics of a comparison and of a search exists once, in Kinetra.
 

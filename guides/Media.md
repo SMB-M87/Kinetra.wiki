@@ -1,7 +1,7 @@
-<!-- wiki_publish: docs/media/README.md -->
+<!-- wiki_publish: wiki:Media.md -->
 # Shared UI in GIFs
 
-*Published from [`docs/media/README.md`](https://github.com/SMB-M87/Kinetra/blob/main/docs/media/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Media.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Media.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 The GIFs behind the README's [shared UI](Project-overview#shared-ui) section: the launcher menu and the overlays every Kinetra-Lab application gets from `Kinetra::Launcher` and the runtime, what each GIF shows, and when and how to refresh them. Kinetra has no applications of its own, so the GIFs come from Kinetra-Lab's Demo, rendered by Lab's [capture tool](https://github.com/SMB-M87/Kinetra-Lab/wiki/Tools-capture).
 

@@ -1,7 +1,7 @@
-<!-- wiki_publish: docs/documentation.md -->
+<!-- wiki_publish: wiki:Documentation.md -->
 # Documentation guide
 
-*Published from [`docs/documentation.md`](https://github.com/SMB-M87/Kinetra/blob/main/docs/documentation.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Documentation.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Documentation.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 How Kinetra and Kinetra-Lab are documented. Documentation exists to give insight into the purpose of the code, how it works and why it works that way. Navigation is only the means to reach that insight.
 
@@ -9,6 +9,7 @@ How Kinetra and Kinetra-Lab are documented. Documentation exists to give insight
 
 - [What goes where](#what-goes-where)
 - [The wiki](#the-wiki)
+- [Where a page lives and how it changes](#where-a-page-lives-and-how-it-changes)
 - [Module README template](#module-readme-template)
 - [Skill README template](#skill-readme-template)
 - [Code comments](#code-comments)
@@ -47,11 +48,13 @@ Modules are engine subsystems (simulation, runtime, launcher), Lab applications 
 
 ## The wiki
 
-Each repository's GitHub wiki shows all of its documentation: [Kinetra's](https://github.com/SMB-M87/Kinetra/wiki) and [Kinetra-Lab's](https://github.com/SMB-M87/Kinetra-Lab/wiki). The repository stays the source, so a documentation change is reviewed in a pull request, checked by CI and committed with the code it describes; a wiki is a separate Git repository without either.
+Each repository's GitHub wiki shows all of its documentation: [Kinetra's](https://github.com/SMB-M87/Kinetra/wiki) and [Kinetra-Lab's](https://github.com/SMB-M87/Kinetra-Lab/wiki). The repository stays the source: `main` and the [`wiki` branch](#where-a-page-lives-and-how-it-changes), so a documentation change is reviewed in a pull request and checked by CI; a wiki is a separate Git repository without either.
 
 ```mermaid
 flowchart LR
     Files["Markdown in the repository"] -->|pull request, check_docs.py| Main["main"]
+    Pages["Pages on the wiki branch"] -->|pull request, docs-check| Docs["wiki"]
+    Docs -->|wiki-history workflow| Pub
     Main -->|wiki-history workflow| Pub["wiki_publish.py: current pages, design indexes"]
     Main -->|wiki-history workflow| Rec["wiki_design.py: a page per merged pull request"]
     Main -->|wiki-history workflow| Hist["wiki_history.py: the docs/wiki outbox"]
@@ -60,17 +63,26 @@ flowchart LR
     Hist --> Wiki
 ```
 
-*Takeaway:* nothing is written in the wiki by hand; everything there comes from `main`.
+*Takeaway:* nothing is written in the wiki by hand; everything there comes from `main` or the `wiki` branch.
 
 | Kind of page | In the repository | In the wiki |
 | --- | --- | --- |
-| Current: guides, module READMEs, skills, agent guide | Where the table above puts it | A copy, rewritten after every merge to `main` ([publisher](Tools#wiki_publishpy)) |
+| Current: guides, module READMEs, skills, agent guide | A page on the `wiki` branch; a skill's `SKILL.md`, the checklist and the impact table on `main` | A copy, rewritten after every merge to `main` or `wiki` ([publisher](Tools#wiki_publishpy)) |
 | Design documents: the description of each merged pull request, and the design documents and ADRs written before 2026-12 | The pull request | The only copy, in `design/<month>/<day>/`, with an index per month, week and day ([record](Tools#wiki_designpy)) |
 | Other history, such as review lessons and measurement logs | `docs/wiki/<Page>.md` until the merge | The only copy, in `history/` ([mover](Tools#wiki_historypy)) |
 
 - **Sidebar.** Sections *Overview* (with `CONTRIBUTING.md` and `SECURITY.md`), *Labs* (`labs/**`), *Modules*, *Architecture and guides* and *Way of working* are open; *Tools* (`tools/**`), *Releases* (`docs/releases/**`), *Skills*, *Design documents* and *History* are folded. A section without pages is left out, so Kinetra's sidebar shows no *Labs* or *Releases*. GitHub's own *Pages* list cannot be hidden; use the sidebar.
 - **Page names** come from the path ([rule](Tools#wiki_publishpy)). A new page needs a `# ` title, and its path must give a free name; `check_docs.py` fails otherwise.
 - **Links.** Write relative links between files as always: the publisher turns them into links between pages, also into the other repository's wiki. Links to code and images point at `main` on GitHub.
+
+## Where a page lives and how it changes
+
+Since #436 an explaining page (a guide, a module README, a skill's README, the agent guide) no longer lives on `main`: it is a `<Page>.md` on the `wiki` branch, in the wiki's own layout (one file per page under its wiki name, `_Sidebar.md`, and the one workflow `docs-check.yml`). `main` keeps what a build, a test or a tool reads: `AGENTS.md`, the skills' `SKILL.md` files and what they load, the impact table, the card blocks in `tools/cards/`, the media, the root `README.md` and GitHub's community files.
+
+- **Change a page** by one pull request against `wiki`, never by a commit to `main` or an edit in the wiki. The check `docs-check` (`check_docs.py --wiki` from `main`) must pass: titles, unique page names, wiki links and their anchors, and `blob/main` links to files that exist. After the merge, `wiki-history` mirrors the branch to the wiki.
+- **Links.** Between pages, a wiki link by page name (`[navigation](Engine-navigation#steering)`); from a page to code or media, an absolute `https://github.com/SMB-M87/Kinetra/blob/main/<path>` link; from `main` to a page, `https://github.com/SMB-M87/Kinetra/wiki/<Page>#<anchor>`, which `check_docs.py` checks against `origin/wiki`.
+- **Read the pages** as an agent from a worktree, `git fetch origin wiki && git worktree add ../Kinetra-wiki origin/wiki`, or a shallow clone of the wiki, `git clone --depth 1 https://github.com/SMB-M87/Kinetra.wiki.git`. The agent map lists each page by one line.
+- **A code change and its page** go in two pull requests, the page's against `wiki`, each linking the other; the page merges after the code.
 
 ## Module README template
 
@@ -112,7 +124,7 @@ What is covered and what is not, and the commands to run them.
 Known gaps, questions and planned work.
 ```
 
-Sections without content are left out. A module README that only lists files and links is not finished. A module with [explain cards](#card-blocks) keeps them in its own page, `docs/cards.md`, linked from the README's "What you see" or "On screen" section.
+Sections without content are left out. A module README that only lists files and links is not finished. A module with [explain cards](#card-blocks) keeps them in a cards file (Kinetra: `tools/cards/<module>.md`), linked from the README's "What you see" or "On screen" section.
 
 ## Skill README template
 
@@ -305,7 +317,7 @@ Every diagram reflects implemented code or the process as it runs, labels its re
 
 ### Card blocks
 
-An explain card is what the UI kit's explain mode shows when the pointer rests on something: what it is, why it behaves so, and what to try. Each card is written once, as a card block in the module's cards page, `docs/cards.md`, with one `##` section per part of the screen; the module README keeps one sentence on explain mode and a link to that page. [make_cards.py](Tools#make_cardspy) compiles every block into the application, so the docs and the screen never say different things.
+An explain card is what the UI kit's explain mode shows when the pointer rests on something: what it is, why it behaves so, and what to try. Each card is written once, as a card block in a cards file that holds only blocks, one `##` section per part of the screen: Kinetra's in `tools/cards/<module>.md` on `main`, an application's in its own cards file. The blocks are build input, so they stay beside the code while the page that explains the module, which keeps one sentence on explain mode, lives in the wiki. [make_cards.py](Tools#make_cardspy) compiles every block into the application, so the cards file and the screen never say different things.
 
 ````markdown
 ```card id=demo.layer.velocity
@@ -325,7 +337,7 @@ GitHub and the wiki show the block as plain text, so it reads as part of the pag
 | `what` | What the reader sees, in one sentence; at most 160 characters |
 | `why` | Why it looks or behaves so: the mechanism, not a repeat of *what*; at most 160 characters |
 | `try` | One thing to do that shows the mechanism at work; at most 160 characters |
-| Source | Not written: the tool records the page and the heading the block stands under, so a card links back to its docs |
+| Source | Not written: the tool records the cards file and the heading the block stands under, such as `tools/cards/view.md#layers`, so a card links back to where it is written |
 
 All four fields are required, each on one line and given once; any other line is an error. Keep to the characters the UI font holds (ASCII, Latin-1 and a few typographic marks, see [make_font.py](Tools#make_fontpy)): an arrow or `≥` draws as a missing glyph. The [teacher tone](#teacher-tone) holds: say what happens and why, plainly, without filler. A card block shown as an example, like the one above, sits inside a fence of four backticks, which the tool skips.
 

@@ -1,7 +1,7 @@
-<!-- wiki_publish: tests/README.md -->
+<!-- wiki_publish: wiki:Tests.md -->
 # Core tests
 
-*Published from [`tests/README.md`](https://github.com/SMB-M87/Kinetra/blob/main/tests/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Tests.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Tests.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 The executables here verify Kinetra's reusable behavior: every engine suite, and a separate consumer project that proves the public headers and targets work from outside the repository. Application tests belong to Kinetra-Lab.
 

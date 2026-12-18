@@ -1,7 +1,7 @@
-<!-- wiki_publish: tools/README.md -->
+<!-- wiki_publish: wiki:Tools.md -->
 # Tools
 
-*Published from [`tools/README.md`](https://github.com/SMB-M87/Kinetra/blob/main/tools/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Tools.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Tools.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Development scripts shared by Kinetra and Kinetra-Lab. The Python scripts need only Python 3 and Git: no build, no network. One exception: [check_docs.py](#check_docspy) parses the issue forms with PyYAML (`python3-yaml`), which is optional locally and required under CI. `lab_pointer.sh`, `wiki_history.sh` and `usage_ledger.py` run in CI and talk to GitHub, and `merge_pr.py` talks to it through `gh`; `cloud_setup.sh` prepares a cloud agent session. Each script's docstring or header comment holds its full usage and exit statuses; this page says what each is for and what to watch. Their tests are in `tools/tests/`: `python3 -B -m unittest discover -s tools/tests`, which CI runs.
 
@@ -35,14 +35,18 @@ Development scripts shared by Kinetra and Kinetra-Lab. The Python scripts need o
 
 ## check_docs.py
 
-The **Docs** [verification level](Testing#verification-levels). Over every tracked or untracked-but-not-ignored Markdown file it reports relative links to a missing file, `#anchor` fragments that match no heading (GitHub's slug rules, `-1` and `-2` for duplicates included), and what would break the wiki: two files with the same [page name](#wiki_publishpy) or a published file without a `# ` title. It also parses every `*.yml` and `*.yaml` issue form in `.github/ISSUE_TEMPLATE`, because GitHub silently drops a form that is not valid YAML (an unquoted `: ` in a value is the usual cause); the parse needs PyYAML, and without it the check is skipped with a note, except under CI, where it fails. Last it keeps the **size budget** of the mandatory reading (SMB-M87/Kinetra#433): each line of `.agents/budget.txt` is `<path> <limit in bytes>`, and a named file that is missing or larger than its limit fails; a repository without that file has no budget. Code is skipped, so templates may hold placeholder links; external URLs are not fetched; links into a checked-out submodule are resolved.
+The **Docs** [verification level](Testing#verification-levels). Over every tracked or untracked-but-not-ignored Markdown file it reports relative links to a missing file, `#anchor` fragments that match no heading (GitHub's slug rules, `-1` and `-2` for duplicates included), and what would break the wiki: two files with the same [page name](#wiki_publishpy) or a published file without a `# ` title. It also parses every `*.yml` and `*.yaml` issue form in `.github/ISSUE_TEMPLATE`, because GitHub silently drops a form that is not valid YAML (an unquoted `: ` in a value is the usual cause); the parse needs PyYAML, and without it the check is skipped with a note, except under CI, where it fails. Last it keeps the **size budget** of the mandatory reading (SMB-M87/Kinetra#433): each line of `.agents/budget.txt` is `<path> <limit in bytes>`, and a named file that is missing or larger than its limit fails; a repository without that file has no budget. A link to `https://github.com/SMB-M87/Kinetra/wiki/<Page>` must name a page of the wiki branch (its name is `DOCS_BRANCH` in [wiki_publish.py](#wiki_publishpy)), a page published from a file that stays on `main`, or one of the wiki's record pages (the usage report, the review lessons, `Design-…` indexes and dated designs) when `origin/<that branch>` exists, and is not checked otherwise. With `--wiki <dir>` it checks a checkout of the wiki branch instead: each page has a `# ` title (`_Sidebar` excepted), page names are unique ignoring case, a wiki link `[x](Page#anchor)` names a page and heading that exist on the branch or among the pages `main`'s staying files publish (a record page passes unchecked), and a `blob/main/<path>` link names a file of the checkout the script runs from. Code is skipped, so templates may hold placeholder links; external URLs are not fetched; links into a checked-out submodule are resolved.
 
 ```sh
 python3 tools/check_docs.py                    # in Kinetra
 python3 external/Kinetra/tools/check_docs.py   # in Kinetra-Lab
+python3 tools/check_docs.py --wiki ../pages    # a checkout of the wiki branch
+python3 tools/check_docs.py --pages ../pages   # main's wiki URLs against those pages
 ```
 
 It prints one `path:line: problem` per finding and exits 1 when anything is broken, so CI runs the same command.
+
+The two branches check each other. On `main`, every `https://github.com/SMB-M87/Kinetra/wiki/<Page>#heading` link must name a page and a heading of `origin/wiki` (or of the `--pages` directory); CI fetches that ref and fails when it is missing, while a local run without it skips the check with a note. CI on `main` also checks the pages of `origin/wiki` with `--wiki`, so a pull request that removes a file a page links at `blob/main` fails. On the `wiki` branch, *Docs check* runs `--wiki` on the pages and `--pages` on `main`'s links, so a pull request that renames a page `main` links to fails there.
 
 ## check_copies.py
 
@@ -57,7 +61,7 @@ A hit is a candidate, so look at each one. It exits 0, or 1 with `--strict` when
 
 ## agent_map.py
 
-Writes the agent map, `docs/agent-map.md`: one line per document, module README, header, tool and skill, with what it is for and, for a header, its main names. Agents start there to open one file or one section instead of several (SMB-M87/Kinetra#292). Each line comes from a source that already exists: a page's first sentence below its title, the `///` summaries of a header's column-0 declarations, joined over lines and past template heads and `requires` clauses (a summary above the first `namespace` describes the whole file; else the declaration named like the file, else the first type, else the first declaration), a tool's docstring or first comment, a skill's `description`. Only tracked files count, so `git add` a new file before regenerating; vendor code and `external/` are skipped.
+Writes the agent map, `docs/agent-map.md`: one line per document, module README, header, tool and skill, with what it is for and, for a header, its main names. Agents start there to open one file or one section instead of several (SMB-M87/Kinetra#292). Each line comes from a source that already exists: a page's first sentence below its title, the `///` summaries of a header's column-0 declarations, joined over lines and past template heads and `requires` clauses (a summary above the first `namespace` describes the whole file; else the declaration named like the file, else the first type, else the first declaration), a tool's docstring or first comment, a skill's `description`. When `origin/<wiki branch>` exists (`DOCS_BRANCH` in [wiki_publish.py](#wiki_publishpy)), a section *Wiki pages* lists each of its pages by its first sentence, read with `git show`, so a page is one command away without a checkout. Only tracked files count, so `git add` a new file before regenerating; vendor code and `external/` are skipped.
 
 ```sh
 python3 tools/agent_map.py                     # write docs/agent-map.md
@@ -102,7 +106,7 @@ The constants at the top set the bake: the character set (ASCII, Latin-1 and a f
 
 ## make_cards.py
 
-Collects the explain cards from the [card blocks](Documentation#card-blocks) in the Markdown pages it is given, checks each one (the id's form, the four fields, their lengths, an id used twice) and writes a header whose function returns them as a `kinetra::ui::CardCatalog` ([explain.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/view/ui/explain.h)), sorted by id. Without arguments it searches every page of Kinetra and writes `include/kinetra/view/ui/kinetra_cards.h`, which holds no cards yet.
+Collects the explain cards from the [card blocks](Documentation#card-blocks) in the Markdown pages it is given, checks each one (the id's form, the four fields, their lengths, an id used twice) and writes a header whose function returns them as a `kinetra::ui::CardCatalog` ([explain.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/view/ui/explain.h)), sorted by id. Without arguments it reads only `tools/cards/*.md`, where Kinetra keeps its blocks as data apart from the pages that explain them, and writes `include/kinetra/view/ui/kinetra_cards.h`, which holds no cards yet.
 
 ```sh
 python3 tools/make_cards.py          # regenerate Kinetra's own cards
@@ -294,9 +298,11 @@ Publishes every maintained Markdown file as a wiki page; an edit made in the wik
 - **Pages.** Each page starts with a hidden mark naming its source; a marked page whose source is gone is removed, unmarked pages are history and stay.
 - **Sidebar.** One section per kind of page, by path; which are open and which folded is in [the wiki](Documentation#the-wiki).
 - **Check.** `check` fails on two files with one page name, a reserved name (`Design-…`, `_…`) or a published file without a `# ` title; `check_docs.py` runs it.
+- **Wiki branch** (#436). The explaining pages live on the branch named by `DOCS_BRANCH` (`branch` prints it), in the wiki's layout. `moves()` says which files leave `main`: everything under `docs/` but designs, `src/*/README.md`, `tests/` and `tools/README.md`, `.agents/README.md`, the skills' guides and `CONTRIBUTING.md`. `export <dir>` writes their pages under today's names, with links between them as wiki links and every other link as a `blob/main` URL, a `_Sidebar.md` and the branch's `docs-check` workflow from [`docs_branch/docs-check.yml`](https://github.com/SMB-M87/Kinetra/blob/main/tools/docs_branch/docs-check.yml). `publish --docs <checkout>` copies the branch's pages as they are, with a banner that sends an edit to a pull request against the branch, publishes the files that stay on `main` from the checkout, and merges the branch's sidebar with theirs; without `--docs` everything comes from `main`.
 
 ```sh
 python3 tools/wiki_publish.py publish --repo SMB-M87/Kinetra --wiki ../Kinetra.wiki --other SMB-M87/Kinetra-Lab --dry-run
+python3 tools/wiki_publish.py export ../docs-pages && python3 -B tools/check_docs.py --wiki ../docs-pages
 ```
 
 ## cloud_setup.sh

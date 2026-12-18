@@ -1,7 +1,7 @@
-<!-- wiki_publish: src/runtime/README.md -->
+<!-- wiki_publish: wiki:Runtime.md -->
 # Runtime and launcher
 
-*Published from [`src/runtime/README.md`](https://github.com/SMB-M87/Kinetra/blob/main/src/runtime/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Runtime.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Runtime.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 The optional interactive half of Kinetra: an SDL2/OpenGL 3.3 (or OpenGL ES 3.0) window with input and 2D drawing (`Kinetra::Runtime`), the loops that drive application sessions, the settings overlay, and the generic launcher (`Kinetra::Launcher`). Applications such as those in Kinetra-Lab use it to get a window, a menu and shared overlays without owning any backend code.
 

@@ -1,7 +1,7 @@
-<!-- wiki_publish: .agents/README.md -->
+<!-- wiki_publish: wiki:Agent-guide.md -->
 # Agent guide
 
-*Published from [`.agents/README.md`](https://github.com/SMB-M87/Kinetra/blob/main/.agents/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Agent-guide.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Agent-guide.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 The rules for agents and developers in Kinetra and Kinetra-Lab in detail, with their reasons. The binding rules, the word list and which page to read for a task are in the [rule kernel](https://github.com/SMB-M87/Kinetra/blob/main/AGENTS.md), the only page every session reads; open a section here when the kernel or a task names it. This directory holds everything else for agents: this guide and the [skills](Skills). Kinetra-Lab's [agent guide](https://github.com/SMB-M87/Kinetra-Lab/wiki/Agent-guide) adds only what differs there. Explicit user instructions take precedence. Use a rule's reason to decide edge cases.
 

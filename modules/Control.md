@@ -1,7 +1,7 @@
-<!-- wiki_publish: src/control/README.md -->
+<!-- wiki_publish: wiki:Control.md -->
 # Control
 
-*Published from [`src/control/README.md`](https://github.com/SMB-M87/Kinetra/blob/main/src/control/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Control.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Control.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 The headless library `Kinetra::Control`: the agent channel, by which a program drives a run without pixels. A command interpreter reads one command per line over the run's debug rows, its time, its inspector and a synthetic input device, and answers each with one JSON line; a local TCP socket on 127.0.0.1 carries the same lines to a run that already runs (decision D2 of [the workbench plan](https://github.com/SMB-M87/Kinetra/pull/422), SMB-M87/Kinetra#425).
 

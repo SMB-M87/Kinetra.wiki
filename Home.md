@@ -1,7 +1,7 @@
-<!-- wiki_publish: docs/README.md -->
+<!-- wiki_publish: wiki:Home.md -->
 # Documentation
 
-*Published from [`docs/README.md`](https://github.com/SMB-M87/Kinetra/blob/main/docs/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Home.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Home.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Where each question about Kinetra is answered. Module guides explain the code they sit next to; the pages in this directory cover what spans modules: architecture, engine contracts, decisions and the way of working. All of them, with the design pages of merged pull requests, can be read in the [wiki](https://github.com/SMB-M87/Kinetra/wiki), where this page is the home page; they are written here ([how](Documentation#the-wiki)).
 

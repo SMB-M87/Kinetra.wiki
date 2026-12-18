@@ -1,7 +1,7 @@
-<!-- wiki_publish: .agents/skills/tester/README.md -->
+<!-- wiki_publish: wiki:Skill-tester.md -->
 # tester
 
-*Published from [`.agents/skills/tester/README.md`](https://github.com/SMB-M87/Kinetra/blob/main/.agents/skills/tester/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Skill-tester.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Skill-tester.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Use `tester` for a session that a worker starts for its open *Full* code pull request, before the reviewer, or for the one check subagent of a *Targeted* code pull request, which tests and then reviews ([Targeted: test, then review](Skill-tester-steps#targeted-test-then-review)). The session did not write the code: it reads the issue's goals and the public contract, tries to break the change, writes critical tests on the worker's branch that stay useful after the pull request, and reports its findings to the worker.
 

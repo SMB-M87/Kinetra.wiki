@@ -1,7 +1,7 @@
-<!-- wiki_publish: docs/engine/navigation.md -->
+<!-- wiki_publish: wiki:Engine-navigation.md -->
 # Navigation and steering
 
-*Published from [`docs/engine/navigation.md`](https://github.com/SMB-M87/Kinetra/blob/main/docs/engine/navigation.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Engine-navigation.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Engine-navigation.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 `Kinetra::Simulation` provides body-aware path planning and local steering without SDL/OpenGL. Applications choose goals and when to retry.
 

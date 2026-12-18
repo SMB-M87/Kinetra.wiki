@@ -1,7 +1,7 @@
-<!-- wiki_publish: docs/architecture.md -->
+<!-- wiki_publish: wiki:Architecture.md -->
 # Architecture
 
-*Published from [`docs/architecture.md`](https://github.com/SMB-M87/Kinetra/blob/main/docs/architecture.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Architecture.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Architecture.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 The public API is under `include/kinetra/`, in one folder per layer: `simulation/` for `Kinetra::Simulation`, `experiment/` for `Kinetra::Experiment`, the headless runner and statistics of experiments over seeded runs and the CMA-ES that tunes parameters against them, `control/` for `Kinetra::Control`, the agent channel that drives a run by text, `view/` for the header-only camera, input, debug-menu and frame-timing types that headless logic may use, and `runtime/` for `Kinetra::Runtime` and `Kinetra::Launcher` ([directory layout](Conventions#directory-layout)). Five core CMake targets express linking boundaries; directories are not separate libraries.
 

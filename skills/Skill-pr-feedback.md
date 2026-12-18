@@ -1,7 +1,7 @@
-<!-- wiki_publish: .agents/skills/pr-feedback/README.md -->
+<!-- wiki_publish: wiki:Skill-pr-feedback.md -->
 # pr-feedback
 
-*Published from [`.agents/skills/pr-feedback/README.md`](https://github.com/SMB-M87/Kinetra/blob/main/.agents/skills/pr-feedback/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Skill-pr-feedback.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Skill-pr-feedback.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Use `pr-feedback` in the author's session to act on review comments on an open pull request. Reviewers get a reply on each point with the fix, the answer or the evidence for a disagreement.
 

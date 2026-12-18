@@ -1,7 +1,7 @@
-<!-- wiki_publish: docs/engine/runtime.md -->
+<!-- wiki_publish: wiki:Engine-runtime.md -->
 # Runtime and rendering
 
-*Published from [`docs/engine/runtime.md`](https://github.com/SMB-M87/Kinetra/blob/main/docs/engine/runtime.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Engine-runtime.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Engine-runtime.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 `Kinetra::Runtime` owns the SDL2/OpenGL backend and direct-session runner. Public headers contain no SDL, GLAD or raw OpenGL types.
 

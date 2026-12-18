@@ -1,7 +1,7 @@
-<!-- wiki_publish: .agents/skills/doc-module/README.md -->
+<!-- wiki_publish: wiki:Skill-doc-module.md -->
 # doc-module
 
-*Published from [`.agents/skills/doc-module/README.md`](https://github.com/SMB-M87/Kinetra/blob/main/.agents/skills/doc-module/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Skill-doc-module.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Skill-doc-module.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Use `doc-module` when a contributor needs to understand or change one module. It produces a module README grounded in the implementation and contract comments beside the declarations that callers use.
 

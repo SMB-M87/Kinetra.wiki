@@ -1,7 +1,7 @@
-<!-- wiki_publish: docs/testing.md -->
+<!-- wiki_publish: wiki:Testing.md -->
 # Testing and verification
 
-*Published from [`docs/testing.md`](https://github.com/SMB-M87/Kinetra/blob/main/docs/testing.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Testing.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Testing.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 What to test, how to write tests, and which checks a change needs, locally and in CI. Build options, presets and graphics environments are described in [development](Development).
 

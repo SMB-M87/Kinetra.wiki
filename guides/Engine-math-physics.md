@@ -1,7 +1,7 @@
-<!-- wiki_publish: docs/engine/math-physics.md -->
+<!-- wiki_publish: wiki:Engine-math-physics.md -->
 # Math and physics
 
-*Published from [`docs/engine/math-physics.md`](https://github.com/SMB-M87/Kinetra/blob/main/docs/engine/math-physics.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Engine-math-physics.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Engine-math-physics.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Headless mechanisms use world units, seconds and radians. Positive rotation is counterclockwise; world Y points up.
 

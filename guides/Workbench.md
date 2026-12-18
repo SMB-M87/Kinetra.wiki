@@ -1,7 +1,7 @@
-<!-- wiki_publish: docs/workbench.md -->
+<!-- wiki_publish: wiki:Workbench.md -->
 # Troubleshooting as an agent
 
-*Published from [`docs/workbench.md`](https://github.com/SMB-M87/Kinetra/blob/main/docs/workbench.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Workbench.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Workbench.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 How an agent, or a person, finds out what a run of a Kinetra application did, without adding print statements: what the engine offers today, and how to use it. Each step of the workbench plan (SMB-M87/Kinetra#422) extends this page: the run log first, then evidence from CI, stable ids, a control channel, fingerprints and snapshots, and run records.
 

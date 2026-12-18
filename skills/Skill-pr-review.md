@@ -1,7 +1,7 @@
-<!-- wiki_publish: .agents/skills/pr-review/README.md -->
+<!-- wiki_publish: wiki:Skill-pr-review.md -->
 # pr-review
 
-*Published from [`.agents/skills/pr-review/README.md`](https://github.com/SMB-M87/Kinetra/blob/main/.agents/skills/pr-review/README.md). Edit it there: this page is rewritten after every merge to `main`.*
+*Published from [`Skill-pr-review.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Skill-pr-review.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
 Use `pr-review` to request an independent review of an open pull request or stack; a worker session in a sprint starts it in reviewer mode for its *Full* code pull request, and at *Targeted* the worker's check subagent runs its reviewer mode after the tests ([reviewer mode](Skill-pr-review-steps#reviewer-mode)). The reviewer reads the diff and checks the author’s scenario evidence and verification. It posts findings and a conclusion. The author handles the findings with `pr-feedback`.
 
