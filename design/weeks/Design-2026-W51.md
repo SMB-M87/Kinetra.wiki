@@ -5,6 +5,7 @@
 
 ## [2026-12-18](Design-2026-12-18)
 
+- [fix(runtime): size the settings panel's scale for Lab's tallest panel](2026-12-18-kinetra-411-fix-runtime-size-the-settings-panel-s-scale-for) · [#411](https://github.com/SMB-M87/Kinetra/pull/411)
 - [feat(runtime): action row in the settings panel](2026-12-18-kinetra-409-feat-runtime-action-row-in-the-settings-panel) · [#409](https://github.com/SMB-M87/Kinetra/pull/409)
 - [feat(launcher): the overlay plays the highlighted card's preview](2026-12-18-kinetra-408-feat-launcher-the-overlay-plays-the-highlighted) · [#408](https://github.com/SMB-M87/Kinetra/pull/408)
 
