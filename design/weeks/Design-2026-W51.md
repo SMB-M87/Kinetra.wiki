@@ -5,6 +5,7 @@
 
 ## [2026-12-18](Design-2026-12-18)
 
+- [docs(verify): Lab's gate holds both Windows builds](2026-12-18-kinetra-458-docs-verify-lab-s-gate-holds-both-windows-builds) · [#458](https://github.com/SMB-M87/Kinetra/pull/458)
 - [docs(orchestrate): ask for judgement on the main/ page](2026-12-18-kinetra-457-docs-orchestrate-ask-for-judgement-on-the-main-p) · [#457](https://github.com/SMB-M87/Kinetra/pull/457)
 - [feat(tools): merge_pr.py refuses a merge while main is red](2026-12-18-kinetra-456-feat-tools-merge-pr-py-refuses-a-merge-while-mai) · [#456](https://github.com/SMB-M87/Kinetra/pull/456)
 - [test(support): a failed test leaves its log, seed and inspector trace in CI](2026-12-18-kinetra-455-test-support-a-failed-test-leaves-its-log-seed-a) · [#455](https://github.com/SMB-M87/Kinetra/pull/455)
