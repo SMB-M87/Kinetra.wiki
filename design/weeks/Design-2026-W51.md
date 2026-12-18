@@ -7,6 +7,7 @@
 
 - [docs(agents): plan of Kinetra as a workbench for agents (#420)](2026-12-18-kinetra-422-docs-agents-plan-of-kinetra-as-a-workbench-for-a) · [#422](https://github.com/SMB-M87/Kinetra/pull/422)
 - [feat(runtime): a grip and title-row buttons for movable HUD elements](2026-12-18-kinetra-419-feat-runtime-a-grip-and-title-row-buttons-for-mo) · [#419](https://github.com/SMB-M87/Kinetra/pull/419)
+- [feat(runtime): end screen and slow-down for the UI kit](2026-12-18-kinetra-418-feat-runtime-end-screen-and-slow-down-for-the-ui) · [#418](https://github.com/SMB-M87/Kinetra/pull/418)
 - [fix(runtime): turn UI click and hover sounds off by default](2026-12-18-kinetra-417-fix-runtime-turn-ui-click-and-hover-sounds-off-b) · [#417](https://github.com/SMB-M87/Kinetra/pull/417)
 - [feat(launcher): let an application refresh its cards during a run](2026-12-18-kinetra-415-feat-launcher-let-an-application-refresh-its-car) · [#415](https://github.com/SMB-M87/Kinetra/pull/415)
 - [feat(ui): placement of movable elements and a renderer opacity](2026-12-18-kinetra-413-feat-ui-placement-of-movable-elements-and-a-rend) · [#413](https://github.com/SMB-M87/Kinetra/pull/413)
