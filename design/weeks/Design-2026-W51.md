@@ -7,6 +7,7 @@
 
 - [docs(orchestrate): ask for judgement on the main/ page](2026-12-18-kinetra-457-docs-orchestrate-ask-for-judgement-on-the-main-p) · [#457](https://github.com/SMB-M87/Kinetra/pull/457)
 - [feat(tools): merge_pr.py refuses a merge while main is red](2026-12-18-kinetra-456-feat-tools-merge-pr-py-refuses-a-merge-while-mai) · [#456](https://github.com/SMB-M87/Kinetra/pull/456)
+- [test(support): a failed test leaves its log, seed and inspector trace in CI](2026-12-18-kinetra-455-test-support-a-failed-test-leaves-its-log-seed-a) · [#455](https://github.com/SMB-M87/Kinetra/pull/455)
 - [ci: let every CI run on main finish](2026-12-18-kinetra-453-ci-let-every-ci-run-on-main-finish) · [#453](https://github.com/SMB-M87/Kinetra/pull/453)
 - [feat(usage): roles tester, reviewer and writer, and the model family in the ledger](2026-12-18-kinetra-452-feat-usage-roles-tester-reviewer-and-writer-and) · [#452](https://github.com/SMB-M87/Kinetra/pull/452)
 - [ci(tools): prune branches that hold no commits, weekly](2026-12-18-kinetra-451-ci-tools-prune-branches-that-hold-no-commits-wee) · [#451](https://github.com/SMB-M87/Kinetra/pull/451)
