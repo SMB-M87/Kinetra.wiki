@@ -11,9 +11,10 @@
 </details>
 
 <details open>
-<summary><b>Modules</b> (5)</summary>
+<summary><b>Modules</b> (6)</summary>
 
 - [Fonts](Resources-fonts)
+- [Control](Control)
 - [Experiment](Experiment)
 - [Runtime and launcher](Runtime)
 - [Simulation](Simulation)
@@ -76,10 +77,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (301)</summary>
+<summary><b>Design documents</b> (302)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (226)
+- [December 2026](Design-2026-12) (227)
 - [November 2026](Design-2026-11) (75)
 
 </details>

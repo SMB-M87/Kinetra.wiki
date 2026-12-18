@@ -23,6 +23,7 @@ Directory guide: [media](Media).
 | --- | --- |
 | What does the headless simulation contain, and how does it work? | [Simulation](Simulation) |
 | How are a candidate and a baseline compared over seeded runs? | [Experiment](Experiment) |
+| How does a program drive a run by text: pause, step, set a row, inspect, send input? | [Control](Control) |
 | How do the window, sessions, overlays and launcher work? | [Runtime and launcher](Runtime) |
 | Which test suites exist, and how does the external consumer work? | [Core tests](Tests) |
 | Which file or module holds a name or a capability, in one line each? | The agent map, `docs/agent-map.md`, written at a session's start by [agent_map.py](Tools#agent_mappy) |
