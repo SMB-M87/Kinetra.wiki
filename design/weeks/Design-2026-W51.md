@@ -5,6 +5,7 @@
 
 ## [2026-12-18](Design-2026-12-18)
 
+- [feat(runtime): make the felt set the UI sounds, on by default](2026-12-18-kinetra-463-feat-runtime-make-the-felt-set-the-ui-sounds-on) · [#463](https://github.com/SMB-M87/Kinetra/pull/463)
 - [fix(testing): fail a doctest run in which no case passes the filters](2026-12-18-kinetra-462-fix-testing-fail-a-doctest-run-in-which-no-case) · [#462](https://github.com/SMB-M87/Kinetra/pull/462)
 - [docs(skills): test a code pull request by risk](2026-12-18-kinetra-461-docs-skills-test-a-code-pull-request-by-risk) · [#461](https://github.com/SMB-M87/Kinetra/pull/461)
 - [docs(agents): fewer sessions, subagents in worktrees and a shared notes file (#432)](2026-12-18-kinetra-460-docs-agents-fewer-sessions-subagents-in-worktree) · [#460](https://github.com/SMB-M87/Kinetra/pull/460)
