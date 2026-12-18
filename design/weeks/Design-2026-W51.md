@@ -3,6 +3,10 @@
 
 [December 2026](Design-2026-12) · [All design documents](Design-documents)
 
+## [2026-12-18](Design-2026-12-18)
+
+- [feat(launcher): the overlay plays the highlighted card's preview](2026-12-18-kinetra-408-feat-launcher-the-overlay-plays-the-highlighted) · [#408](https://github.com/SMB-M87/Kinetra/pull/408)
+
 ## [2026-12-17](Design-2026-12-17)
 
 - [feat(runtime): toolbar holds SETTINGS, a help cell and DEBUG, no time controls](2026-12-17-kinetra-407-feat-runtime-toolbar-holds-settings-a-help-cell) · [#407](https://github.com/SMB-M87/Kinetra/pull/407)
