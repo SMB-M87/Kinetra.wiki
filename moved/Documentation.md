@@ -35,11 +35,11 @@ Now at [Work-documentation: Code comments](Work-documentation#code-comments).
 
 ### Header summaries ()
 
-Now at [Work-documentation: Header summaries ()](Work-documentation#header-summaries-).
+Now at [Work-documentation: Code comments](Work-documentation#code-comments).
 
 ### Implementation comments
 
-Now at [Work-documentation: Implementation comments](Work-documentation#implementation-comments).
+Now at [Work-documentation: Code comments](Work-documentation#code-comments).
 
 ## Writing to teach
 
@@ -91,4 +91,4 @@ Now at [Work-documentation: Style and maintenance](Work-documentation#style-and-
 
 ## Open points
 
-Now at [Work-documentation: Open points](Work-documentation#open-points).
+Now at [Work-documentation: Style and maintenance](Work-documentation#style-and-maintenance).
