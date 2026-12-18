@@ -1,0 +1,61 @@
+# Sprint board: Done newest closed first
+
+*Pull request [SMB-M87/Kinetra#477](https://github.com/SMB-M87/Kinetra/pull/477), merged 2026-12-18 from `feat/476-board-done-newest-first`.*
+
+## Problem
+
+The *Sprint* view is a Board sorted ascending by *Order*, and a Projects view has one sort for the whole view. `orders()` numbered Done first by the milestone's list, then oldest created, so the newest finished item sat at the bottom of Done.
+
+## Decisions
+
+| Decision | Choice | Why |
+| --- | --- | --- |
+| Where the descending order comes from | The numbers the sync writes (the issue's approach 1): Done items are ranked by `closed_at`, newest first, ties by key (repository, then number); the view stays as it is | A view has one sort; no second view, no click for the user |
+| The open point: a closed issue the milestone's list names | Done is purely by closing time; the list orders only the open columns | The list is the sprint's priority, which means nothing once an issue is done; the user asked for the latest news on top, and a listed issue that kept its list place would break that. Decided by the worker on 2026-12-18, recorded here and in `docs/github.md` |
+| A closed issue without `closed_at` | Sorts as the oldest (bottom of Done) | GitHub always sets it on a closed issue; the guard keeps the sort total |
+| Where the board's text lives | SMB-M87/Kinetra#473 merged during this pull request and moved `docs/github.md` and `tools/README.md` to the `wiki` branch as `Github.md` and `Tools.md`. The merge of `main` here keeps the deletion; the board text (the *Order* row, the *Sprint* view's row and the `project_sync.py` paragraph) goes to `wiki` by SMB-M87/Kinetra#479, to merge right after this one | One place per concept on the branch that holds it |
+
+## Test plan
+
+| Goal or scenario | Check | Level |
+| --- | --- | --- |
+| Done: later `closed_at` gets a lower number over the whole column, with a tie (by key), a listed closed issue and a closed issue of the other repository | `test_done_runs_newest_closed_first_and_the_open_columns_keep_their_order` | Full (tool tests) |
+| Now and Next keep their relative order and numbers after Done; numbers unique | same test: open places equal `orders()` without the closed issues, shifted by Done's size | Full |
+| An issue that closes takes 1, the rest of Done moves down one, Next is untouched; a second plan on the result writes nothing | `test_an_issue_that_closes_goes_to_the_top_of_done` | Full |
+| A sync then a second sync writes nothing (idempotent) | existing `test_sync_brings_the_board_in_step_and_a_second_run_writes_nothing` | Full |
+| No closing time | `test_a_closed_issue_without_a_closing_time_sorts_as_the_oldest` | Full |
+| The board itself after the merge | Dispatch `project-sync` (`mode=sync`), read the run's board table: the newest closed sprint item has the lowest *Order* in Done, and Now and Next keep their order | After the merge |
+
+## What and why
+
+Closes #476
+
+`tools/project_sync.py` `orders()` gives Done items an *Order* that falls as `closed_at` rises, so the unchanged ascending sort of the *Sprint* view puts the latest finished work on top of Done. Now and Next keep today's ranking (the milestone's list, then oldest first) and their numbers after Done. The module docstring and `orders()`'s docstring say the same; the board's pages on the `wiki` branch follow in SMB-M87/Kinetra#479. The test that said a closed issue follows the list is replaced, since the decision above reverses it.
+
+No click in the view is needed.
+
+## Verification
+
+Risk level: Full (verify skill step 2: `tools/*.py`)
+
+- `python3 -B -m unittest discover -s tools/tests`: OK (after the merge of `main` at 2d62ead)
+- `python3 -B tools/check_docs.py`: all links resolve in 25 Markdown files
+- `python3 -B tools/check_copies.py --base origin/main --term "Done may reshuffle" --term "follows the listed ones in Done"`: 0 places
+- No C++ changed: no build, no clang-format.
+
+## Review notes
+
+The first commit's `Claude-Session` trailer names the orchestrator's session instead of this worker's; it stays, since pushed history is not rewritten.
+
+### For the next worker
+
+- A Projects view has one sort for the whole view; a per-column order has to come from the field values the sync writes.
+- The *Order* row lives in `Github.md` and the script's page in `Tools.md` on the `wiki` branch since SMB-M87/Kinetra#473; a page edit goes there by its own pull request.
+
+Sessions: [worker](https://claude.ai/code/session_01PNJvEmtAKod4GYPSS7ENFc) · [tester](https://claude.ai/code/session_01PNJvEnLi1Ww7c5MzcVybXa) · [orchestrator](https://claude.ai/code/session_01PNJvEpVb771fafXmLjqFoX)
+
+Effort: 25.4k tokens written (≈ 39 pages) · 10.0M read · $3.33 at 2026-12 prices, 20:38 UTC
+<!-- kinetra-usage {"kind":"post","session":"session_01PNJvEmtAKod4GYPSS7ENFc","role":"worker","written":25359,"read":10030224,"usd":3.3299589,"model":"opus","at":"2026-12-18T20:38:47Z"} -->
+
+---
+_Generated by [Claude Code](https://claude.ai/code)_

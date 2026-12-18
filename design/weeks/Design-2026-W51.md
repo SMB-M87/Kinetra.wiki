@@ -5,6 +5,7 @@
 
 ## [2026-12-18](Design-2026-12-18)
 
+- [Sprint board: Done newest closed first](2026-12-18-kinetra-477-sprint-board-done-newest-closed-first) · [#477](https://github.com/SMB-M87/Kinetra/pull/477)
 - [fix(web): fit the canvas to the phone's visible viewport](2026-12-18-kinetra-475-fix-web-fit-the-canvas-to-the-phone-s-visible-vi) · [#475](https://github.com/SMB-M87/Kinetra/pull/475)
 - [docs: the explaining pages leave main for a wiki branch mirrored to the wiki](2026-12-18-kinetra-473-docs-the-explaining-pages-leave-main-for-a-wiki) · [#473](https://github.com/SMB-M87/Kinetra/pull/473)
 - [feat(simulation): a fingerprint, a snapshot contract, mechanism state and a fault dump](2026-12-18-kinetra-472-feat-simulation-a-fingerprint-a-snapshot-contrac) · [#472](https://github.com/SMB-M87/Kinetra/pull/472)
