@@ -5,6 +5,7 @@
 
 ## [2026-12-18](Design-2026-12-18)
 
+- [docs(wiki): raw comments of the strip (#438 step 3)](2026-12-18-kinetra-495-docs-wiki-raw-comments-of-the-strip-438-step-3) · [#495](https://github.com/SMB-M87/Kinetra/pull/495)
 - [chore: no comments in own source, by script (#438 step 3)](2026-12-18-kinetra-494-chore-no-comments-in-own-source-by-script-438-st) · [#494](https://github.com/SMB-M87/Kinetra/pull/494)
 - [No comments in own source: the guides on wiki](2026-12-18-kinetra-493-no-comments-in-own-source-the-guides-on-wiki) · [#493](https://github.com/SMB-M87/Kinetra/pull/493)
 - [No comments in own source: the rules on main](2026-12-18-kinetra-492-no-comments-in-own-source-the-rules-on-main) · [#492](https://github.com/SMB-M87/Kinetra/pull/492)
