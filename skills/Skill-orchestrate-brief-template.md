@@ -3,7 +3,7 @@
 
 *Published from [`.agents/skills/orchestrate/brief-template.md`](https://github.com/SMB-M87/Kinetra/blob/main/.agents/skills/orchestrate/brief-template.md). Edit it there: this page is rewritten after every merge to `main`.*
 
-The forms of the short brief that starts a worker session: the orchestrator's brief, the manager's, a manager's step brief, and the step prompt a manager gives a step subagent. The brief carries only the task and what differs; the worker's rule set is the [worker skill](Skill-worker-steps), which the brief invokes and the worker reads in the repository itself, with the [pitfalls](Skill-orchestrate-pitfalls). *Why:* on 2026-12-09 every brief was printed and pasted again in the orchestrator's context, about 8k tokens per worker that each later tool call read again (SMB-M87/Kinetra#287); since SMB-M87/Kinetra#297 the rules live in a skill, so a brief is one line. The [orchestrate skill](Skill-orchestrate-steps) says when each form applies.
+The forms of the short brief that starts a worker session: the orchestrator's brief, the manager's, a manager's step brief, the step prompt a manager gives a step subagent, and the check prompt a worker gives the subagent that checks a Targeted pull request. The brief carries only the task and what differs; the worker's rule set is the [worker skill](Skill-worker-steps), which the brief invokes and the worker reads in the repository itself, with the [pitfalls](Skill-orchestrate-pitfalls). *Why:* on 2026-12-09 every brief was printed and pasted again in the orchestrator's context, about 8k tokens per worker that each later tool call read again (SMB-M87/Kinetra#287); since SMB-M87/Kinetra#297 the rules live in a skill, so a brief is one line. The [orchestrate skill](Skill-orchestrate-steps) says when each form applies.
 
 ## Table of contents
 
@@ -12,6 +12,7 @@ The forms of the short brief that starts a worker session: the orchestrator's br
 - [The manager brief](#the-manager-brief)
 - [The step prompt](#the-step-prompt)
 - [The step brief](#the-step-brief)
+- [The check prompt](#the-check-prompt)
 
 [Instructions for agents](Skill-orchestrate-steps) · [Skill guide](Skill-orchestrate) · [Skills overview](Skills)
 
@@ -80,3 +81,15 @@ What a manager writes straight into `create_session`'s prompt for one of the at 
 
 Your task: step <N> of the plan in <plan pull request link>, section "<step heading>"; read only that section and the Decisions. Your pull request says `Part of #<issue>`; the last step says `Closes #<issue>`. The manager merges.
 ```
+
+## The check prompt
+
+What a worker (or a manager, for a step) writes straight into the `Agent` call that checks its *Targeted* code pull request ([merging by risk level](Skill-worker-steps#how-you-work)), once the pull request is open and every commit is pushed:
+
+```markdown
+Run the `tester` skill's section "Targeted: test, then review" as a check subagent for <repo>#<n>, in the worktree <path> on branch <branch>, verify <code | lab>.
+
+Read the notes file <path> first, only *Paths* and *Commands that work*, and append your findings under *Findings* before you return. Test, push your tests, then review the whole diff; post one `**Agent review**` comment on the pull request. Return one line: `checked <sha>: <n> tests, <k> fail; review: approve | changes: …`, or `raise to Full: <why>`.
+```
+
+For the second check after a blocking point, add: "Confirm the fixes since <sha>." The prompt holds only these arguments, never the worker's reasoning or a summary of its tests: that is the independence a tester session gives (SMB-M87/Kinetra#401), at the cost of one subagent (SMB-M87/Kinetra#431).

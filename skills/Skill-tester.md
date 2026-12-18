@@ -3,7 +3,7 @@
 
 *Published from [`.agents/skills/tester/README.md`](https://github.com/SMB-M87/Kinetra/blob/main/.agents/skills/tester/README.md). Edit it there: this page is rewritten after every merge to `main`.*
 
-Use `tester` for a session that a worker starts for its open code pull request, before the reviewer. The session did not write the code: it reads the issue's goals and the public contract, tries to break the change, writes critical tests on the worker's branch that stay useful after the pull request, and reports its findings to the worker.
+Use `tester` for a session that a worker starts for its open *Full* code pull request, before the reviewer, or for the one check subagent of a *Targeted* code pull request, which tests and then reviews ([Targeted: test, then review](Skill-tester-steps#targeted-test-then-review)). The session did not write the code: it reads the issue's goals and the public contract, tries to break the change, writes critical tests on the worker's branch that stay useful after the pull request, and reports its findings to the worker.
 
 ## Table of contents
 
@@ -23,7 +23,7 @@ Use `tester` for a session that a worker starts for its open code pull request, 
 ## When not to use it
 
 - For tests of a change you write yourself: that is [feature](Skill-feature).
-- For a docs-only pull request: it gets no tester.
+- By risk level: a *Docs* pull request gets no tester, a *Targeted* one a check subagent, a *Full* one a tester session.
 - To rewrite existing tests: that is its own issue.
 
 ## How it works

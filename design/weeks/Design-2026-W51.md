@@ -5,6 +5,7 @@
 
 ## [2026-12-18](Design-2026-12-18)
 
+- [docs(skills): test a code pull request by risk](2026-12-18-kinetra-461-docs-skills-test-a-code-pull-request-by-risk) · [#461](https://github.com/SMB-M87/Kinetra/pull/461)
 - [docs(agents): fewer sessions, subagents in worktrees and a shared notes file (#432)](2026-12-18-kinetra-460-docs-agents-fewer-sessions-subagents-in-worktree) · [#460](https://github.com/SMB-M87/Kinetra/pull/460)
 - [docs(orchestrate): the main link is the site's root](2026-12-18-kinetra-459-docs-orchestrate-the-main-link-is-the-site-s-roo) · [#459](https://github.com/SMB-M87/Kinetra/pull/459)
 - [docs(verify): Lab's gate holds both Windows builds](2026-12-18-kinetra-458-docs-verify-lab-s-gate-holds-both-windows-builds) · [#458](https://github.com/SMB-M87/Kinetra/pull/458)
