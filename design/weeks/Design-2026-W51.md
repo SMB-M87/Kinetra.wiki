@@ -5,6 +5,7 @@
 
 ## [2026-12-18](Design-2026-12-18)
 
+- [fix(runtime): turn UI click and hover sounds off by default](2026-12-18-kinetra-417-fix-runtime-turn-ui-click-and-hover-sounds-off-b) · [#417](https://github.com/SMB-M87/Kinetra/pull/417)
 - [feat(launcher): let an application refresh its cards during a run](2026-12-18-kinetra-415-feat-launcher-let-an-application-refresh-its-car) · [#415](https://github.com/SMB-M87/Kinetra/pull/415)
 - [feat(ui): placement of movable elements and a renderer opacity](2026-12-18-kinetra-413-feat-ui-placement-of-movable-elements-and-a-rend) · [#413](https://github.com/SMB-M87/Kinetra/pull/413)
 - [docs(media): ui-launcher shows the launcher's cards](2026-12-18-kinetra-412-docs-media-ui-launcher-shows-the-launcher-s-card) · [#412](https://github.com/SMB-M87/Kinetra/pull/412)
