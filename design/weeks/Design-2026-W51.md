@@ -5,6 +5,7 @@
 
 ## [2026-12-18](Design-2026-12-18)
 
+- [ci: let every CI run on main finish](2026-12-18-kinetra-453-ci-let-every-ci-run-on-main-finish) · [#453](https://github.com/SMB-M87/Kinetra/pull/453)
 - [feat(usage): roles tester, reviewer and writer, and the model family in the ledger](2026-12-18-kinetra-452-feat-usage-roles-tester-reviewer-and-writer-and) · [#452](https://github.com/SMB-M87/Kinetra/pull/452)
 - [ci(tools): prune branches that hold no commits, weekly](2026-12-18-kinetra-451-ci-tools-prune-branches-that-hold-no-commits-wee) · [#451](https://github.com/SMB-M87/Kinetra/pull/451)
 - [feat(runtime): three candidate sets of UI sounds and a WAV renderer](2026-12-18-kinetra-450-feat-runtime-three-candidate-sets-of-ui-sounds-a) · [#450](https://github.com/SMB-M87/Kinetra/pull/450)
