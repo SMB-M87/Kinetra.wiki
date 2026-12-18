@@ -5,6 +5,7 @@
 
 ## [2026-12-18](Design-2026-12-18)
 
+- [feat(ui): placement of movable elements and a renderer opacity](2026-12-18-kinetra-413-feat-ui-placement-of-movable-elements-and-a-rend) · [#413](https://github.com/SMB-M87/Kinetra/pull/413)
 - [docs(media): ui-launcher shows the launcher's cards](2026-12-18-kinetra-412-docs-media-ui-launcher-shows-the-launcher-s-card) · [#412](https://github.com/SMB-M87/Kinetra/pull/412)
 - [fix(runtime): size the settings panel's scale for Lab's tallest panel](2026-12-18-kinetra-411-fix-runtime-size-the-settings-panel-s-scale-for) · [#411](https://github.com/SMB-M87/Kinetra/pull/411)
 - [feat(runtime): action row in the settings panel](2026-12-18-kinetra-409-feat-runtime-action-row-in-the-settings-panel) · [#409](https://github.com/SMB-M87/Kinetra/pull/409)
