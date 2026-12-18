@@ -5,6 +5,7 @@
 
 ## [2026-12-18](Design-2026-12-18)
 
+- [feat(runtime): action row in the settings panel](2026-12-18-kinetra-409-feat-runtime-action-row-in-the-settings-panel) · [#409](https://github.com/SMB-M87/Kinetra/pull/409)
 - [feat(launcher): the overlay plays the highlighted card's preview](2026-12-18-kinetra-408-feat-launcher-the-overlay-plays-the-highlighted) · [#408](https://github.com/SMB-M87/Kinetra/pull/408)
 
 ## [2026-12-17](Design-2026-12-17)
