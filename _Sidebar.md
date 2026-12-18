@@ -16,6 +16,23 @@
 
 </details>
 
+<details open>
+<summary><b>Engine</b> (11)</summary>
+
+- [Overview](Engine)
+- [Architecture](Engine-architecture)
+- [Simulation](Engine-simulation)
+- [Control](Engine-control)
+- [Experiment](Engine-experiment)
+- [Runtime and launcher](Engine-runtime-module)
+- [Math and physics](Engine-math-physics)
+- [Navigation and steering](Engine-navigation)
+- [Runtime and rendering](Engine-runtime)
+- [Launcher, sessions and overlays](Engine-launcher-overlays)
+- [Shared UI in GIFs](Engine-media)
+
+</details>
+
 <details>
 <summary><b>Tools</b> (4)</summary>
 
@@ -62,10 +79,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (311)</summary>
+<summary><b>Design documents</b> (313)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (236)
+- [December 2026](Design-2026-12) (238)
 - [November 2026](Design-2026-11) (75)
 
 </details>
@@ -75,22 +92,5 @@
 
 - [Review lessons](Review-lessons)
 - [Usage](Usage)
-
-</details>
-
-<details open>
-<summary><b>Engine</b> (11)</summary>
-
-- [Overview](Engine)
-- [Architecture](Engine-architecture)
-- [Simulation](Engine-simulation)
-- [Control](Engine-control)
-- [Experiment](Engine-experiment)
-- [Runtime and launcher](Engine-runtime-module)
-- [Math and physics](Engine-math-physics)
-- [Navigation and steering](Engine-navigation)
-- [Runtime and rendering](Engine-runtime)
-- [Launcher, sessions and overlays](Engine-launcher-overlays)
-- [Shared UI in GIFs](Engine-media)
 
 </details>
