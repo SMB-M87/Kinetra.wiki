@@ -1,0 +1,71 @@
+# chore(tools): the setup script installs, the session hook only checks
+
+*Pull request [SMB-M87/Kinetra#469](https://github.com/SMB-M87/Kinetra/pull/469), merged 2026-12-18 from `chore/434-setup-script`.*
+
+## Problem
+
+Every fresh cloud session installed its Debian packages and clang-format again in the SessionStart hook (limit 900 s), while a cloud environment's setup script runs once per container image and its result is kept for later sessions.
+
+## Decisions
+
+| Decision | Choice | Why |
+| --- | --- | --- |
+| Who installs | `tools/cloud_setup.sh --cloud nlohmann-json3-dev` in the environment's setup script | The flag already existed for a setup phase; one script keeps one package list |
+| What the hook does | Without `--cloud` it installs nothing: it names what is missing with the command that installs it, and exits 0 | Scope of #434, decided with the user on 2026-12-18 (#428) |
+| Lab | No change in Lab's code: its hook calls Kinetra's script without `--cloud`, so the pointer bump brings the check | One copy of the behaviour |
+| Hook limit | 900 s → 60 s | A check takes 0.1 s |
+
+## Test plan
+
+| Goal or scenario | Check | Level |
+| --- | --- | --- |
+| The hook installs nothing and names missing packages and clang-format | `bash tools/tests/check_cloud_setup.sh` (new cases, stubbed apt and uv) | Docs + tools tests |
+| `--cloud` still installs and still fails with exit 1 | Same script, existing cases | Docs + tools tests |
+| The environment's setup script works with and without a Kinetra checkout | Ran it from the checkouts' parent and from an empty directory: both exit 0 | By hand |
+
+## What and why
+
+Closes #434
+
+The environment's setup script now carries the installs ([tools/README.md#cloud_setupsh](https://github.com/SMB-M87/Kinetra/blob/chore/434-setup-script/tools/README.md#cloud_setupsh)); the SessionStart hook only checks.
+
+**Measured on 2026-12-18:** the hook takes 0.1 s when everything is present; installing in a fresh container took at least 8 s (2.9 s index update, 4.7 s for the eight named packages without their dependencies, 0.4 s for clang-format) and up to the hook's limit on a slow mirror. The user approved the environment's new setup script at 17:09 UTC.
+
+**Fresh sessions on the environment's new setup script (2026-12-18, from the sessions' environment logs):**
+
+| Repository | Session | Setup script (once per image; "Saving setup for next time") | Session hook line |
+| --- | --- | --- | --- |
+| Kinetra | [probe](https://claude.ai/code/session_01PNJvEntxyXp3RbJgQvXQDT), created 17:18:59 | 17:19:01.7 → 17:19:20.4, **18.7 s**, through `Kinetra/tools/cloud_setup.sh --cloud`: `installed ccache libsdl2-dev libgl-dev libegl-dev libegl-mesa0 nlohmann-json3-dev; installed clang-format 23.1.5` | `Cloud setup: packages present; clang-format 23.1.5 present.` |
+| Kinetra-Lab | [reviewer](https://claude.ai/code/session_01PNJvEpeFVc2mgjcgJwQAVY), created 17:11:59 | 17:12:03.0 → 17:12:20.5, **17.5 s**, by the script's fallback list (Lab's submodule is not loaded yet at setup) | `Cloud setup: packages present; clang-format 23.1.5 present.` |
+
+Both sessions were ready to build with no install step in the hook, which took 0.1 s. Before this change the same installs ran in the hook at every fresh session. Since the setup script's result is kept with the image, later sessions on this environment skip those ~18 s too.
+
+
+**Ride-along** (orchestrator, decided by the user on 2026-12-18 in SMB-M87/Kinetra-Lab#699): the orchestrator hands over at about 340k tokens, before the automatic compaction at 367k, in `.agents/skills/orchestrate/SKILL.md` steps 7.4 and 10 and its README.
+
+## Verification
+
+Risk level: Full (impact table row `tools/**`).
+
+- `bash tools/tests/check_cloud_setup.sh`: passes.
+- `python3 -B tools/check_docs.py`: all links resolve.
+- `python3 -B -m unittest discover -s tools/tests`: OK.
+- `python3 tools/check_copies.py --base origin/main`: 0 places.
+- Tester (Full): 4 tests in c8253aa, all pass; its finding fixed in 5fb0b2f. Review findings fixed in ade8bf7.
+
+## Review notes
+
+Lab's three copies of the old hook behaviour (Lab `.agents/README.md`, a `ci.yml` comment, the hook's 960 s limit) are SMB-M87/Kinetra-Lab#1042, for the pointer bump.
+
+### For the next worker
+
+- The container keeps whatever the environment's setup script installed; clang-format in `/root/.local/bin` came from a hook run at 14:12, not from the setup script.
+- The environment's setup script is outside the repository: it holds a fallback copy of the package list and the clang-format pin for a session without a Kinetra checkout; the hook names any drift.
+
+Sessions: [manager](https://claude.ai/code/session_01PNJvEncYWBXdxUxz4VHVeE) · [tester](https://claude.ai/code/session_01PNJvEnwuKtgCWpVTtGrR2n) · [reviewer](https://claude.ai/code/session_01PNJvEpeFVc2mgjcgJwQAVY) · [orchestrator](https://claude.ai/code/session_01PNJvEkWpAQn4cmzZQYh6Xk)
+
+Effort: counted by the orchestrator at the merge
+
+
+---
+_Generated by [Claude Code](https://claude.ai/code)_
