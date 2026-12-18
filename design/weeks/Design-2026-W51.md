@@ -5,6 +5,7 @@
 
 ## [2026-12-18](Design-2026-12-18)
 
+- [feat(runtime): a VOLUME slider row in the settings panel](2026-12-18-kinetra-466-feat-runtime-a-volume-slider-row-in-the-settings) · [#466](https://github.com/SMB-M87/Kinetra/pull/466)
 - [docs(agents): the rule kernel under a size budget, and the token-economy rules](2026-12-18-kinetra-465-docs-agents-the-rule-kernel-under-a-size-budget) · [#465](https://github.com/SMB-M87/Kinetra/pull/465)
 - [feat(view): stable debug-row ids, named system rows and swap records (#424, step 3a)](2026-12-18-kinetra-464-feat-view-stable-debug-row-ids-named-system-rows) · [#464](https://github.com/SMB-M87/Kinetra/pull/464)
 - [feat(runtime): make the felt set the UI sounds, on by default](2026-12-18-kinetra-463-feat-runtime-make-the-felt-set-the-ui-sounds-on) · [#463](https://github.com/SMB-M87/Kinetra/pull/463)

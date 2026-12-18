@@ -1,0 +1,65 @@
+# feat(runtime): a VOLUME slider row in the settings panel
+
+*Pull request [SMB-M87/Kinetra#466](https://github.com/SMB-M87/Kinetra/pull/466), merged 2026-12-18 from `feat/355-volume-row`.*
+
+## Decisions
+
+| Decision | Choice | Why |
+| --- | --- | --- |
+| Row kind | A new `SliderRow` alternative of `SettingsRow`, with `volume_row(SoundSettings&)` beside `sound_row()` | The panel takes its own input (no `ui::Frame`), so it cannot call `ui::slider()`; a row kind keeps the slider reusable for any later number setting |
+| Built from the kit | `ui::draw_slider()` and `ui::slider_value()` split out of `ui::slider()`, which now calls them; the panel draws and snaps through the same two | One look and one rounding for every slider; no copy of the drawing |
+| Place and look | Under SOUND (the application puts `volume_row()` after `sound_row()`), the kit's slider across the panel: VOLUME at its left, `0.30` at its right | The panel is one row per line and 208 px wide, so "beside" does not fit; label and value text are the kit slider's own, so not a real choice of look and no mockups were made (issue's *Done when*) |
+| Range | 0 to 1 in steps of 0.05; left and right step the focused row | 0.3 lies on a step; twenty steps across the bar |
+| 0 | Silent without flipping SOUND | As the issue asks; SOUND stays the off switch |
+
+## Test plan
+
+| Goal or scenario | Check | Level |
+| --- | --- | --- |
+| Range and default 0.3 | `the volume row is a 0 to 1 slider over SoundSettings::volume, 0.3 by default` | Unit |
+| Press, step rounding, drag beyond the bar and panel, release | `a press on the volume bar sets the volume there, ...` | Unit |
+| Drag ends when the panel closes | `a drag on the volume bar ends when the panel closes` | Unit |
+| Keyboard | `left and right step the focused volume row and stop at its ends` | Unit |
+| Reaches the played sounds (UI click), 0 silent with SOUND on | `a volume set on the row reaches the played sounds, ...` | Unit |
+| Validation | `a slider row needs a value and stands before the help sections` | Unit |
+| `ui::slider()` unchanged after the split | `kinetra_ui_widgets` suite, `kinetra_engine_graphics` | Unit, graphics |
+
+## What and why
+
+Part of #355 (the Lab pull request that calls `volume_row()` in its shared settings closes it)
+
+The settings panel gets a VOLUME slider below SOUND, bound to `SoundSettings::volume`, so a player can make sound softer than 0.3 without muting. It applies to every sound, the UI's felt set of #463 included, through the application's existing `audio().apply(settings)` after a change. Lab's labs show it once Lab's shared settings (`labs/shared/include/kinetra_lab/settings.h`) adds `kinetra::volume_row(settings)` after `sound_row(settings)`, in Lab's pointer pull request.
+
+## Release video
+
+- **Title card** Volume in the settings panel
+- **Plain narration** Open the settings and drag VOLUME down: the clicks get softer at once; at zero they are silent while SOUND stays on. Any lab, any seed.
+- **Programmer narration** `volume_row()` is a new `SliderRow` drawn by the UI kit's own slider; the panel feeds the value to `Audio::apply()`.
+
+## Verification
+
+Risk level: Full (verify skill, impact table row `runtime`)
+
+- `cmake --build --preset dev --target kinetra_settings_view_tests kinetra_ui_widgets_tests kinetra_sound_tests` (and the other runtime-row targets) — no warnings
+- `ctest --preset dev-fast -R '^kinetra_(settings_view|ui_widgets|sound|launcher|presentation|ui_explain|ui_touch_controls):'` — 160/160 passed
+- `cmake --build --preset graphics --target kinetra_engine_runtime_tests` and `ctest --preset graphics -R '^kinetra_engine_graphics:'` — 67/67 passed
+- `clang-format --dry-run --Werror` on the six changed C++ files — clean
+- `python3 -B tools/check_docs.py`, `python3 -B tools/check_copies.py --base origin/main`, `python3 -B -m unittest discover -s tools/tests` — clean
+
+## Review notes
+
+- `SettingsRow` gained an alternative: code in Lab that `std::visit`s the rows with a non-generic visitor would fail to build; the rows' own `std::visit` on `card` is generic.
+- A drag ends on release, on a new press and when the panel closes; while it lasts `update()` takes nothing else.
+
+### For the next worker
+
+- The overlay has no `ui::Frame`, so a kit widget cannot be dropped in; split its drawing out (as `draw_slider()`) instead.
+- `check_copies.py` flags a name removed from one doc and still named in another even when it still exists; keep the name in the line.
+
+Sessions: [worker](https://claude.ai/code/session_01PNJvEmhQftWXNr79wYrsuE) · [tester](https://claude.ai/code/session_01PNJvEpA4cAdCGQzoeyaJgP) · [orchestrator](https://claude.ai/code/session_01PNJvEkWpAQn4cmzZQYh6Xk)
+
+Effort: 31.4k tokens written (≈ 48 pages) · 14.1M read · $4.46 at 2026-12 prices, 16:24 UTC
+<!-- kinetra-usage {"kind":"post","session":"session_01PNJvEmhQftWXNr79wYrsuE","role":"worker","written":31404,"read":14122182,"usd":4.46362188,"model":"opus","at":"2026-12-18T16:24:30Z"} -->
+
+---
+_Generated by [Claude Code](https://claude.ai/code)_
