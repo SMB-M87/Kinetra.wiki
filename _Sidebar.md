@@ -30,9 +30,10 @@
 </details>
 
 <details open>
-<summary><b>Architecture and guides</b> (6)</summary>
+<summary><b>Architecture and guides</b> (7)</summary>
 
 - [Architecture](Architecture)
+- [Troubleshooting as an agent](Workbench)
 - [Launcher, sessions and overlays](Engine-launcher-overlays)
 - [Math and physics](Engine-math-physics)
 - [Navigation and steering](Engine-navigation)
@@ -75,10 +76,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (280)</summary>
+<summary><b>Design documents</b> (281)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (205)
+- [December 2026](Design-2026-12) (206)
 - [November 2026](Design-2026-11) (75)
 
 </details>

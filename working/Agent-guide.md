@@ -37,6 +37,7 @@ Read only what the task needs, and only the sections a row names. Most of a sess
 | Build or review a change | The [review checklist](Skill-pr-review-checklist): mistakes reviews found before |
 | Write C++ or CMake | [Conventions](Conventions) |
 | Add tests | [Test kinds](Testing#test-kinds) and [rules for tests](Testing#rules-for-tests) |
+| Find out what a run did, troubleshoot without print statements | [Troubleshooting as an agent](Workbench) |
 | Pick a verification level | [Verification levels](Testing#verification-levels) (`verify` skill) |
 | Write `///` comments, a README or a diagram | The [documentation guide](Documentation) section for it |
 | Work on one module, or find where a capability lives | Its README, through the [documentation index](Home) |
