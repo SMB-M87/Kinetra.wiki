@@ -5,6 +5,7 @@
 
 ## [2026-12-18](Design-2026-12-18)
 
+- [ci(project-sync): no run per label change; one dispatch after a round](2026-12-18-kinetra-471-ci-project-sync-no-run-per-label-change-one-disp) · [#471](https://github.com/SMB-M87/Kinetra/pull/471)
 - [chore(tools): the setup script installs, the session hook only checks](2026-12-18-kinetra-469-chore-tools-the-setup-script-installs-the-sessio) · [#469](https://github.com/SMB-M87/Kinetra/pull/469)
 - [fix(runtime): fit the settings panel's scale to Lab's tallest panel with VOLUME](2026-12-18-kinetra-468-fix-runtime-fit-the-settings-panel-s-scale-to-la) · [#468](https://github.com/SMB-M87/Kinetra/pull/468)
 - [docs(agents): drop the stub heading Lab no longer links](2026-12-18-kinetra-467-docs-agents-drop-the-stub-heading-lab-no-longer) · [#467](https://github.com/SMB-M87/Kinetra/pull/467)
