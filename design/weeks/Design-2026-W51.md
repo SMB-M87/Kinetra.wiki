@@ -5,6 +5,7 @@
 
 ## [2026-12-18](Design-2026-12-18)
 
+- [test(web): a touch step waits for its own event](2026-12-18-kinetra-489-test-web-a-touch-step-waits-for-its-own-event) · [#489](https://github.com/SMB-M87/Kinetra/pull/489)
 - [docs: main's wiki links to the new page names](2026-12-18-kinetra-488-docs-main-s-wiki-links-to-the-new-page-names) · [#488](https://github.com/SMB-M87/Kinetra/pull/488)
 - [docs(wiki): pages into theme folders with prefixed names](2026-12-18-kinetra-487-docs-wiki-pages-into-theme-folders-with-prefixed) · [#487](https://github.com/SMB-M87/Kinetra/pull/487)
 - [docs(wiki): baseline the diagram and table failures](2026-12-18-kinetra-486-docs-wiki-baseline-the-diagram-and-table-failure) · [#486](https://github.com/SMB-M87/Kinetra/pull/486)
