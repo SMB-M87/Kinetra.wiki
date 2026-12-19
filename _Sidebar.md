@@ -60,7 +60,7 @@
 </details>
 
 <details>
-<summary><b>Skills</b> (13)</summary>
+<summary><b>Skills</b> (14)</summary>
 
 - [All skills](Skills)
 - [doc-module](Skill-doc-module) · [steps](Skill-doc-module-steps)
@@ -75,14 +75,15 @@
 - [tester](Skill-tester) · [steps](Skill-tester-steps)
 - [verify](Skill-verify) · [steps](Skill-verify-steps)
 - [worker](Skill-worker) · [steps](Skill-worker-steps)
+- [Writer: the wiki follows the code](Skill-writer-steps)
 
 </details>
 
 <details>
-<summary><b>Design documents</b> (324)</summary>
+<summary><b>Design documents</b> (325)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (249)
+- [December 2026](Design-2026-12) (250)
 - [November 2026](Design-2026-11) (75)
 
 </details>

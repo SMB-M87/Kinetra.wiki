@@ -3,7 +3,7 @@
 
 *Published from [`.agents/skills/doc-module/SKILL.md`](https://github.com/SMB-M87/Kinetra/blob/main/.agents/skills/doc-module/SKILL.md). Edit it there: this page is rewritten after every merge to `main`.*
 
-> Write or deepen the documentation of one module in Kinetra or Kinetra-Lab, consisting of a module README following the template (purpose, concepts, diagrams, how it works, invariants, contracts, how to change it, tests); own source holds no comments. Use when the user asks to document or explain a module ("/doc-module labs/i4sim", "documenteer deze module"), or when the feature skill finds a module README that only lists files and links.
+> Write or deepen the documentation of one module in Kinetra or Kinetra-Lab, consisting of a module README following the template (purpose, concepts, diagrams, how it works, invariants, contracts, how to change it, tests); own source holds no comments. Use when the user asks to document or explain a module ("/doc-module labs/i4sim", "documenteer deze module"), or when the writer finds a module page that only lists files and links. The writer skill keeps pages current after each merge; this is the deep pass.
 
 Produces documentation that gives insight, following the [documentation guide](https://github.com/SMB-M87/Kinetra/wiki/Work-documentation). Every claim must be true for the current code.
 
