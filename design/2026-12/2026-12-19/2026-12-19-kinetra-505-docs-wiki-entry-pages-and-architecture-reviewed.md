@@ -1,0 +1,51 @@
+# docs(wiki): entry pages and architecture reviewed and redrawn (#440 step 1)
+
+*Pull request [SMB-M87/Kinetra#505](https://github.com/SMB-M87/Kinetra/pull/505), merged 2026-12-19 from `docs/440-1-entry-architecture`.*
+
+## What and why
+
+Part of #440, step 1 of the [plan](https://github.com/SMB-M87/Kinetra/issues/440#issuecomment-7858425198): the entry pages and the architecture page, reviewed and redrawn.
+
+- `Home`: the link tables are replaced by a small map of three themes and short lists per theme (engine, way of working, tools and tests, planned work).
+- `_Sidebar`: "Runtime and launcher: module" and "Runtime and rendering: guide" say which is the module overview and which the guide (choice 2).
+- `Engine-architecture`: *Object ownership* (18-node class diagram) is split into *Runtime and its parts* and *Sessions and the simulation*. Each half has the rules a reader needs: one Runtime on the main thread, `Impl` hiding SDL and OpenGL, the borrowed log, the caller or `SessionHost` owning sessions. *Frame interaction* gains the `poll()` exit branch and says the order of input, simulation and drawing. A new *Build boundaries* section collects what the removed `CMakeLists.txt` comments explained.
+- The raw comment files `CMakeLists.txt.md`, `inc/runtime/engine.h.md` and `inc/runtime/body_view.h.md` are deleted, along with their three blocks in `raw/names.md`. The `Home: table-page` and `Engine-architecture: diagram-size` lines are removed from `.docs-baseline`.
+
+## Decisions
+
+- Most of `engine.h`'s comments (draw_into, begin/end, theme, icon on Wayland/WSLg, poll and Escape) and all of `body_view.h`'s were already on [Runtime and rendering](Engine-runtime), so they are not copied (one home per concept). Only ownership and threading went to the architecture.
+- Test-only `CMakeLists.txt` comments were triaged away (decision 3): the doctest guard, the timing of the property suite and the relative-tolerance suites. The guard's invariant is noted for step 11 below.
+- The old diagram's `DebugOption` no longer exists. It is now `DebugEntry` (`view/debug_menu.h`), whose callbacks borrow the application's state. `Runtime::Impl` also holds `Audio`, which the old diagram left out.
+
+## Verification
+
+Risk level: Docs (wiki pages only).
+
+- `python3 -B tools/check_docs.py --wiki ../Kinetra-wiki` (from `main` at `64a5095`): all links resolve in 57 wiki pages, with no diagram or table failures after the two baseline lines were removed.
+- `python3 -B tools/check_docs.py`: pass. `python3 -B -m unittest discover -s tools/tests`: 525 tests, OK.
+- Diagrams checked against the code:
+  - *System context* and *Components and build dependencies* against `CMakeLists.txt`'s `target_link_libraries`: Runtime links SDL2/OpenGL privately and not Simulation; Experiment links only Threads; Control links Simulation.
+  - *Runtime and its parts* against `include/kinetra/runtime/engine.h` and `Runtime::Impl` in `src/runtime/runtime.cpp`.
+  - *Sessions and the simulation* against `runtime/session.h`, `runtime/launcher.h` (`SessionHost`, `ApplicationRegistration`), `simulation/physics.h`, `simulation/navigation.h` and `view/debug_menu.h`.
+  - *Frame interaction* against `run_session` in `src/runtime/session.cpp` and `src/runtime/frame_loop.cpp`.
+- Newcomer check: a subagent that read only the wiki answered all three questions from `Engine-architecture` ("answered" on each), in 4 tool calls and 76k tokens, over the trial's 50k cap. Its one confusion, whether a session must hold its `World` as a value, is fixed in the second commit.
+
+## Review notes
+
+Size: 4 pages (Home, _Sidebar, Engine-architecture, plus raw/names.md and .docs-baseline). 96 lines added and 1,036 deleted, most of them raw. 3 raw files removed (117 comments).
+
+### For the next worker
+
+- Step 2 (simulation core): this page no longer explains anything about the simulation beyond `World`/`Body` and `Navigation` ownership, so keep the simulation's own ownership rules on `Engine-simulation`.
+- The newcomer check costs about 76k tokens even when it answers in 4 tool calls, because a subagent's start-up alone is large. A 50k cap is likely not reachable with `Agent`.
+- Remove raw blocks with a regex over `### \`<path>\`` up to the next blank line. Check the count it reports.
+- For step 11: the removed `CMakeLists.txt` comments said that the shared doctest `main()` fails a run in which no case passes the filters (SMB-M87/Kinetra-Lab#997). That covers a name CTest splits at `;`, a filter that excludes every case, and another reporter. A query such as `--list-test-cases` with no match still exits 0. The guard test is skipped under Emscripten (SMB-M87/Kinetra#462). Check whether `Tools-tests` says this.
+- Rename candidates: none found.
+- No missing picture.
+
+Sessions: [worker](https://claude.ai/code/session_01PNJvEpuWn2w45Qa9Cge9UP) · [manager](https://claude.ai/code/session_01PNJvEpMWgUsgCkJQf8JQDg)
+
+Effort: counted by the orchestrator at the merge
+
+---
+_Generated by [Claude Code](https://claude.ai/code)_

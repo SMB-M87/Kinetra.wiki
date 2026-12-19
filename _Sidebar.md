@@ -24,10 +24,10 @@
 - [Simulation](Engine-simulation)
 - [Control](Engine-control)
 - [Experiment](Engine-experiment)
-- [Runtime and launcher](Engine-runtime-module)
+- [Runtime and launcher: module](Engine-runtime-module)
 - [Math and physics](Engine-math-physics)
 - [Navigation and steering](Engine-navigation)
-- [Runtime and rendering](Engine-runtime)
+- [Runtime and rendering: guide](Engine-runtime)
 - [Launcher, sessions and overlays](Engine-launcher-overlays)
 - [Shared UI in GIFs](Engine-media)
 
@@ -80,10 +80,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (328)</summary>
+<summary><b>Design documents</b> (329)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (253)
+- [December 2026](Design-2026-12) (254)
 - [November 2026](Design-2026-11) (75)
 
 </details>
