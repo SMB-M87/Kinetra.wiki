@@ -9,6 +9,7 @@
 - [feat(tools): check_docs.py knows its repository and the other wiki](2026-12-19-kinetra-530-feat-tools-check-docs-py-knows-its-repository-an) · [#530](https://github.com/SMB-M87/Kinetra/pull/530)
 - [docs(wiki): the Way of working entry and the newcomer check (#441 step F)](2026-12-19-kinetra-529-docs-wiki-the-way-of-working-entry-and-the-newco) · [#529](https://github.com/SMB-M87/Kinetra/pull/529)
 - [docs(wiki): Previews and releases (#441 step E)](2026-12-19-kinetra-527-docs-wiki-previews-and-releases-441-step-e) · [#527](https://github.com/SMB-M87/Kinetra/pull/527)
+- [feat(ui): a floating touch stick comes to the thumb and does not act on the landing (#518)](2026-12-19-kinetra-526-feat-ui-a-floating-touch-stick-comes-to-the-thum) · [#526](https://github.com/SMB-M87/Kinetra/pull/526)
 - [docs: point the usage links at Work-usage (#441 step D)](2026-12-19-kinetra-525-docs-point-the-usage-links-at-work-usage-441-ste) · [#525](https://github.com/SMB-M87/Kinetra/pull/525)
 - [docs(wiki): Tokens, effort and limits (#441 step D)](2026-12-19-kinetra-524-docs-wiki-tokens-effort-and-limits-441-step-d) · [#524](https://github.com/SMB-M87/Kinetra/pull/524)
 - [docs(wiki): The gate and The automation (#441 step C)](2026-12-19-kinetra-521-docs-wiki-the-gate-and-the-automation-441-step-c) · [#521](https://github.com/SMB-M87/Kinetra/pull/521)
