@@ -5,6 +5,7 @@
 
 ## [2026-12-19](Design-2026-12-19)
 
+- [docs(skills): the writer and its place in the workflow (#501)](2026-12-19-kinetra-502-docs-skills-the-writer-and-its-place-in-the-work) · [#502](https://github.com/SMB-M87/Kinetra/pull/502)
 - [docs(skills): a writer after every merge (#439)](2026-12-19-kinetra-501-docs-skills-a-writer-after-every-merge-439) · [#501](https://github.com/SMB-M87/Kinetra/pull/501)
 - [fix(tools): strip_comments refuses a file that reads its own source](2026-12-19-kinetra-500-fix-tools-strip-comments-refuses-a-file-that-rea) · [#500](https://github.com/SMB-M87/Kinetra/pull/500)
 - [docs(raw): Lab's removed comments as raw material (Kinetra-Lab#1002)](2026-12-19-kinetra-498-docs-raw-lab-s-removed-comments-as-raw-material) · [#498](https://github.com/SMB-M87/Kinetra/pull/498)
