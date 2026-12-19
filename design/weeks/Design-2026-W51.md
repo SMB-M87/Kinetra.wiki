@@ -5,6 +5,7 @@
 
 ## [2026-12-19](Design-2026-12-19)
 
+- [feat(control): a run record and replay to a tick, shared with Dotio's replays](2026-12-19-kinetra-580-feat-control-a-run-record-and-replay-to-a-tick-s) · [#580](https://github.com/SMB-M87/Kinetra/pull/580)
 - [docs(usage): ledger knows the manager role (#578)](2026-12-19-kinetra-579-docs-usage-ledger-knows-the-manager-role-578) · [#579](https://github.com/SMB-M87/Kinetra/pull/579)
 - [feat(tools): ledger records the manager role and step_model](2026-12-19-kinetra-578-feat-tools-ledger-records-the-manager-role-and-s) · [#578](https://github.com/SMB-M87/Kinetra/pull/578)
 - [docs(tools): check_docs origin handling (#576)](2026-12-19-kinetra-577-docs-tools-check-docs-origin-handling-576) · [#577](https://github.com/SMB-M87/Kinetra/pull/577)
