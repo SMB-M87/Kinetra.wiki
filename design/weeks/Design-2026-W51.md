@@ -6,6 +6,7 @@
 ## [2026-12-19](Design-2026-12-19)
 
 - [docs(engine-runtime): the drag button that clicks or drags, and without_keys for a key list (#542)](2026-12-19-kinetra-551-docs-engine-runtime-the-drag-button-that-clicks) · [#551](https://github.com/SMB-M87/Kinetra/pull/551)
+- [feat(usage): split pull requests by their worker's model family](2026-12-19-kinetra-550-feat-usage-split-pull-requests-by-their-worker-s) · [#550](https://github.com/SMB-M87/Kinetra/pull/550)
 - [docs(tools): a moved-stub link from main is a note under --pages (#546)](2026-12-19-kinetra-549-docs-tools-a-moved-stub-link-from-main-is-a-note) · [#549](https://github.com/SMB-M87/Kinetra/pull/549)
 - [docs(tools): merge_pr.py judges each check by its newest run (#539)](2026-12-19-kinetra-548-docs-tools-merge-pr-py-judges-each-check-by-its) · [#548](https://github.com/SMB-M87/Kinetra/pull/548)
 - [docs(Engine-runtime): floating touch sticks (#526)](2026-12-19-kinetra-547-docs-engine-runtime-floating-touch-sticks-526) · [#547](https://github.com/SMB-M87/Kinetra/pull/547)
