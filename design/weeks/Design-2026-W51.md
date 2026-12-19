@@ -7,6 +7,7 @@
 
 - [docs(Work-gate): the wiki branches require docs-check (#564)](2026-12-19-kinetra-565-docs-work-gate-the-wiki-branches-require-docs-ch) · [#565](https://github.com/SMB-M87/Kinetra/pull/565)
 - [docs(writer): the wiki branches now require docs-check](2026-12-19-kinetra-564-docs-writer-the-wiki-branches-now-require-docs-c) · [#564](https://github.com/SMB-M87/Kinetra/pull/564)
+- [fix(project_sync): remove pull request cards from the board](2026-12-19-kinetra-563-fix-project-sync-remove-pull-request-cards-from) · [#563](https://github.com/SMB-M87/Kinetra/pull/563)
 - [docs(skill-release-review): call the version's video by its name (#561)](2026-12-19-kinetra-562-docs-skill-release-review-call-the-version-s-vid) · [#562](https://github.com/SMB-M87/Kinetra/pull/562)
 - [docs(skills): call the version's video by its name](2026-12-19-kinetra-561-docs-skills-call-the-version-s-video-by-its-name) · [#561](https://github.com/SMB-M87/Kinetra/pull/561)
 - [docs(tools): check_docs.py's usage errors for an unparsed origin and bad arguments](2026-12-19-kinetra-559-docs-tools-check-docs-py-s-usage-errors-for-an-u) · [#559](https://github.com/SMB-M87/Kinetra/pull/559)
