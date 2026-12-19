@@ -17,7 +17,7 @@
 </details>
 
 <details open>
-<summary><b>Engine</b> (11)</summary>
+<summary><b>Engine</b> (12)</summary>
 
 - [Overview](Engine)
 - [Architecture](Engine-architecture)
@@ -29,6 +29,7 @@
 - [Navigation and steering](Engine-navigation)
 - [Runtime and rendering: guide](Engine-runtime)
 - [Launcher, sessions and overlays](Engine-launcher-overlays)
+- [UI kit and view helpers](Engine-ui)
 - [Shared UI in GIFs](Engine-media)
 
 </details>
@@ -80,10 +81,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (337)</summary>
+<summary><b>Design documents</b> (338)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (262)
+- [December 2026](Design-2026-12) (263)
 - [November 2026](Design-2026-11) (75)
 
 </details>
