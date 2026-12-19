@@ -5,6 +5,7 @@
 
 ## [2026-12-19](Design-2026-12-19)
 
+- [docs(wiki): tools grouped with their flows and contracts, CI drawn (#440 step 12)](2026-12-19-kinetra-516-docs-wiki-tools-grouped-with-their-flows-and-con) · [#516](https://github.com/SMB-M87/Kinetra/pull/516)
 - [docs(wiki): suites per module and the tests' raw material triaged (#440 step 11)](2026-12-19-kinetra-515-docs-wiki-suites-per-module-and-the-tests-raw-ma) · [#515](https://github.com/SMB-M87/Kinetra/pull/515)
 - [docs(wiki): UI kit and view helpers (#440 step 10)](2026-12-19-kinetra-514-docs-wiki-ui-kit-and-view-helpers-440-step-10) · [#514](https://github.com/SMB-M87/Kinetra/pull/514)
 - [docs(wiki): launcher, sessions and overlays (#440 step 9)](2026-12-19-kinetra-513-docs-wiki-launcher-sessions-and-overlays-440-ste) · [#513](https://github.com/SMB-M87/Kinetra/pull/513)
