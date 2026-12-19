@@ -3,6 +3,10 @@
 
 [December 2026](Design-2026-12) · [All design documents](Design-documents)
 
+## [2026-12-19](Design-2026-12-19)
+
+- [docs(raw): Lab's removed comments as raw material (Kinetra-Lab#1002)](2026-12-19-kinetra-498-docs-raw-lab-s-removed-comments-as-raw-material) · [#498](https://github.com/SMB-M87/Kinetra/pull/498)
+
 ## [2026-12-18](Design-2026-12-18)
 
 - [docs(wiki): raw comments of the strip (#438 step 3)](2026-12-18-kinetra-495-docs-wiki-raw-comments-of-the-strip-438-step-3) · [#495](https://github.com/SMB-M87/Kinetra/pull/495)
