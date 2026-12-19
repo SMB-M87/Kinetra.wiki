@@ -56,7 +56,7 @@
 - [C++ and CMake conventions](Work-conventions)
 - [Development and verification](Work-development)
 - [Documentation guide](Work-documentation)
-- [GitHub in the process](Work-github)
+- [Where what lives](Work-github)
 - [Troubleshooting as an agent](Work-workbench)
 
 </details>
@@ -82,10 +82,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (341)</summary>
+<summary><b>Design documents</b> (342)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (266)
+- [December 2026](Design-2026-12) (267)
 - [November 2026](Design-2026-11) (75)
 
 </details>

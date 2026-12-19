@@ -5,6 +5,7 @@
 
 ## [2026-12-19](Design-2026-12-19)
 
+- [docs(wiki): Where what lives (#441 step B)](2026-12-19-kinetra-520-docs-wiki-where-what-lives-441-step-b) · [#520](https://github.com/SMB-M87/Kinetra/pull/520)
 - [docs(wiki): Roles and One change (#441 step A)](2026-12-19-kinetra-519-docs-wiki-roles-and-one-change-441-step-a) · [#519](https://github.com/SMB-M87/Kinetra/pull/519)
 - [docs(wiki): tools grouped with their flows and contracts, CI drawn (#440 step 12)](2026-12-19-kinetra-516-docs-wiki-tools-grouped-with-their-flows-and-con) · [#516](https://github.com/SMB-M87/Kinetra/pull/516)
 - [docs(wiki): suites per module and the tests' raw material triaged (#440 step 11)](2026-12-19-kinetra-515-docs-wiki-suites-per-module-and-the-tests-raw-ma) · [#515](https://github.com/SMB-M87/Kinetra/pull/515)
