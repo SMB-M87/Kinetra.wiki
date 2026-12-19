@@ -2,11 +2,11 @@
 
 What the agents' work on Kinetra and Kinetra-Lab cost, next to the share of the user's limits it used. The [usage ledger workflow](https://github.com/SMB-M87/Kinetra/blob/main/.github/workflows/usage.yml) writes this page from the hidden usage blocks under every effort line ([how](https://github.com/SMB-M87/Kinetra/wiki/Work-github#the-usage-ledger)); an edit here is lost at the next run.
 
-Collected at 2026-12-19T05:30:01Z: 669 post blocks from 364 sessions, 49 limit points. The data is `usage/ledger.jsonl` in this wiki's repository: `git clone https://github.com/SMB-M87/Kinetra.wiki.git`.
+Collected at 2026-12-19T12:35:38Z: 691 post blocks from 375 sessions, 50 limit points. The data is `usage/ledger.jsonl` in this wiki's repository: `git clone https://github.com/SMB-M87/Kinetra.wiki.git`.
 
 ## The ratio
 
-**1% of the weekly limit ≈ $9.04 ≈ 109 pages written.** That is 0.111% of the week per dollar and 0.92% per 100 pages, fitted over 44 windows between 49 limit points ($1,709.42 spent in them).
+**1% of the weekly limit ≈ $10.31 ≈ 126 pages written.** That is 0.097% of the week per dollar and 0.79% per 100 pages, fitted over 45 windows between 50 limit points ($2,124.02 spent in them).
 
 *Caveat:* the user's percentage covers all their Claude use, also outside these repositories, so the ratio is an upper bound on what this work costs of the limit until many points agree.
 
@@ -15,9 +15,9 @@ Collected at 2026-12-19T05:30:01Z: 669 post blocks from 364 sessions, 49 limit p
 ```mermaid
 xychart-beta
     title "Weekly limit used against dollars spent"
-    x-axis "Spent so far ($)" ["0", "0", "69", "87", "87", "95", "98", "128", "136", "140", "152", "167", "194", "212", "212", "212", "522", "529", "575", "591", "612", "616", "665", "665", "691", "727", "771", "961", "964", "1042", "1066", "1081", "1116", "1151", "1151", "1152", "1156", "1179", "1194", "1326", "1331", "1336", "1361", "1419", "1463", "1543", "1650", "1698", "1801"]
+    x-axis "Spent so far ($)" ["0", "0", "69", "87", "87", "95", "98", "128", "136", "140", "152", "167", "194", "212", "212", "212", "522", "529", "575", "591", "612", "616", "665", "665", "691", "727", "771", "961", "964", "1042", "1066", "1081", "1116", "1151", "1151", "1152", "1156", "1179", "1194", "1326", "1331", "1336", "1361", "1419", "1463", "1543", "1650", "1698", "1801", "2216"]
     y-axis "Week %" 0 --> 100
-    line [92, 93, 94, 95, 95, 96, 97, 4, 5, 7, 7, 10, 14, 41, 41, 0, 30, 30, 36, 37, 38, 39, 44, 44, 47, 51, 56, 76, 76, 82, 86, 88, 95, 97, 97, 98, 2, 6, 10, 24, 24, 27, 30, 0, 4, 8, 13, 17, 21]
+    line [92, 93, 94, 95, 95, 96, 97, 4, 5, 7, 7, 10, 14, 41, 41, 0, 30, 30, 36, 37, 38, 39, 44, 44, 47, 51, 56, 76, 76, 82, 86, 88, 95, 97, 97, 98, 2, 6, 10, 24, 24, 27, 30, 0, 4, 8, 13, 17, 21, 38]
 ```
 
 *Takeaway:* a steeper line means each dollar costs more of the week.
@@ -73,13 +73,14 @@ xychart-beta
 | 2026-12-18T15:02:00Z | 13 | — | $106.45, 1,276 pages |
 | 2026-12-18T16:37:00Z | 17 | — | $48.18, 516 pages |
 | 2026-12-18T19:04:00Z | 21 | — | $103.19, 1,155 pages |
+| 2026-12-19T08:19:05Z | 38 | — | $414.60, 5,303 pages |
 
 ## Per sprint
 
 | Sprint | Spent | Pages written | Read |
 |---|---|---|---|
-| no milestone | $1,054.24 | 13,536 | 3,213.3M |
-| v0.3.0 | $1,161.30 | 13,508 | 3,314.3M |
+| no milestone | $1,061.97 | 13,647 | 3,232.7M |
+| v0.3.0 | $1,249.18 | 14,489 | 3,521.3M |
 
 ## Per role
 
@@ -90,29 +91,30 @@ Per sprint. A subagent's cost cannot be read on its own: it counts in the sessio
 | Role | Sessions | Pull requests or issues | Spent | Median per session | Pages written | Found | Found per pull request | As a subagent |
 |---|---|---|---|---|---|---|---|---|
 | orchestrator | 4 | 7 | $62.23 | $1.04 | 716 | — | — | 0 |
-| worker | 141 | 149 | $965.64 | $5.53 | 12,419 | — | — | 0 |
+| worker | 143 | 152 | $973.36 | $5.45 | 12,530 | — | — | 0 |
 | tester | 6 | 5 | $9.00 | $1.52 | 174 | 3 | 0.6 | 0 |
 | reviewer | 10 | 10 | $15.27 | $1.40 | 205 | 7 | 0.7 | 0 |
+| writer | 0 | 0 | $0.00 | $0.00 | 0 | — | — | 1 |
 | unknown | 2 | 3 | $2.11 | $1.05 | 22 | — | — | 0 |
 
 ### v0.3.0
 
 | Role | Sessions | Pull requests or issues | Spent | Median per session | Pages written | Found | Found per pull request | As a subagent |
 |---|---|---|---|---|---|---|---|---|
-| orchestrator | 23 | 23 | $242.40 | $7.78 | 2,170 | — | — | 0 |
-| worker | 179 | 167 | $841.37 | $2.92 | 10,351 | — | — | 0 |
+| orchestrator | 24 | 24 | $272.03 | $7.87 | 2,349 | — | — | 0 |
+| worker | 183 | 170 | $898.71 | $2.96 | 11,147 | — | — | 0 |
 | tester | 13 | 12 | $21.20 | $1.51 | 330 | 5 | 0.4 | 0 |
 | reviewer | 20 | 20 | $39.80 | $1.91 | 458 | 33 | 1.6 | 0 |
 | writer | 0 | 0 | $0.00 | $0.00 | 0 | — | — | 1 |
-| unknown | 9 | 27 | $16.53 | $0.21 | 199 | — | — | 0 |
+| unknown | 14 | 28 | $17.45 | $0.20 | 204 | — | — | 0 |
 
 ## Per model
 
 | Model | Sessions | Spent | Median per session |
 |---|---|---|---|
 | not named | 254 | $1,533.49 | $4.41 |
-| opus | 105 | $592.45 | $3.11 |
-| fable | 5 | $89.60 | $9.28 |
+| opus | 115 | $658.43 | $3.11 |
+| fable | 6 | $119.23 | $9.21 |
 
 ## Per worker
 
@@ -123,6 +125,7 @@ Per sprint. A subagent's cost cannot be read on its own: it counts in the sessio
 | `session_01PNJvEoLcpoB7GBTfSTuxKg` | [Kinetra#412](https://github.com/SMB-M87/Kinetra/issues/412), [Kinetra-Lab#950](https://github.com/SMB-M87/Kinetra-Lab/issues/950) | $34.49 | 208 |
 | `session_01PNJvEkGxj8QUs6bjhKmPeL` | [Kinetra#496](https://github.com/SMB-M87/Kinetra/issues/496), [Kinetra-Lab#1065](https://github.com/SMB-M87/Kinetra-Lab/issues/1065) | $31.98 | 406 |
 | `session_01PNJvEoQXUmf6bbSYLqgEsd` | [Kinetra-Lab#899](https://github.com/SMB-M87/Kinetra-Lab/issues/899) | $23.89 | 266 |
+| `session_01PNJvEm5rG3BoJCdUN2VBDU` | [Kinetra-Lab#1074](https://github.com/SMB-M87/Kinetra-Lab/issues/1074) | $22.86 | 299 |
 | `session_01PNJvEpNirLxuQ8ncDKdxW8` | [Kinetra-Lab#961](https://github.com/SMB-M87/Kinetra-Lab/issues/961) | $22.68 | 189 |
 | `session_01PNJvEoMhZPofQSpF5nFSdq` | [Kinetra-Lab#1049](https://github.com/SMB-M87/Kinetra-Lab/issues/1049) | $21.45 | 291 |
 | `session_01PNJvEnAKAtGawKDXeLGrq2` | [Kinetra-Lab#1034](https://github.com/SMB-M87/Kinetra-Lab/issues/1034) | $21.06 | 276 |
@@ -134,10 +137,12 @@ Per sprint. A subagent's cost cannot be read on its own: it counts in the sessio
 | `session_01PNJvEnk4wbHGw1iDe7H4RE` | [Kinetra-Lab#995](https://github.com/SMB-M87/Kinetra-Lab/issues/995) | $17.88 | 225 |
 | `session_01PNJvEmpucSBR9Famrk8qPL` | [Kinetra#481](https://github.com/SMB-M87/Kinetra/issues/481), [Kinetra#483](https://github.com/SMB-M87/Kinetra/issues/483), [Kinetra#489](https://github.com/SMB-M87/Kinetra/issues/489) | $17.11 | 203 |
 | `session_01PNJvEpnGDBjL7aTxnqptko` | [Kinetra-Lab#892](https://github.com/SMB-M87/Kinetra-Lab/issues/892) | $16.93 | 198 |
+| `session_01PNJvEkpaz6muXTYFfCsMNR` | [Kinetra-Lab#699](https://github.com/SMB-M87/Kinetra-Lab/issues/699) | $16.86 | 291 |
 | `session_01PNJvEnJMsYe3unooKZ2zvb` | [Kinetra-Lab#896](https://github.com/SMB-M87/Kinetra-Lab/issues/896) | $16.50 | 205 |
 | `session_01PNJvEputqE5Ea48nzVFr2o` | [Kinetra-Lab#1018](https://github.com/SMB-M87/Kinetra-Lab/issues/1018) | $16.33 | 163 |
 | `session_01PNJvEpePRtrvQRDkG2wvry` | [Kinetra-Lab#779](https://github.com/SMB-M87/Kinetra-Lab/issues/779) | $15.68 | 180 |
 | `session_01PNJvEmZnmoXDYgTArax8be` | [Kinetra-Lab#883](https://github.com/SMB-M87/Kinetra-Lab/issues/883) | $14.98 | 186 |
+| `session_01PNJvEmQ9bb6dwMBqpsn1w5` | [Kinetra#526](https://github.com/SMB-M87/Kinetra/issues/526) | $14.86 | 175 |
 | `session_01PNJvEnyngjWrBG2HxxSYM4` | [Kinetra-Lab#998](https://github.com/SMB-M87/Kinetra-Lab/issues/998) | $14.53 | 146 |
 | `session_01PNJvEpxb4is9ZwEbcNh3xw` | [Kinetra-Lab#1010](https://github.com/SMB-M87/Kinetra-Lab/issues/1010) | $14.38 | 145 |
 | `session_01X7aQDD4deV1qXUMzMjweqb` | [Kinetra-Lab#748](https://github.com/SMB-M87/Kinetra-Lab/issues/748) | $14.36 | 175 |
@@ -215,6 +220,7 @@ Per sprint. A subagent's cost cannot be read on its own: it counts in the sessio
 | `session_01PNJvEpyZMF8oRAi6miskiS` | [Kinetra-Lab#699](https://github.com/SMB-M87/Kinetra-Lab/issues/699) | $7.04 | 138 |
 | `session_01PNJvEmbvXBH3eHsfo1ipFy` | [Kinetra#514](https://github.com/SMB-M87/Kinetra/issues/514), [Kinetra-Lab#699](https://github.com/SMB-M87/Kinetra-Lab/issues/699) | $6.96 | 97 |
 | `session_01PNJvEnNxBo1w1j9GXDYQ1B` | [Kinetra-Lab#904](https://github.com/SMB-M87/Kinetra-Lab/issues/904) | $6.96 | 98 |
+| `session_01PNJvEnbYjCHG1AxuFL22BY` | [Kinetra#539](https://github.com/SMB-M87/Kinetra/issues/539), [Kinetra#541](https://github.com/SMB-M87/Kinetra/issues/541), [Kinetra-Lab#1078](https://github.com/SMB-M87/Kinetra-Lab/issues/1078) | $6.95 | 82 |
 | `session_01X7aQDC2gnZBbzqAfT5PDkL` | [Kinetra-Lab#744](https://github.com/SMB-M87/Kinetra-Lab/issues/744) | $6.78 | 69 |
 | `session_01PNJvEmkXCRQD5wfjUqVdya` | [Kinetra#513](https://github.com/SMB-M87/Kinetra/issues/513), [Kinetra-Lab#699](https://github.com/SMB-M87/Kinetra-Lab/issues/699) | $6.76 | 148 |
 | `session_01PNJvEmziU7CtfH2BQrHonq` | [Kinetra#450](https://github.com/SMB-M87/Kinetra/issues/450) | $6.59 | 94 |
@@ -291,6 +297,7 @@ Per sprint. A subagent's cost cannot be read on its own: it counts in the sessio
 | `session_01PNJvEkKayW38fuw84shc58` | [Kinetra#321](https://github.com/SMB-M87/Kinetra/issues/321) | $3.61 | 43 |
 | `session_01X7aQDDuKpce5LCrJDBKL3i` | [Kinetra-Lab#743](https://github.com/SMB-M87/Kinetra-Lab/issues/743) | $3.55 | 34 |
 | `session_01PNJvEmMxNqzNYmeBoRWuui` | [Kinetra#360](https://github.com/SMB-M87/Kinetra/issues/360), [Kinetra-Lab#831](https://github.com/SMB-M87/Kinetra-Lab/issues/831) | $3.54 | 37 |
+| `session_01PNJvEmPxRycsePo9wkkfMs` | [Kinetra#530](https://github.com/SMB-M87/Kinetra/issues/530) | $3.52 | 60 |
 | `session_01X7aQDFg1SyDkmEqM686kaf` | [Kinetra#270](https://github.com/SMB-M87/Kinetra/issues/270), [Kinetra-Lab#707](https://github.com/SMB-M87/Kinetra-Lab/issues/707) | $3.48 | 57 |
 | `session_01X7aQDFhTWQ9CHuzdzVqyyZ` | [Kinetra#310](https://github.com/SMB-M87/Kinetra/issues/310) | $3.47 | 61 |
 | `session_01X7aQDDAwucKteiXn9C4QMJ` | [Kinetra#293](https://github.com/SMB-M87/Kinetra/issues/293) | $3.39 | 60 |
@@ -408,7 +415,7 @@ Each role's spend on the place; *Found* is the findings of the tester and the re
 
 | Where | Sprint | Spent | Worker | Tester | Reviewer | Other | Found (tester / reviewer) | Pages written |
 |---|---|---|---|---|---|---|---|---|
-| [Kinetra-Lab#699](https://github.com/SMB-M87/Kinetra-Lab/issues/699) | v0.3.0 | $267.37 | $67.44 | — | — | $199.93 | — / — | 2,862 |
+| [Kinetra-Lab#699](https://github.com/SMB-M87/Kinetra-Lab/issues/699) | v0.3.0 | $310.15 | $84.30 | — | — | $225.84 | — / — | 3,262 |
 | [Kinetra#262](https://github.com/SMB-M87/Kinetra/issues/262) | no milestone | $58.86 | — | — | — | $58.86 | — / — | 688 |
 | [Kinetra-Lab#644](https://github.com/SMB-M87/Kinetra-Lab/issues/644) | v0.3.0 | $50.72 | — | — | — | $50.72 | — / — | 380 |
 | [Kinetra-Lab#1045](https://github.com/SMB-M87/Kinetra-Lab/issues/1045) | v0.3.0 | $41.58 | $30.75 | $3.31 | $7.52 | — | 0 / 6 | 607 |
@@ -418,6 +425,7 @@ Each role's spend on the place; *Found* is the findings of the tester and the re
 | [Kinetra#482](https://github.com/SMB-M87/Kinetra/issues/482) | no milestone | $25.69 | $25.69 | — | — | — | — / — | 357 |
 | [Kinetra-Lab#899](https://github.com/SMB-M87/Kinetra-Lab/issues/899) | no milestone | $23.89 | $23.89 | — | — | — | — / — | 266 |
 | [Kinetra#473](https://github.com/SMB-M87/Kinetra/issues/473) | v0.3.0 | $23.53 | $20.72 | — | $2.81 | — | — / 6 | 344 |
+| [Kinetra-Lab#1074](https://github.com/SMB-M87/Kinetra-Lab/issues/1074) | v0.3.0 | $22.86 | $22.86 | — | — | — | — / — | 299 |
 | [Kinetra-Lab#961](https://github.com/SMB-M87/Kinetra-Lab/issues/961) | no milestone | $22.68 | $22.68 | — | — | — | — / — | 189 |
 | [Kinetra-Lab#1049](https://github.com/SMB-M87/Kinetra-Lab/issues/1049) | v0.3.0 | $21.45 | $21.45 | — | — | — | — / — | 291 |
 | [Kinetra#470](https://github.com/SMB-M87/Kinetra/issues/470) | v0.3.0 | $21.23 | $17.26 | $1.99 | $1.97 | — | 0 / 0 | 319 |
@@ -432,6 +440,7 @@ Each role's spend on the place; *Found* is the findings of the tester and the re
 | [Kinetra-Lab#779](https://github.com/SMB-M87/Kinetra-Lab/issues/779) | no milestone | $15.68 | $15.68 | — | — | — | — / — | 180 |
 | [Kinetra-Lab#883](https://github.com/SMB-M87/Kinetra-Lab/issues/883) | v0.3.0 | $14.98 | $14.98 | — | — | — | — / — | 186 |
 | [Kinetra#285](https://github.com/SMB-M87/Kinetra/issues/285) | no milestone | $14.87 | $12.77 | — | — | $2.11 | — / — | 224 |
+| [Kinetra#526](https://github.com/SMB-M87/Kinetra/issues/526) | v0.3.0 | $14.86 | $14.86 | — | — | — | — / — | 175 |
 | [Kinetra#365](https://github.com/SMB-M87/Kinetra/issues/365) | no milestone | $14.85 | $14.85 | — | — | — | — / — | 196 |
 | [Kinetra-Lab#998](https://github.com/SMB-M87/Kinetra-Lab/issues/998) | no milestone | $14.53 | $14.53 | — | — | — | — / — | 146 |
 | [Kinetra-Lab#1010](https://github.com/SMB-M87/Kinetra-Lab/issues/1010) | no milestone | $14.38 | $14.38 | — | — | — | — / — | 145 |
@@ -559,6 +568,7 @@ Each role's spend on the place; *Found* is the findings of the tester and the re
 | [Kinetra-Lab#849](https://github.com/SMB-M87/Kinetra-Lab/issues/849) | v0.3.0 | $4.70 | $4.70 | — | — | — | — / — | 67 |
 | [Kinetra-Lab#855](https://github.com/SMB-M87/Kinetra-Lab/issues/855) | no milestone | $4.69 | $4.69 | — | — | — | — / — | 71 |
 | [Kinetra#383](https://github.com/SMB-M87/Kinetra/issues/383) | no milestone | $4.64 | $4.64 | — | — | — | — / — | 73 |
+| [Kinetra-Lab#1075](https://github.com/SMB-M87/Kinetra-Lab/issues/1075) | v0.3.0 | $4.63 | — | — | — | $4.63 | — / — | 75 |
 | [Kinetra-Lab#1011](https://github.com/SMB-M87/Kinetra-Lab/issues/1011) | v0.3.0 | $4.62 | $3.43 | $1.20 | — | — | 0 / — | 48 |
 | [Kinetra-Lab#852](https://github.com/SMB-M87/Kinetra-Lab/issues/852) | no milestone | $4.55 | $4.55 | — | — | — | — / — | 67 |
 | [Kinetra-Lab#854](https://github.com/SMB-M87/Kinetra-Lab/issues/854) | v0.3.0 | $4.49 | $4.49 | — | — | — | — / — | 52 |
@@ -576,6 +586,7 @@ Each role's spend on the place; *Found* is the findings of the tester and the re
 | [Kinetra-Lab#1004](https://github.com/SMB-M87/Kinetra-Lab/issues/1004) | v0.3.0 | $4.18 | $4.18 | — | — | — | — / — | 54 |
 | [Kinetra#468](https://github.com/SMB-M87/Kinetra/issues/468) | no milestone | $4.12 | $4.12 | — | — | — | — / — | 35 |
 | [Kinetra#413](https://github.com/SMB-M87/Kinetra/issues/413) | no milestone | $4.09 | $4.09 | — | — | — | — / — | 49 |
+| [Kinetra#541](https://github.com/SMB-M87/Kinetra/issues/541) | no milestone | $4.05 | $4.05 | — | — | — | — / — | 50 |
 | [Kinetra-Lab#747](https://github.com/SMB-M87/Kinetra-Lab/issues/747) | no milestone | $4.04 | $4.04 | — | — | — | — / — | 55 |
 | [Kinetra#312](https://github.com/SMB-M87/Kinetra/issues/312) | no milestone | $4.00 | $4.00 | — | — | — | — / — | 67 |
 | [Kinetra#317](https://github.com/SMB-M87/Kinetra/issues/317) | no milestone | $4.00 | $4.00 | — | — | — | — / — | 51 |
@@ -593,6 +604,7 @@ Each role's spend on the place; *Found* is the findings of the tester and the re
 | [Kinetra#509](https://github.com/SMB-M87/Kinetra/issues/509) | no milestone | $3.76 | $3.76 | — | — | — | — / — | 59 |
 | [Kinetra#321](https://github.com/SMB-M87/Kinetra/issues/321) | no milestone | $3.61 | $3.61 | — | — | — | — / — | 43 |
 | [Kinetra-Lab#743](https://github.com/SMB-M87/Kinetra-Lab/issues/743) | v0.3.0 | $3.55 | $3.55 | — | — | — | — / — | 34 |
+| [Kinetra#530](https://github.com/SMB-M87/Kinetra/issues/530) | no milestone | $3.52 | $3.52 | — | — | — | — / — | 60 |
 | [Kinetra#270](https://github.com/SMB-M87/Kinetra/issues/270) | v0.3.0 | $3.48 | $3.48 | — | — | — | — / — | 57 |
 | [Kinetra#310](https://github.com/SMB-M87/Kinetra/issues/310) | no milestone | $3.47 | $3.47 | — | — | — | — / — | 61 |
 | [Kinetra#453](https://github.com/SMB-M87/Kinetra/issues/453) | v0.3.0 | $3.45 | $1.41 | $1.04 | $1.01 | — | 0 / 0 | 43 |
@@ -612,6 +624,7 @@ Each role's spend on the place; *Found* is the findings of the tester and the re
 | [Kinetra#359](https://github.com/SMB-M87/Kinetra/issues/359) | v0.3.0 | $2.84 | $2.84 | — | — | — | — / — | 55 |
 | [Kinetra#488](https://github.com/SMB-M87/Kinetra/issues/488) | v0.3.0 | $2.80 | $2.80 | — | — | — | — / — | 28 |
 | [Kinetra#397](https://github.com/SMB-M87/Kinetra/issues/397) | no milestone | $2.78 | $2.78 | — | — | — | — / — | 45 |
+| [Kinetra#539](https://github.com/SMB-M87/Kinetra/issues/539) | v0.3.0 | $2.75 | $2.75 | — | — | — | — / — | 32 |
 | [Kinetra-Lab#926](https://github.com/SMB-M87/Kinetra-Lab/issues/926) | v0.3.0 | $2.73 | $2.73 | — | — | — | — / — | 44 |
 | [Kinetra-Lab#924](https://github.com/SMB-M87/Kinetra-Lab/issues/924) | v0.3.0 | $2.70 | $2.70 | — | — | — | — / — | 51 |
 | [Kinetra-Lab#952](https://github.com/SMB-M87/Kinetra-Lab/issues/952) | v0.3.0 | $2.68 | $2.68 | — | — | — | — / — | 32 |
@@ -725,6 +738,7 @@ Each role's spend on the place; *Found* is the findings of the tester and the re
 | [Kinetra#326](https://github.com/SMB-M87/Kinetra/issues/326) | v0.3.0 | $0.45 | $0.45 | — | — | — | — / — | 4 |
 | [Kinetra-Lab#960](https://github.com/SMB-M87/Kinetra-Lab/issues/960) | v0.3.0 | $0.33 | $0.33 | — | — | — | — / — | 3 |
 | [Kinetra-Lab#713](https://github.com/SMB-M87/Kinetra-Lab/issues/713) | v0.3.0 | $0.18 | — | — | — | $0.18 | — / — | 1 |
+| [Kinetra-Lab#1078](https://github.com/SMB-M87/Kinetra-Lab/issues/1078) | no milestone | $0.15 | $0.15 | — | — | — | — / — | 1 |
 | [Kinetra-Lab#818](https://github.com/SMB-M87/Kinetra-Lab/issues/818) | no milestone | $0.01 | $0.01 | — | — | — | — / — | 0 |
 | [Kinetra#266](https://github.com/SMB-M87/Kinetra/issues/266) | v0.3.0 | $0.00 | — | — | — | $0.00 | — / — | 0 |
 | [Kinetra-Lab#707](https://github.com/SMB-M87/Kinetra-Lab/issues/707) | no milestone | $0.00 | $0.00 | — | — | — | — / — | 0 |
