@@ -5,6 +5,7 @@
 
 ## [2026-12-19](Design-2026-12-19)
 
+- [fix(tools): check_docs handles a malformed origin and a .git-directory origin](2026-12-19-kinetra-576-fix-tools-check-docs-handles-a-malformed-origin) · [#576](https://github.com/SMB-M87/Kinetra/pull/576)
 - [docs(usage): the step_model key of the usage block (#572)](2026-12-19-kinetra-575-docs-usage-the-step-model-key-of-the-usage-block) · [#575](https://github.com/SMB-M87/Kinetra/pull/575)
 - [docs(tools): check_docs follows a local-clone origin (#571)](2026-12-19-kinetra-574-docs-tools-check-docs-follows-a-local-clone-orig) · [#574](https://github.com/SMB-M87/Kinetra/pull/574)
 - [feat(tools): record a step subagent model in the usage block](2026-12-19-kinetra-572-feat-tools-record-a-step-subagent-model-in-the-u) · [#572](https://github.com/SMB-M87/Kinetra/pull/572)
