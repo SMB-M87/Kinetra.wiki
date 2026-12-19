@@ -45,7 +45,7 @@
 </details>
 
 <details open>
-<summary><b>Way of working</b> (14)</summary>
+<summary><b>Way of working</b> (15)</summary>
 
 - [Overview](Work)
 - [Contributing](Work-contributing)
@@ -60,6 +60,7 @@
 - [The gate](Work-gate)
 - [The automation](Work-automation)
 - [Tokens, effort and limits](Work-usage)
+- [Previews and releases](Work-releases)
 - [Troubleshooting as an agent](Work-workbench)
 
 </details>
@@ -85,10 +86,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (345)</summary>
+<summary><b>Design documents</b> (346)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (270)
+- [December 2026](Design-2026-12) (271)
 - [November 2026](Design-2026-11) (75)
 
 </details>
