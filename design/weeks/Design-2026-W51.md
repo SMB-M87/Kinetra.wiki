@@ -5,6 +5,7 @@
 
 ## [2026-12-19](Design-2026-12-19)
 
+- [docs(Skill-writer): base per repository, one writer across both repositories (#503)](2026-12-19-kinetra-504-docs-skill-writer-base-per-repository-one-writer) · [#504](https://github.com/SMB-M87/Kinetra/pull/504)
 - [docs(skills): the writer in Lab and across both repositories (#439)](2026-12-19-kinetra-503-docs-skills-the-writer-in-lab-and-across-both-re) · [#503](https://github.com/SMB-M87/Kinetra/pull/503)
 - [docs(skills): the writer and its place in the workflow (#501)](2026-12-19-kinetra-502-docs-skills-the-writer-and-its-place-in-the-work) · [#502](https://github.com/SMB-M87/Kinetra/pull/502)
 - [docs(skills): a writer after every merge (#439)](2026-12-19-kinetra-501-docs-skills-a-writer-after-every-merge-439) · [#501](https://github.com/SMB-M87/Kinetra/pull/501)
