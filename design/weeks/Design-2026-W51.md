@@ -9,6 +9,7 @@
 - [docs(tools): merge_pr.py judges each check by its newest run (#539)](2026-12-19-kinetra-548-docs-tools-merge-pr-py-judges-each-check-by-its) · [#548](https://github.com/SMB-M87/Kinetra/pull/548)
 - [docs(Engine-runtime): floating touch sticks (#526)](2026-12-19-kinetra-547-docs-engine-runtime-floating-touch-sticks-526) · [#547](https://github.com/SMB-M87/Kinetra/pull/547)
 - [fix(tools): a wiki pull request's check passes main's links to its moved stubs with a note](2026-12-19-kinetra-546-fix-tools-a-wiki-pull-request-s-check-passes-mai) · [#546](https://github.com/SMB-M87/Kinetra/pull/546)
+- [docs(wiki): links to Lab's renamed pages](2026-12-19-kinetra-544-docs-wiki-links-to-lab-s-renamed-pages) · [#544](https://github.com/SMB-M87/Kinetra/pull/544)
 - [docs(Skill-writer): Lab's check runs on its wiki worktree (#541)](2026-12-19-kinetra-543-docs-skill-writer-lab-s-check-runs-on-its-wiki-w) · [#543](https://github.com/SMB-M87/Kinetra/pull/543)
 - [docs(skills): the writer's base is wiki in both repositories](2026-12-19-kinetra-541-docs-skills-the-writer-s-base-is-wiki-in-both-re) · [#541](https://github.com/SMB-M87/Kinetra/pull/541)
 - [docs(writer): Lab's pages on its wiki branch (SMB-M87/Kinetra-Lab#1078)](2026-12-19-kinetra-540-docs-writer-lab-s-pages-on-its-wiki-branch-smb-m) · [#540](https://github.com/SMB-M87/Kinetra/pull/540)
