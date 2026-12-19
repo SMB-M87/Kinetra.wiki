@@ -5,6 +5,7 @@
 
 ## [2026-12-19](Design-2026-12-19)
 
+- [docs(Skill-writer): Lab's check runs on its wiki worktree (#541)](2026-12-19-kinetra-543-docs-skill-writer-lab-s-check-runs-on-its-wiki-w) · [#543](https://github.com/SMB-M87/Kinetra/pull/543)
 - [docs(skills): the writer's base is wiki in both repositories](2026-12-19-kinetra-541-docs-skills-the-writer-s-base-is-wiki-in-both-re) · [#541](https://github.com/SMB-M87/Kinetra/pull/541)
 - [docs(writer): Lab's pages on its wiki branch (SMB-M87/Kinetra-Lab#1078)](2026-12-19-kinetra-540-docs-writer-lab-s-pages-on-its-wiki-branch-smb-m) · [#540](https://github.com/SMB-M87/Kinetra/pull/540)
 - [docs: link Lab's moved pages on its wiki (wiki)](2026-12-19-kinetra-536-docs-link-lab-s-moved-pages-on-its-wiki-wiki) · [#536](https://github.com/SMB-M87/Kinetra/pull/536)
