@@ -5,6 +5,7 @@
 
 ## [2026-12-19](Design-2026-12-19)
 
+- [docs(wiki): the Way of working entry and the newcomer check (#441 step F)](2026-12-19-kinetra-529-docs-wiki-the-way-of-working-entry-and-the-newco) · [#529](https://github.com/SMB-M87/Kinetra/pull/529)
 - [docs(wiki): Previews and releases (#441 step E)](2026-12-19-kinetra-527-docs-wiki-previews-and-releases-441-step-e) · [#527](https://github.com/SMB-M87/Kinetra/pull/527)
 - [docs: point the usage links at Work-usage (#441 step D)](2026-12-19-kinetra-525-docs-point-the-usage-links-at-work-usage-441-ste) · [#525](https://github.com/SMB-M87/Kinetra/pull/525)
 - [docs(wiki): Tokens, effort and limits (#441 step D)](2026-12-19-kinetra-524-docs-wiki-tokens-effort-and-limits-441-step-d) · [#524](https://github.com/SMB-M87/Kinetra/pull/524)
