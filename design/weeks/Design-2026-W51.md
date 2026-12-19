@@ -8,6 +8,7 @@
 - [docs(skill-release-review): call the version's video by its name (#561)](2026-12-19-kinetra-562-docs-skill-release-review-call-the-version-s-vid) · [#562](https://github.com/SMB-M87/Kinetra/pull/562)
 - [docs(skills): call the version's video by its name](2026-12-19-kinetra-561-docs-skills-call-the-version-s-video-by-its-name) · [#561](https://github.com/SMB-M87/Kinetra/pull/561)
 - [docs(tools): check_docs.py's usage errors for an unparsed origin and bad arguments](2026-12-19-kinetra-559-docs-tools-check-docs-py-s-usage-errors-for-an-u) · [#559](https://github.com/SMB-M87/Kinetra/pull/559)
+- [fix(tools): point usage links at Work-usage](2026-12-19-kinetra-558-fix-tools-point-usage-links-at-work-usage) · [#558](https://github.com/SMB-M87/Kinetra/pull/558)
 - [docs(roles): step subagents carry their pull request to the merge](2026-12-19-kinetra-557-docs-roles-step-subagents-carry-their-pull-reque) · [#557](https://github.com/SMB-M87/Kinetra/pull/557)
 - [docs(skills): workflow lessons of 2026-12-19 as skill lines](2026-12-19-kinetra-556-docs-skills-workflow-lessons-of-2026-12-19-as-sk) · [#556](https://github.com/SMB-M87/Kinetra/pull/556)
 - [fix(tools): check_docs fails on an unparsed origin and returns 2 on bad arguments](2026-12-19-kinetra-555-fix-tools-check-docs-fails-on-an-unparsed-origin) · [#555](https://github.com/SMB-M87/Kinetra/pull/555)
