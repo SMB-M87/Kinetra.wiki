@@ -5,6 +5,7 @@
 
 ## [2026-12-19](Design-2026-12-19)
 
+- [docs(tools): check_docs follows a local-clone origin (#571)](2026-12-19-kinetra-574-docs-tools-check-docs-follows-a-local-clone-orig) · [#574](https://github.com/SMB-M87/Kinetra/pull/574)
 - [fix(tools): name a GitHub repository only for GitHub origins in check_docs](2026-12-19-kinetra-571-fix-tools-name-a-github-repository-only-for-gith) · [#571](https://github.com/SMB-M87/Kinetra/pull/571)
 - [docs(gate): Kinetra red-main watch pages (#566)](2026-12-19-kinetra-570-docs-gate-kinetra-red-main-watch-pages-566) · [#570](https://github.com/SMB-M87/Kinetra/pull/570)
 - [docs(automation): workflow least privilege, SHA pins and actionlint (#567)](2026-12-19-kinetra-569-docs-automation-workflow-least-privilege-sha-pin) · [#569](https://github.com/SMB-M87/Kinetra/pull/569)
