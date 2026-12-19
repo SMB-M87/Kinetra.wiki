@@ -5,6 +5,7 @@
 
 ## [2026-12-19](Design-2026-12-19)
 
+- [docs(Engine-ui): an end series' view and playhead marker (#585)](2026-12-19-kinetra-587-docs-engine-ui-an-end-series-view-and-playhead-m) · [#587](https://github.com/SMB-M87/Kinetra/pull/587)
 - [feat(runtime): a view beside an end screen series and a marker on its plot](2026-12-19-kinetra-585-feat-runtime-a-view-beside-an-end-screen-series) · [#585](https://github.com/SMB-M87/Kinetra/pull/585)
 - [docs(runtime): name the sound mixer's new test cases (#583)](2026-12-19-kinetra-584-docs-runtime-name-the-sound-mixer-s-new-test-cas) · [#584](https://github.com/SMB-M87/Kinetra/pull/584)
 - [fix(runtime): keep a voice's gain times its sample in a float before the mix sums it](2026-12-19-kinetra-583-fix-runtime-keep-a-voice-s-gain-times-its-sample) · [#583](https://github.com/SMB-M87/Kinetra/pull/583)
