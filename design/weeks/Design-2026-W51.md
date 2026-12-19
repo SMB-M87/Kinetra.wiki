@@ -5,6 +5,7 @@
 
 ## [2026-12-19](Design-2026-12-19)
 
+- [docs(runtime): name the sound mixer's new test cases (#583)](2026-12-19-kinetra-584-docs-runtime-name-the-sound-mixer-s-new-test-cas) · [#584](https://github.com/SMB-M87/Kinetra/pull/584)
 - [fix(runtime): keep a voice's gain times its sample in a float before the mix sums it](2026-12-19-kinetra-583-fix-runtime-keep-a-voice-s-gain-times-its-sample) · [#583](https://github.com/SMB-M87/Kinetra/pull/583)
 - [docs(control): run records and replay to a tick (#580)](2026-12-19-kinetra-582-docs-control-run-records-and-replay-to-a-tick-58) · [#582](https://github.com/SMB-M87/Kinetra/pull/582)
 - [docs(review): trial checks from #580](2026-12-19-kinetra-581-docs-review-trial-checks-from-580) · [#581](https://github.com/SMB-M87/Kinetra/pull/581)
