@@ -5,6 +5,7 @@
 
 ## [2026-12-19](Design-2026-12-19)
 
+- [docs(usage): the step_model key of the usage block (#572)](2026-12-19-kinetra-575-docs-usage-the-step-model-key-of-the-usage-block) · [#575](https://github.com/SMB-M87/Kinetra/pull/575)
 - [docs(tools): check_docs follows a local-clone origin (#571)](2026-12-19-kinetra-574-docs-tools-check-docs-follows-a-local-clone-orig) · [#574](https://github.com/SMB-M87/Kinetra/pull/574)
 - [feat(tools): record a step subagent model in the usage block](2026-12-19-kinetra-572-feat-tools-record-a-step-subagent-model-in-the-u) · [#572](https://github.com/SMB-M87/Kinetra/pull/572)
 - [fix(tools): name a GitHub repository only for GitHub origins in check_docs](2026-12-19-kinetra-571-fix-tools-name-a-github-repository-only-for-gith) · [#571](https://github.com/SMB-M87/Kinetra/pull/571)
