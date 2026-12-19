@@ -5,6 +5,7 @@
 
 ## [2026-12-19](Design-2026-12-19)
 
+- [docs(tools): wiki_publish.py for Kinetra-Lab (#533)](2026-12-19-kinetra-534-docs-tools-wiki-publish-py-for-kinetra-lab-533) · [#534](https://github.com/SMB-M87/Kinetra/pull/534)
 - [feat(tools): wiki_publish.py for Kinetra-Lab](2026-12-19-kinetra-533-feat-tools-wiki-publish-py-for-kinetra-lab) · [#533](https://github.com/SMB-M87/Kinetra/pull/533)
 - [docs(Tools): check_docs.py's repository, --other-pages and moved stubs (#530)](2026-12-19-kinetra-532-docs-tools-check-docs-py-s-repository-other-page) · [#532](https://github.com/SMB-M87/Kinetra/pull/532)
 - [feat(tools): check_docs.py knows its repository and the other wiki](2026-12-19-kinetra-530-feat-tools-check-docs-py-knows-its-repository-an) · [#530](https://github.com/SMB-M87/Kinetra/pull/530)
