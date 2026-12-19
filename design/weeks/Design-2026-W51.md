@@ -5,6 +5,7 @@
 
 ## [2026-12-19](Design-2026-12-19)
 
+- [docs(physics): math and physics page from its raw comments (#440 step 4)](2026-12-19-kinetra-508-docs-physics-math-and-physics-page-from-its-raw) · [#508](https://github.com/SMB-M87/Kinetra/pull/508)
 - [docs(simulation): search and planning reviewed, raw comments placed (#440 step 3)](2026-12-19-kinetra-507-docs-simulation-search-and-planning-reviewed-raw) · [#507](https://github.com/SMB-M87/Kinetra/pull/507)
 - [docs(simulation): core sections reviewed and redrawn (#440 step 2)](2026-12-19-kinetra-506-docs-simulation-core-sections-reviewed-and-redra) · [#506](https://github.com/SMB-M87/Kinetra/pull/506)
 - [docs(wiki): entry pages and architecture reviewed and redrawn (#440 step 1)](2026-12-19-kinetra-505-docs-wiki-entry-pages-and-architecture-reviewed) · [#505](https://github.com/SMB-M87/Kinetra/pull/505)
