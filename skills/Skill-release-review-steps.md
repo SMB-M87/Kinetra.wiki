@@ -3,7 +3,7 @@
 
 *Published from [`.agents/skills/release-review/SKILL.md`](https://github.com/SMB-M87/Kinetra/blob/main/.agents/skills/release-review/SKILL.md). Edit it there: this page is rewritten after every merge to `main`.*
 
-> Review a released version of Kinetra-Lab as a newcomer would, after trying it, and post the review in the release's discussion in a fixed form that later sessions turn into work. File each bug found as an issue. Use when the user asks for it ("/release-review v0.2.0", "review de release", "probeer de release uit") or to review the draft release's tour before the user sets the tag.
+> Review a released version of Kinetra-Lab as a newcomer would, after trying it, and post the review in the release's discussion in a fixed form that later sessions turn into work. File each bug found as an issue. Use when the user asks for it ("/release-review v0.2.0", "review de release", "probeer de release uit") or to review the draft release's video before the user sets the tag.
 
 A version, or a preview, is reviewed once, by a session that did not build it: it has the release and nothing of the sessions that made it, so it meets the release as a newcomer does (SMB-M87/Kinetra-Lab#594). The review is input for other agents: bugs to fix now, ideas to work out when the next version is shaped. Talk to the user in Dutch; the review, the issues and the commands are in English.
 
