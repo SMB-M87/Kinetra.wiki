@@ -5,6 +5,7 @@
 
 ## [2026-12-19](Design-2026-12-19)
 
+- [docs(wiki): Tokens, effort and limits (#441 step D)](2026-12-19-kinetra-524-docs-wiki-tokens-effort-and-limits-441-step-d) · [#524](https://github.com/SMB-M87/Kinetra/pull/524)
 - [docs(wiki): The gate and The automation (#441 step C)](2026-12-19-kinetra-521-docs-wiki-the-gate-and-the-automation-441-step-c) · [#521](https://github.com/SMB-M87/Kinetra/pull/521)
 - [docs(wiki): Where what lives (#441 step B)](2026-12-19-kinetra-520-docs-wiki-where-what-lives-441-step-b) · [#520](https://github.com/SMB-M87/Kinetra/pull/520)
 - [docs(wiki): Roles and One change (#441 step A)](2026-12-19-kinetra-519-docs-wiki-roles-and-one-change-441-step-a) · [#519](https://github.com/SMB-M87/Kinetra/pull/519)
