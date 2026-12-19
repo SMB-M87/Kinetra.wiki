@@ -6,6 +6,7 @@
 ## [2026-12-19](Design-2026-12-19)
 
 - [docs(raw): Lab's removed comments as raw material (Kinetra-Lab#1002)](2026-12-19-kinetra-498-docs-raw-lab-s-removed-comments-as-raw-material) · [#498](https://github.com/SMB-M87/Kinetra/pull/498)
+- [feat(simulation): state text for the world, raster, pipeline switches and random engine (#426 step 5b)](2026-12-19-kinetra-496-feat-simulation-state-text-for-the-world-raster) · [#496](https://github.com/SMB-M87/Kinetra/pull/496)
 
 ## [2026-12-18](Design-2026-12-18)
 
