@@ -5,6 +5,7 @@
 
 ## [2026-12-19](Design-2026-12-19)
 
+- [docs(wiki): launcher, sessions and overlays (#440 step 9)](2026-12-19-kinetra-513-docs-wiki-launcher-sessions-and-overlays-440-ste) · [#513](https://github.com/SMB-M87/Kinetra/pull/513)
 - [docs(runtime): runtime guide and module page reviewed and redrawn (#440 step 8)](2026-12-19-kinetra-512-docs-runtime-runtime-guide-and-module-page-revie) · [#512](https://github.com/SMB-M87/Kinetra/pull/512)
 - [docs(wiki): control and experiment pages carry their raw comments](2026-12-19-kinetra-511-docs-wiki-control-and-experiment-pages-carry-the) · [#511](https://github.com/SMB-M87/Kinetra/pull/511)
 - [docs(wiki): navigation avoidance, passing and stall remedies (#440 step 6)](2026-12-19-kinetra-510-docs-wiki-navigation-avoidance-passing-and-stall) · [#510](https://github.com/SMB-M87/Kinetra/pull/510)
