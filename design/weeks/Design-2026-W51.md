@@ -5,6 +5,7 @@
 
 ## [2026-12-19](Design-2026-12-19)
 
+- [docs(writer): Lab's pages on its wiki branch (SMB-M87/Kinetra-Lab#1078)](2026-12-19-kinetra-540-docs-writer-lab-s-pages-on-its-wiki-branch-smb-m) · [#540](https://github.com/SMB-M87/Kinetra/pull/540)
 - [docs: link Lab's moved pages on its wiki (wiki)](2026-12-19-kinetra-536-docs-link-lab-s-moved-pages-on-its-wiki-wiki) · [#536](https://github.com/SMB-M87/Kinetra/pull/536)
 - [docs(tools): wiki_publish.py for Kinetra-Lab (#533)](2026-12-19-kinetra-534-docs-tools-wiki-publish-py-for-kinetra-lab-533) · [#534](https://github.com/SMB-M87/Kinetra/pull/534)
 - [feat(tools): wiki_publish.py for Kinetra-Lab](2026-12-19-kinetra-533-feat-tools-wiki-publish-py-for-kinetra-lab) · [#533](https://github.com/SMB-M87/Kinetra/pull/533)
