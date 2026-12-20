@@ -5,6 +5,7 @@
 
 ## [2026-12-20](Design-2026-12-20)
 
+- [feat(ui): lay out the end screen action row as one centred group](2026-12-20-kinetra-621-feat-ui-lay-out-the-end-screen-action-row-as-one) · [#621](https://github.com/SMB-M87/Kinetra/pull/621)
 - [docs(engine): explain card clear of the touch controls, a key from the whole frame, a click points at the mouse (#605)](2026-12-20-kinetra-618-docs-engine-explain-card-clear-of-the-touch-cont) · [#618](https://github.com/SMB-M87/Kinetra/pull/618)
 - [docs(launcher-overlays): a finger on the open settings panel (#614)](2026-12-20-kinetra-617-docs-launcher-overlays-a-finger-on-the-open-sett) · [#617](https://github.com/SMB-M87/Kinetra/pull/617)
 - [docs(engine-runtime): how a key is added to Key (#613)](2026-12-20-kinetra-615-docs-engine-runtime-how-a-key-is-added-to-key-61) · [#615](https://github.com/SMB-M87/Kinetra/pull/615)
