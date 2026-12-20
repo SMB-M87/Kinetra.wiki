@@ -5,6 +5,7 @@
 
 ## [2026-12-20](Design-2026-12-20)
 
+- [docs(ui, launcher): motion on screen, effect drawing and calm in the launcher (#598)](2026-12-20-kinetra-600-docs-ui-launcher-motion-on-screen-effect-drawing) · [#600](https://github.com/SMB-M87/Kinetra/pull/600)
 - [feat(runtime): motion in the launcher, overlay, end screen and bars, with particle, shake and flash drawing](2026-12-20-kinetra-598-feat-runtime-motion-in-the-launcher-overlay-end) · [#598](https://github.com/SMB-M87/Kinetra/pull/598)
 - [docs(engine-ui): particle field, its contracts and tests (#594)](2026-12-20-kinetra-597-docs-engine-ui-particle-field-its-contracts-and) · [#597](https://github.com/SMB-M87/Kinetra/pull/597)
 - [feat(view): particles with their own seed, a fixed cap and exact drag (#334 step 2)](2026-12-20-kinetra-594-feat-view-particles-with-their-own-seed-a-fixed) · [#594](https://github.com/SMB-M87/Kinetra/pull/594)
