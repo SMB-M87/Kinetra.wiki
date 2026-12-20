@@ -5,6 +5,7 @@
 
 ## [2026-12-20](Design-2026-12-20)
 
+- [docs(Engine-runtime): hidden touch controls stop a held stick (#627)](2026-12-20-kinetra-634-docs-engine-runtime-hidden-touch-controls-stop-a) · [#634](https://github.com/SMB-M87/Kinetra/pull/634)
 - [docs(control): queries, the outcome and ControlValue (#624)](2026-12-20-kinetra-632-docs-control-queries-the-outcome-and-controlvalu) · [#632](https://github.com/SMB-M87/Kinetra/pull/632)
 - [docs(launcher-overlays): a finger drags the settings slider (#628)](2026-12-20-kinetra-631-docs-launcher-overlays-a-finger-drags-the-settin) · [#631](https://github.com/SMB-M87/Kinetra/pull/631)
 - [docs(launcher): ScreenFade for hosts outside the loop (#629)](2026-12-20-kinetra-630-docs-launcher-screenfade-for-hosts-outside-the-l) · [#630](https://github.com/SMB-M87/Kinetra/pull/630)
