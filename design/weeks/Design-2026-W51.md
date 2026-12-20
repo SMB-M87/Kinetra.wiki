@@ -5,6 +5,7 @@
 
 ## [2026-12-20](Design-2026-12-20)
 
+- [feat(launcher): the switch fade as a public ScreenFade](2026-12-20-kinetra-629-feat-launcher-the-switch-fade-as-a-public-screen) · [#629](https://github.com/SMB-M87/Kinetra/pull/629)
 - [feat(control): application queries answer with data, and an outcome part](2026-12-20-kinetra-624-feat-control-application-queries-answer-with-dat) · [#624](https://github.com/SMB-M87/Kinetra/pull/624)
 - [docs(ui): the end screen's action in a row of buttons (#621)](2026-12-20-kinetra-622-docs-ui-the-end-screen-s-action-in-a-row-of-butt) · [#622](https://github.com/SMB-M87/Kinetra/pull/622)
 - [feat(ui): lay out the end screen action row as one centred group](2026-12-20-kinetra-621-feat-ui-lay-out-the-end-screen-action-row-as-one) · [#621](https://github.com/SMB-M87/Kinetra/pull/621)
