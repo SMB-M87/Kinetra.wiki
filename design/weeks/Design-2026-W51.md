@@ -5,6 +5,7 @@
 
 ## [2026-12-20](Design-2026-12-20)
 
+- [docs(engine-runtime): how a key is added to Key (#613)](2026-12-20-kinetra-615-docs-engine-runtime-how-a-key-is-added-to-key-61) · [#615](https://github.com/SMB-M87/Kinetra/pull/615)
 - [feat(input): Key::b, so an application can bind the letter B](2026-12-20-kinetra-613-feat-input-key-b-so-an-application-can-bind-the) · [#613](https://github.com/SMB-M87/Kinetra/pull/613)
 - [docs(launcher): EXIT where the program cannot end itself (#607)](2026-12-20-kinetra-610-docs-launcher-exit-where-the-program-cannot-end) · [#610](https://github.com/SMB-M87/Kinetra/pull/610)
 - [docs(engine-ui): finger targets and tap slop grow with display density (#608)](2026-12-20-kinetra-609-docs-engine-ui-finger-targets-and-tap-slop-grow) · [#609](https://github.com/SMB-M87/Kinetra/pull/609)
