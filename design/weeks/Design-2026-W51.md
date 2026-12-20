@@ -3,6 +3,10 @@
 
 [December 2026](Design-2026-12) · [All design documents](Design-documents)
 
+## [2026-12-20](Design-2026-12-20)
+
+- [docs(runtime): draw_into fades with the renderer's opacity (#588)](2026-12-20-kinetra-590-docs-runtime-draw-into-fades-with-the-renderer-s) · [#590](https://github.com/SMB-M87/Kinetra/pull/590)
+
 ## [2026-12-19](Design-2026-12-19)
 
 - [fix(runtime): draw_into honours the renderer's opacity](2026-12-19-kinetra-588-fix-runtime-draw-into-honours-the-renderer-s-opa) · [#588](https://github.com/SMB-M87/Kinetra/pull/588)
