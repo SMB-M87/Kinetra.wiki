@@ -5,6 +5,7 @@
 
 ## [2026-12-20](Design-2026-12-20)
 
+- [docs(experiment): document quantile (#637)](2026-12-20-kinetra-638-docs-experiment-document-quantile-637) · [#638](https://github.com/SMB-M87/Kinetra/pull/638)
 - [feat(experiment): public quantile() for applications](2026-12-20-kinetra-637-feat-experiment-public-quantile-for-applications) · [#637](https://github.com/SMB-M87/Kinetra/pull/637)
 - [docs(control): the episode runner (#633)](2026-12-20-kinetra-635-docs-control-the-episode-runner-633) · [#635](https://github.com/SMB-M87/Kinetra/pull/635)
 - [docs(Engine-runtime): hidden touch controls stop a held stick (#627)](2026-12-20-kinetra-634-docs-engine-runtime-hidden-touch-controls-stop-a) · [#634](https://github.com/SMB-M87/Kinetra/pull/634)
