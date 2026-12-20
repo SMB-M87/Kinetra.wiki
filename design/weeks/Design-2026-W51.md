@@ -6,6 +6,7 @@
 ## [2026-12-20](Design-2026-12-20)
 
 - [docs(runtime): draw_into fades with the renderer's opacity (#588)](2026-12-20-kinetra-590-docs-runtime-draw-into-fades-with-the-renderer-s) · [#590](https://github.com/SMB-M87/Kinetra/pull/590)
+- [feat(control): a game's own commands, sparse checkpoints, a stepwise replayer and dropped files](2026-12-20-kinetra-589-feat-control-a-game-s-own-commands-sparse-checkp) · [#589](https://github.com/SMB-M87/Kinetra/pull/589)
 
 ## [2026-12-19](Design-2026-12-19)
 
