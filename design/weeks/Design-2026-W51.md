@@ -5,6 +5,7 @@
 
 ## [2026-12-20](Design-2026-12-20)
 
+- [fix(ui): finger targets and the tap slop grow with the display density](2026-12-20-kinetra-608-fix-ui-finger-targets-and-the-tap-slop-grow-with) · [#608](https://github.com/SMB-M87/Kinetra/pull/608)
 - [docs(ui): display density and panels that scale with it (#602)](2026-12-20-kinetra-604-docs-ui-display-density-and-panels-that-scale-wi) · [#604](https://github.com/SMB-M87/Kinetra/pull/604)
 - [docs(engine): finger touch targets and the click and tap slops (#599)](2026-12-20-kinetra-603-docs-engine-finger-touch-targets-and-the-click-a) · [#603](https://github.com/SMB-M87/Kinetra/pull/603)
 - [feat(ui): panels scale with the display density](2026-12-20-kinetra-602-feat-ui-panels-scale-with-the-display-density) · [#602](https://github.com/SMB-M87/Kinetra/pull/602)
