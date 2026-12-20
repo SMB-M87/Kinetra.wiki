@@ -3,7 +3,7 @@
 
 *Published from [`engine/Engine-experiment.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/engine/Engine-experiment.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
-The headless library `Kinetra::Experiment`: the runner of an experiment over seeded runs, the statistics that judge a candidate against a baseline from its results, and CMA-ES, which searches tuning parameters against such runs. Kinetra-Lab's harness (`kinetra_bench`) and its tuning command use it, so the mathematics of a comparison and of a search exists once, in Kinetra.
+The headless library `Kinetra::Experiment`: the runner of an experiment over seeded runs, the statistics that judge a candidate against a baseline from its results, and CMA-ES, which searches tuning parameters against such runs. Kinetra-Lab's harness (`kinetra_bench`) and its tuning command use it, so the mathematics of a comparison and of a search exists once, in Kinetra. Control's [episode runner](Engine-control#episodes) plays its episodes on `run_parallel`.
 
 ## Table of contents
 
