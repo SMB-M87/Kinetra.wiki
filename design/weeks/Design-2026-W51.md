@@ -5,6 +5,7 @@
 
 ## [2026-12-20](Design-2026-12-20)
 
+- [docs(launcher-overlays): a finger on the open settings panel (#614)](2026-12-20-kinetra-617-docs-launcher-overlays-a-finger-on-the-open-sett) · [#617](https://github.com/SMB-M87/Kinetra/pull/617)
 - [docs(engine-runtime): how a key is added to Key (#613)](2026-12-20-kinetra-615-docs-engine-runtime-how-a-key-is-added-to-key-61) · [#615](https://github.com/SMB-M87/Kinetra/pull/615)
 - [fix(settings): the open panel's buttons take a finger-sized tap](2026-12-20-kinetra-614-fix-settings-the-open-panel-s-buttons-take-a-fin) · [#614](https://github.com/SMB-M87/Kinetra/pull/614)
 - [feat(input): Key::b, so an application can bind the letter B](2026-12-20-kinetra-613-feat-input-key-b-so-an-application-can-bind-the) · [#613](https://github.com/SMB-M87/Kinetra/pull/613)
