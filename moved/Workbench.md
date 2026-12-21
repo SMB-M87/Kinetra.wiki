@@ -15,7 +15,7 @@ Now at [Work-workbench: The run log](Work-workbench#the-run-log).
 
 ## Categories
 
-Now at [Work-workbench: Categories](Work-workbench#categories).
+Now at [Work-workbench: Categories](Work-workbench-log#categories).
 
 ## Reading a log
 
@@ -23,7 +23,7 @@ Now at [Work-workbench: Reading a log](Work-workbench#reading-a-log).
 
 ## Cost
 
-Now at [Work-workbench: Cost](Work-workbench#cost).
+Now at [Work-workbench: Cost](Work-workbench-log#cost).
 
 ## Evidence of a failed test
 

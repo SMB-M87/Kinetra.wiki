@@ -116,28 +116,48 @@
 </details>
 
 <details>
-<summary><b>Tools</b> (4)</summary>
+<summary><b>Tools</b> (16)</summary>
 
 - [Tools](Tools)
 - [Testing and verification](Tools-testing)
 - [Core tests](Tools-tests)
+- [Checking the documentation](Tools-check-docs)
+- [The small checks](Tools-checks)
+- [Preparing a session](Tools-session)
+- [The browser smoke test](Tools-web-smoke)
+- [Generated icon, font and cards](Tools-generated)
+- [CMake helpers](Tools-cmake)
+- [Merging, and a red main](Tools-merge)
+- [Keeping Lab in step](Tools-lab)
+- [Writing the roadmap board](Tools-board)
+- [Collecting the usage ledger](Tools-ledger)
+- [Alerts, branches and discussions](Tools-github)
+- [How the wiki is published](Tools-wiki)
 - [Verification by impact: Kinetra's table](Tools-verify-impact)
 
 </details>
 
 <details open>
-<summary><b>Way of working</b> (15)</summary>
+<summary><b>Way of working</b> (23)</summary>
 
 - [Overview](Work)
-- [Contributing](Work-contributing)
 - [One change](Work-workflow)
 - [Roles](Work-roles)
 - [Agent guide](Work-agent-guide)
 - [How agents work here](Work-agents)
 - [C++ and CMake conventions](Work-conventions)
 - [Development and verification](Work-development)
-- [Documentation guide](Work-documentation)
-- [Where what lives](Work-github)
+- [Overview](Work-documentation)
+- [Writing to teach](Work-documentation-writing)
+- [Changing a wiki page](Work-documentation-wiki)
+- [Templates for pages](Work-documentation-templates)
+- [Explain cards](Work-documentation-cards)
+- [Overview](Work-github)
+- [Planning by version](Work-github-planning)
+- [The roadmap board](Work-github-board)
+- [What a cloud session reaches](Work-github-sessions)
+- [Code scanning and Dependabot](Work-github-security)
+- [Linking and templates](Work-github-linking)
 - [The gate](Work-gate)
 - [The automation](Work-automation)
 - [Tokens, effort and limits](Work-usage)
