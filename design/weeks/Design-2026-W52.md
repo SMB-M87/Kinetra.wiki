@@ -5,6 +5,7 @@
 
 ## [2026-12-21](Design-2026-12-21)
 
+- [refactor(view): one named copy of the default window size](2026-12-21-kinetra-645-refactor-view-one-named-copy-of-the-default-wind) · [#645](https://github.com/SMB-M87/Kinetra/pull/645)
 - [docs(inspector): a finger drag scrolls the inspector card (#642)](2026-12-21-kinetra-644-docs-inspector-a-finger-drag-scrolls-the-inspect) · [#644](https://github.com/SMB-M87/Kinetra/pull/644)
 - [docs(wiki): inspector finger drag, reviewer effort (#642)](2026-12-21-kinetra-643-docs-wiki-inspector-finger-drag-reviewer-effort) · [#643](https://github.com/SMB-M87/Kinetra/pull/643)
 - [fix(runtime): a finger drag on the inspector card scrolls it](2026-12-21-kinetra-642-fix-runtime-a-finger-drag-on-the-inspector-card) · [#642](https://github.com/SMB-M87/Kinetra/pull/642)
