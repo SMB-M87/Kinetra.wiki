@@ -3,7 +3,7 @@
 
 *Published from [`skills/Skill-pr-feedback.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/skills/Skill-pr-feedback.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
-Use `pr-feedback` in the author's session to act on review comments on an open pull request. Reviewers get a reply on each point with the fix, the answer or the evidence for a disagreement.
+Someone reviewed a pull request and left comments. This skill has its author work through them. Each comment gets an answer: the fix, an explanation, or the evidence for a disagreement.
 
 ## Table of contents
 

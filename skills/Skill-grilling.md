@@ -3,7 +3,7 @@
 
 *Published from [`skills/Skill-grilling.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/skills/Skill-grilling.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
-Use `grilling` when several plausible answers would lead to different designs. You get the decisions, the reasons for them and a plan you can confirm before implementation.
+Sometimes several good answers would each lead to a different design. This skill asks you about them, in rounds of short forms, until nothing important is open. You get the decisions, the reasons for them, and a plan you can confirm before anything is built.
 
 ## Table of contents
 

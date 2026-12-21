@@ -3,7 +3,7 @@
 
 *Published from [`skills/Skill-verify.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/skills/Skill-verify.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
-Use `verify` to find out which checks a change needs and what actually passed. The report names the commands, results and any checks still blocked or pending.
+You changed something; what do you have to run before you may call it done? This skill finds out which checks the change needs, and runs them. Its report names the commands, the results, and any check that is still blocked or pending.
 
 ## Table of contents
 

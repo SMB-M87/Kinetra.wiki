@@ -3,7 +3,7 @@
 
 *Published from [`skills/Skill-doc-module.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/skills/Skill-doc-module.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
-Use `doc-module` when a contributor needs to understand or change one module. It produces a module README grounded in the implementation, with the contracts of the declarations that callers use; own source holds no comments.
+A module has a page that only lists its files, or none at all, and you want someone to understand it. This skill reads the whole module and writes the page: what it is for, how it works, what a caller must know and what must stay true. The code itself holds no comments, so this page is where that belongs.
 
 ## Table of contents
 
