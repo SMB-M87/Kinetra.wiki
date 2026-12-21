@@ -14,8 +14,6 @@
 
 ## [2026-12-05](Design-2026-12-05)
 
-- [docs(github): Lab releases versions only](2026-12-05-kinetra-236-docs-github-lab-releases-versions-only) · [#236](https://github.com/SMB-M87/Kinetra/pull/236)
-- [docs(media): the launcher clip shows Lab's four applications](2026-12-05-kinetra-235-docs-media-the-launcher-clip-shows-lab-s-four-ap) · [#235](https://github.com/SMB-M87/Kinetra/pull/235)
 - [docs(workflow): GitHub in the process and the trail of agent work](2026-12-05-kinetra-234-docs-workflow-github-in-the-process-and-the-trai) · [#234](https://github.com/SMB-M87/Kinetra/pull/234)
 - [feat(simulation): guarantee mutations for a check of the guarantee gates](2026-12-05-kinetra-225-feat-simulation-guarantee-mutations-for-a-check) · [#225](https://github.com/SMB-M87/Kinetra/pull/225)
 - [perf(simulation): pursuit game distances from a table built once](2026-12-05-kinetra-224-perf-simulation-pursuit-game-distances-from-a-ta) · [#224](https://github.com/SMB-M87/Kinetra/pull/224)
@@ -47,7 +45,6 @@
 - [feat(simulation): exact orientation predicates behind a Predicates setting](2026-12-04-kinetra-194-feat-simulation-exact-orientation-predicates-beh) · [#194](https://github.com/SMB-M87/Kinetra/pull/194)
 - [fix(steering): bounded escape backs off the way it came, not along the neighbor's heading](2026-12-04-kinetra-193-fix-steering-bounded-escape-backs-off-the-way-it) · [#193](https://github.com/SMB-M87/Kinetra/pull/193)
 - [fix(steering): bounded escape follows seek within the clearance of a neighbor that drives away](2026-12-04-kinetra-192-fix-steering-bounded-escape-follows-seek-within) · [#192](https://github.com/SMB-M87/Kinetra/pull/192)
-- [docs(agents): verify what a change touches, measure for decisions, refresh media on request](2026-12-04-kinetra-191-docs-agents-verify-what-a-change-touches-measure) · [#191](https://github.com/SMB-M87/Kinetra/pull/191)
 - [feat(simulation): the bounded escape reads walls, backs off and lets one of two give way (Lab #244)](2026-12-04-kinetra-190-feat-simulation-the-bounded-escape-reads-walls-b) · [#190](https://github.com/SMB-M87/Kinetra/pull/190)
 - [fix(simulation): the bounded escape slides instead of standing and shares the correction](2026-12-04-kinetra-189-fix-simulation-the-bounded-escape-slides-instead) · [#189](https://github.com/SMB-M87/Kinetra/pull/189)
 - [feat(simulation): SteerAvoidance::bounded_escape replaces the edge avoidance (Lab #244, step 8)](2026-12-04-kinetra-188-feat-simulation-steeravoidance-bounded-escape-re) · [#188](https://github.com/SMB-M87/Kinetra/pull/188)
@@ -74,10 +71,6 @@
 - [feat(experiment): run an experiment's matrix on a pool of threads](2026-12-03-kinetra-163-feat-experiment-run-an-experiment-s-matrix-on-a) · [#163](https://github.com/SMB-M87/Kinetra/pull/163)
 - [feat(simulation): ProgressWindows, waiting by displacement over windows of time](2026-12-03-kinetra-162-feat-simulation-progresswindows-waiting-by-displ) · [#162](https://github.com/SMB-M87/Kinetra/pull/162)
 - [feat(experiment): paired statistics for comparing builds over seeds](2026-12-03-kinetra-161-feat-experiment-paired-statistics-for-comparing) · [#161](https://github.com/SMB-M87/Kinetra/pull/161)
-- [docs(tools): trim the tools guide to what each script is for](2026-12-03-kinetra-160-docs-tools-trim-the-tools-guide-to-what-each-scr) · [#160](https://github.com/SMB-M87/Kinetra/pull/160)
-- [docs(runtime): trim the module README to its core](2026-12-03-kinetra-159-docs-runtime-trim-the-module-readme-to-its-core) · [#159](https://github.com/SMB-M87/Kinetra/pull/159)
-- [docs(tests): trim the test map to one line per suite](2026-12-03-kinetra-158-docs-tests-trim-the-test-map-to-one-line-per-sui) · [#158](https://github.com/SMB-M87/Kinetra/pull/158)
-- [docs(simulation): trim the module README to its core](2026-12-03-kinetra-157-docs-simulation-trim-the-module-readme-to-its-co) · [#157](https://github.com/SMB-M87/Kinetra/pull/157)
 - [refactor(runtime): remove debug_view.h and Runtime's own drawing, pacing and read-back, step 3 of 3](2026-12-03-kinetra-156-refactor-runtime-remove-debug-view-h-and-runtime) · [#156](https://github.com/SMB-M87/Kinetra/pull/156)
 - [refactor(runtime): public Runtime parts and debug_view.h split, step 1 of 3](2026-12-03-kinetra-155-refactor-runtime-public-runtime-parts-and-debug) · [#155](https://github.com/SMB-M87/Kinetra/pull/155)
 - [feat(runtime): draw_body and draw_heading from Demo](2026-12-03-kinetra-154-feat-runtime-draw-body-and-draw-heading-from-dem) · [#154](https://github.com/SMB-M87/Kinetra/pull/154)
@@ -86,7 +79,6 @@
 ## [2026-12-02](Design-2026-12-02)
 
 - [feat(simulation): Navigation's index cell and tolerances from its resolution](2026-12-02-kinetra-152-feat-simulation-navigation-s-index-cell-and-tole) · [#152](https://github.com/SMB-M87/Kinetra/pull/152)
-- [docs(media): refresh the shared-UI clips for Demo's rotated obstacles and Dotio's preview](2026-12-02-kinetra-151-docs-media-refresh-the-shared-ui-clips-for-demo) · [#151](https://github.com/SMB-M87/Kinetra/pull/151)
 - [feat(simulation): DiagnosticRecord, per-body diagnostics that follow a choice made while paused](2026-12-02-kinetra-150-feat-simulation-diagnosticrecord-per-body-diagno) · [#150](https://github.com/SMB-M87/Kinetra/pull/150)
 - [feat(simulation): reciprocal_steer, steer's arrival as the preferred velocity of avoid_collisions](2026-12-02-kinetra-149-feat-simulation-reciprocal-steer-steer-s-arrival) · [#149](https://github.com/SMB-M87/Kinetra/pull/149)
 - [feat(simulation): turned rectangles and shaped mixed pairs in reciprocal avoidance](2026-12-02-kinetra-148-feat-simulation-turned-rectangles-and-shaped-mix) · [#148](https://github.com/SMB-M87/Kinetra/pull/148)
@@ -106,7 +98,6 @@
 - [feat(simulation): RouteFollower keeps a mover's trip along a route](2026-12-01-kinetra-139-feat-simulation-routefollower-keeps-a-mover-s-tr) · [#139](https://github.com/SMB-M87/Kinetra/pull/139)
 - [feat(view): SyntheticInput, a scripted input device, and Kinetra's tests on it](2026-12-01-kinetra-138-feat-view-syntheticinput-a-scripted-input-device) · [#138](https://github.com/SMB-M87/Kinetra/pull/138)
 - [refactor(simulation): World::step into named passes](2026-12-01-kinetra-137-refactor-simulation-world-step-into-named-passes) · [#137](https://github.com/SMB-M87/Kinetra/pull/137)
-- [docs(review): no mathematics in a Lab pull request](2026-12-01-kinetra-136-docs-review-no-mathematics-in-a-lab-pull-request) · [#136](https://github.com/SMB-M87/Kinetra/pull/136)
 - [refactor(runtime): Runtime::Impl into Window, BatchRenderer, FrameReader and FramePacer](2026-12-01-kinetra-135-refactor-runtime-runtime-impl-into-window-batchr) · [#135](https://github.com/SMB-M87/Kinetra/pull/135)
 - [feat(view): LayerSet over an application's debug layers, with its menu rows](2026-12-01-kinetra-134-feat-view-layerset-over-an-application-s-debug-l) · [#134](https://github.com/SMB-M87/Kinetra/pull/134)
 - [feat(simulation): StateMachine with a Memory per state, EventLog and ContactTracker](2026-12-01-kinetra-133-feat-simulation-statemachine-with-a-memory-per-s) · [#133](https://github.com/SMB-M87/Kinetra/pull/133)
