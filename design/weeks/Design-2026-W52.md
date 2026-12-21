@@ -5,6 +5,7 @@
 
 ## [2026-12-21](Design-2026-12-21)
 
+- [docs(Engine-ui): status strip and message card (#647)](2026-12-21-kinetra-648-docs-engine-ui-status-strip-and-message-card-647) · [#648](https://github.com/SMB-M87/Kinetra/pull/648)
 - [feat(ui): a status strip and a fading message card (Lab #1173)](2026-12-21-kinetra-647-feat-ui-a-status-strip-and-a-fading-message-card) · [#647](https://github.com/SMB-M87/Kinetra/pull/647)
 - [docs(engine): name the default window size constants (#645)](2026-12-21-kinetra-646-docs-engine-name-the-default-window-size-constan) · [#646](https://github.com/SMB-M87/Kinetra/pull/646)
 - [refactor(view): one named copy of the default window size](2026-12-21-kinetra-645-refactor-view-one-named-copy-of-the-default-wind) · [#645](https://github.com/SMB-M87/Kinetra/pull/645)
