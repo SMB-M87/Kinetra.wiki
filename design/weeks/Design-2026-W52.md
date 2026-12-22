@@ -6,6 +6,7 @@
 ## [2026-12-22](Design-2026-12-22)
 
 - [feat(engine): engine-small train, five small engine steps](2026-12-22-kinetra-813-feat-engine-engine-small-train-five-small-engine) · [#813](https://github.com/SMB-M87/Kinetra/pull/813)
+- [feat(engine): the Skatepark engine train, materials, named turns and covered shapes](2026-12-22-kinetra-811-feat-engine-the-skatepark-engine-train-materials) · [#811](https://github.com/SMB-M87/Kinetra/pull/811)
 - [feat(navigation): routes on a weighted grid that turn with the grid](2026-12-22-kinetra-806-feat-navigation-routes-on-a-weighted-grid-that-t) · [#806](https://github.com/SMB-M87/Kinetra/pull/806)
 - [perf(runtime): a small circle draws with fewer segments](2026-12-22-kinetra-800-perf-runtime-a-small-circle-draws-with-fewer-seg) · [#800](https://github.com/SMB-M87/Kinetra/pull/800)
 - [feat(simulation): the length of a dead end in a grid](2026-12-22-kinetra-799-feat-simulation-the-length-of-a-dead-end-in-a-gr) · [#799](https://github.com/SMB-M87/Kinetra/pull/799)
