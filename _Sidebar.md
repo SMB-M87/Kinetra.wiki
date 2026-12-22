@@ -17,7 +17,7 @@
 </details>
 
 <details open>
-<summary><b>Engine</b> (93)</summary>
+<summary><b>Engine</b> (94)</summary>
 
 - [Overview](Engine)
 - [Architecture](Engine-architecture)
@@ -111,6 +111,7 @@
 - [Statistics, messages and errors](Engine-ui-messages)
 - [Explain mode](Engine-ui-explain)
 - [Camera and debug drawing](Engine-ui-camera)
+- [Looking at the world at an angle](Engine-ui-camera-views)
 - [Shared UI in GIFs](Engine-media)
 
 </details>
