@@ -5,6 +5,7 @@
 
 ## [2026-12-22](Design-2026-12-22)
 
+- [feat(ui): list rows of more than one line](2026-12-22-kinetra-699-feat-ui-list-rows-of-more-than-one-line) · [#699](https://github.com/SMB-M87/Kinetra/pull/699)
 - [feat(simulation): the game search reports what it saw, and searches without pruning](2026-12-22-kinetra-698-feat-simulation-the-game-search-reports-what-it) · [#698](https://github.com/SMB-M87/Kinetra/pull/698)
 - [feat(runtime): explain the inspector, frame graph and touch controls from the engine](2026-12-22-kinetra-687-feat-runtime-explain-the-inspector-frame-graph-a) · [#687](https://github.com/SMB-M87/Kinetra/pull/687)
 - [feat(runtime): the error view as a calm card, and a meter in the status strip](2026-12-22-kinetra-686-feat-runtime-the-error-view-as-a-calm-card-and-a) · [#686](https://github.com/SMB-M87/Kinetra/pull/686)
