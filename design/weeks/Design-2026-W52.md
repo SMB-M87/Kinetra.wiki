@@ -5,6 +5,10 @@
 
 ## [2026-12-22](Design-2026-12-22)
 
+- [feat(runtime): a ring among the solids and a mark at the edge of the view](2026-12-22-kinetra-832-feat-runtime-a-ring-among-the-solids-and-a-mark) · [#832](https://github.com/SMB-M87/Kinetra/pull/832)
+- [feat: a bounded undo history, and the keys Z, Y and Delete](2026-12-22-kinetra-829-feat-a-bounded-undo-history-and-the-keys-z-y-and) · [#829](https://github.com/SMB-M87/Kinetra/pull/829)
+- [feat(simulation): name every neighbor whose hard constraint binds](2026-12-22-kinetra-823-feat-simulation-name-every-neighbor-whose-hard-c) · [#823](https://github.com/SMB-M87/Kinetra/pull/823)
+- [feat(navigation): walk a distance field as a route](2026-12-22-kinetra-819-feat-navigation-walk-a-distance-field-as-a-route) · [#819](https://github.com/SMB-M87/Kinetra/pull/819)
 - [fix(simulation): the rolling body no longer freezes inside a block or gains height in the air and on a field](2026-12-22-kinetra-818-fix-simulation-the-rolling-body-no-longer-freeze) · [#818](https://github.com/SMB-M87/Kinetra/pull/818)
 - [feat(engine): engine-small train, five small engine steps](2026-12-22-kinetra-813-feat-engine-engine-small-train-five-small-engine) · [#813](https://github.com/SMB-M87/Kinetra/pull/813)
 - [feat(engine): the Skatepark engine train, materials, named turns and covered shapes](2026-12-22-kinetra-811-feat-engine-the-skatepark-engine-train-materials) · [#811](https://github.com/SMB-M87/Kinetra/pull/811)
