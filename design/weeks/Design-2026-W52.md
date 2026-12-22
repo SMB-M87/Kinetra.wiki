@@ -3,6 +3,10 @@
 
 [December 2026](Design-2026-12) · [All design documents](Design-documents)
 
+## [2026-12-22](Design-2026-12-22)
+
+- [feat(view): the camera and meshes behind a 2.5D and 3D view](2026-12-22-kinetra-677-feat-view-the-camera-and-meshes-behind-a-2-5d-an) · [#677](https://github.com/SMB-M87/Kinetra/pull/677)
+
 ## [2026-12-21](Design-2026-12-21)
 
 - [feat(tools): the documentation check warns when a page loses its shape](2026-12-21-kinetra-663-feat-tools-the-documentation-check-warns-when-a) · [#663](https://github.com/SMB-M87/Kinetra/pull/663)
