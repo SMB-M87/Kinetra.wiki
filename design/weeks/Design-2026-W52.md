@@ -5,6 +5,7 @@
 
 ## [2026-12-22](Design-2026-12-22)
 
+- [feat(wiki): publish the sidebar's groups and refuse generic titles](2026-12-22-kinetra-728-feat-wiki-publish-the-sidebar-s-groups-and-refus) · [#728](https://github.com/SMB-M87/Kinetra/pull/728)
 - [refactor(runtime): drop the help overlay and the time controls no one uses](2026-12-22-kinetra-725-refactor-runtime-drop-the-help-overlay-and-the-t) · [#725](https://github.com/SMB-M87/Kinetra/pull/725)
 - [feat(engine): scrub train 1, five steps of the v0.3.0 round](2026-12-22-kinetra-720-feat-engine-scrub-train-1-five-steps-of-the-v0-3) · [#720](https://github.com/SMB-M87/Kinetra/pull/720)
 - [feat(runtime): the 3D view, turning it, and meshes of a lab's own](2026-12-22-kinetra-718-feat-runtime-the-3d-view-turning-it-and-meshes-o) · [#718](https://github.com/SMB-M87/Kinetra/pull/718)
