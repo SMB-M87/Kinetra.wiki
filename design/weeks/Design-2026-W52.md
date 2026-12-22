@@ -5,6 +5,8 @@
 
 ## [2026-12-22](Design-2026-12-22)
 
+- [feat(engine): scrub train 1, five steps of the v0.3.0 round](2026-12-22-kinetra-720-feat-engine-scrub-train-1-five-steps-of-the-v0-3) · [#720](https://github.com/SMB-M87/Kinetra/pull/720)
+- [fix(simulation): one owner for the stored state of a random engine](2026-12-22-kinetra-716-fix-simulation-one-owner-for-the-stored-state-of) · [#716](https://github.com/SMB-M87/Kinetra/pull/716)
 - [fix(simulation): keep a point just inside the far border in its own row](2026-12-22-kinetra-711-fix-simulation-keep-a-point-just-inside-the-far) · [#711](https://github.com/SMB-M87/Kinetra/pull/711)
 - [feat(film): a GIF writer in the engine](2026-12-22-kinetra-710-feat-film-a-gif-writer-in-the-engine) · [#710](https://github.com/SMB-M87/Kinetra/pull/710)
 - [feat(simulation): store any text in a state by its length](2026-12-22-kinetra-709-feat-simulation-store-any-text-in-a-state-by-its) · [#709](https://github.com/SMB-M87/Kinetra/pull/709)
