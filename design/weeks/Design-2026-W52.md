@@ -5,6 +5,7 @@
 
 ## [2026-12-22](Design-2026-12-22)
 
+- [feat(runtime): sounds that last as long as you hold them](2026-12-22-kinetra-776-feat-runtime-sounds-that-last-as-long-as-you-hol) · [#776](https://github.com/SMB-M87/Kinetra/pull/776)
 - [ci: run Lab's quick tests in the lab job](2026-12-22-kinetra-761-ci-run-lab-s-quick-tests-in-the-lab-job) · [#761](https://github.com/SMB-M87/Kinetra/pull/761)
 - [feat(runtime): a table with a view on the end screen, and a tree in rows](2026-12-22-kinetra-753-feat-runtime-a-table-with-a-view-on-the-end-scre) · [#753](https://github.com/SMB-M87/Kinetra/pull/753)
 - [feat(runtime): 2.5D and 3D views, live switching and smooth edges (#128)](2026-12-22-kinetra-752-feat-runtime-2-5d-and-3d-views-live-switching-an) · [#752](https://github.com/SMB-M87/Kinetra/pull/752)
