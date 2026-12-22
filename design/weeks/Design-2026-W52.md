@@ -5,6 +5,7 @@
 
 ## [2026-12-22](Design-2026-12-22)
 
+- [test: make seven engine tests able to fail](2026-12-22-kinetra-705-test-make-seven-engine-tests-able-to-fail) · [#705](https://github.com/SMB-M87/Kinetra/pull/705)
 - [feat(ui): list rows of more than one line](2026-12-22-kinetra-699-feat-ui-list-rows-of-more-than-one-line) · [#699](https://github.com/SMB-M87/Kinetra/pull/699)
 - [feat(simulation): the game search reports what it saw, and searches without pruning](2026-12-22-kinetra-698-feat-simulation-the-game-search-reports-what-it) · [#698](https://github.com/SMB-M87/Kinetra/pull/698)
 - [feat(launcher): attract mode plays scenes over an untouched menu](2026-12-22-kinetra-688-feat-launcher-attract-mode-plays-scenes-over-an) · [#688](https://github.com/SMB-M87/Kinetra/pull/688)
