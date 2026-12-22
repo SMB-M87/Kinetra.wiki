@@ -5,7 +5,9 @@
 
 ## [2026-12-22](Design-2026-12-22)
 
+- [fix(simulation): keep a point just inside the far border in its own row](2026-12-22-kinetra-711-fix-simulation-keep-a-point-just-inside-the-far) · [#711](https://github.com/SMB-M87/Kinetra/pull/711)
 - [test: make seven engine tests able to fail](2026-12-22-kinetra-705-test-make-seven-engine-tests-able-to-fail) · [#705](https://github.com/SMB-M87/Kinetra/pull/705)
+- [feat(runtime): draw a world under a tilted view, with solids that hide each other](2026-12-22-kinetra-700-feat-runtime-draw-a-world-under-a-tilted-view-wi) · [#700](https://github.com/SMB-M87/Kinetra/pull/700)
 - [feat(ui): list rows of more than one line](2026-12-22-kinetra-699-feat-ui-list-rows-of-more-than-one-line) · [#699](https://github.com/SMB-M87/Kinetra/pull/699)
 - [feat(simulation): the game search reports what it saw, and searches without pruning](2026-12-22-kinetra-698-feat-simulation-the-game-search-reports-what-it) · [#698](https://github.com/SMB-M87/Kinetra/pull/698)
 - [feat(launcher): attract mode plays scenes over an untouched menu](2026-12-22-kinetra-688-feat-launcher-attract-mode-plays-scenes-over-an) · [#688](https://github.com/SMB-M87/Kinetra/pull/688)
