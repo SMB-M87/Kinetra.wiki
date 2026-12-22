@@ -3,7 +3,7 @@
 
 *Published from [`engine/camera/Engine-ui-camera-views-solids.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/engine/camera/Engine-ui-camera-views-solids.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
-A wall, a crate or an agent that stands up from the floor is called a solid here. This page tells which solids there are, how to give one to every body of your simulation, how to make a shape of your own, and which of them cost much time. They exist only for the eye: the bodies of the simulation stay flat. Shapes to compute with are [solid shapes in 3D](Engine-math-physics-solids).
+A wall, a crate or an agent that stands up from the floor is called a solid here. This page tells which solids there are, how to give one to every body of your simulation, how to make a shape of your own, and which of them cost much time. They exist only for the eye: the bodies of the simulation stay flat. Shapes to compute with are [solid shapes in 3D](Engine-math-physics-solids), and those can be [turned into a mesh](Engine-ui-camera-views-meshes) to draw.
 
 ## Table of contents
 
@@ -14,7 +14,7 @@ A wall, a crate or an agent that stands up from the floor is called a solid here
 - [What a solid costs](#what-a-solid-costs)
 - [Invariants and contracts](#invariants-and-contracts)
 
-[Looking at the world at an angle](Engine-ui-camera-views) · [Drawing the world at an angle](Engine-ui-camera-views-drawing) · [Documentation index](Home)
+[Looking at the world at an angle](Engine-ui-camera-views) · [Drawing the world at an angle](Engine-ui-camera-views-drawing) · [Making a mesh](Engine-ui-camera-views-meshes) · [Documentation index](Home)
 
 ## Drawing a solid
 
@@ -57,7 +57,7 @@ Drawing the lower solid first keeps the picture from above the same as the tilte
 
 ## Shapes of your own
 
-A ball, a cone or a boat is a `Mesh`: a list of triangles, whose corners each carry a normal, the direction in which the surface faces there. Light needs that. [mesh.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/view/mesh.h) makes the common ones: `box_mesh`, `cylinder_mesh`, `sphere_mesh`, and `prism_mesh` for a convex outline.
+A ball, a cone or a boat is a `Mesh`: a list of triangles, whose corners each carry a normal, the direction in which the surface faces there. Light needs that. [mesh.h](https://github.com/SMB-M87/Kinetra/blob/main/include/kinetra/view/mesh.h) makes the common ones: `box_mesh`, `cylinder_mesh`, `sphere_mesh`, and `prism_mesh` for a convex outline. A ramp, a bowl or anything built from a row of outlines comes from [`surface_mesh` and `loft_mesh`](Engine-ui-camera-views-meshes).
 
 To draw a mesh, wrap it once in a `SolidMesh`, keep that, and pass it by shared pointer:
 
