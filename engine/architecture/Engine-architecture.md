@@ -3,7 +3,7 @@
 
 *Published from [`engine/architecture/Engine-architecture.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/engine/architecture/Engine-architecture.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
-Kinetra is a small 2D game engine. It moves bodies, finds their way around obstacles, opens a window and draws in it, flat or [at an angle](Engine-ui-camera-views). It holds no game: the games, called labs, live in a second repository, Kinetra-Lab, and use Kinetra as a library. This page shows how the engine fits together: its parts, what happens in one frame, who owns what, and where the engine stops and a game begins.
+Kinetra is a small game engine, mainly for 2D. It moves bodies, also [a board on wheels in 3D](Engine-math-physics-rolling-body), finds their way around obstacles, opens a window and draws in it, flat or [at an angle](Engine-ui-camera-views). It holds no game: the games, called labs, live in a second repository, Kinetra-Lab, and use Kinetra as a library. This page shows how the engine fits together: its parts, what happens in one frame, who owns what, and where the engine stops and a game begins.
 
 ## Table of contents
 
