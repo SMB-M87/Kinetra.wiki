@@ -5,7 +5,9 @@
 
 ## [2026-12-22](Design-2026-12-22)
 
+- [feat(runtime): 2.5D and 3D views, live switching and smooth edges (#128)](2026-12-22-kinetra-752-feat-runtime-2-5d-and-3d-views-live-switching-an) · [#752](https://github.com/SMB-M87/Kinetra/pull/752)
 - [ci: a pull request into an integration branch runs the light checks only](2026-12-22-kinetra-742-ci-a-pull-request-into-an-integration-branch-run) · [#742](https://github.com/SMB-M87/Kinetra/pull/742)
+- [feat(runtime): give tilted views smooth edges, and measure the frame budget](2026-12-22-kinetra-739-feat-runtime-give-tilted-views-smooth-edges-and) · [#739](https://github.com/SMB-M87/Kinetra/pull/739)
 - [feat(runtime): the renderer draws a filled ellipse and its outline](2026-12-22-kinetra-735-feat-runtime-the-renderer-draws-a-filled-ellipse) · [#735](https://github.com/SMB-M87/Kinetra/pull/735)
 - [feat(wiki): publish the sidebar's groups and refuse generic titles](2026-12-22-kinetra-728-feat-wiki-publish-the-sidebar-s-groups-and-refus) · [#728](https://github.com/SMB-M87/Kinetra/pull/728)
 - [refactor(runtime): drop the help overlay and the time controls no one uses](2026-12-22-kinetra-725-refactor-runtime-drop-the-help-overlay-and-the-t) · [#725](https://github.com/SMB-M87/Kinetra/pull/725)

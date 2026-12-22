@@ -220,7 +220,7 @@
 </details>
 
 <details>
-<summary><b>Tools</b> (20)</summary>
+<summary><b>Tools</b> (21)</summary>
 
 - [The tools that take over repeated work](Tools)
 
@@ -266,6 +266,7 @@
 
 </details>
 
+- [Settings cards](Tools-cards-settings)
 - [Verification by impact: Kinetra's table](Tools-verify-impact)
 
 </details>
@@ -370,10 +371,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (335)</summary>
+<summary><b>Design documents</b> (337)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (260)
+- [December 2026](Design-2026-12) (262)
 - [November 2026](Design-2026-11) (75)
 
 </details>
