@@ -17,7 +17,7 @@
 </details>
 
 <details open>
-<summary><b>Engine</b> (94)</summary>
+<summary><b>Engine</b> (95)</summary>
 
 - [Overview](Engine)
 - [Architecture](Engine-architecture)
@@ -77,6 +77,7 @@
 - [Opening, closing and the inside](Engine-runtime-lifecycle)
 - [Drawing and reading frames back](Engine-runtime-drawing)
 - [Keyboard, mouse and controller](Engine-runtime-input)
+- [Letting the player open a file](Engine-runtime-file-dialog)
 - [Scripted input](Engine-runtime-scripted-input)
 - [Actions and bindings](Engine-runtime-actions)
 - [Fingers and gestures](Engine-runtime-touch)
