@@ -17,7 +17,7 @@
 </details>
 
 <details open>
-<summary><b>Engine</b> (96)</summary>
+<summary><b>Engine</b> (97)</summary>
 
 - [Overview](Engine)
 - [Architecture](Engine-architecture)
@@ -27,6 +27,7 @@
 - [Planning in space and time](Engine-simulation-reservations)
 - [Dividing work and finding deadlocks](Engine-simulation-fleet)
 - [Searching a game](Engine-simulation-game-search)
+- [Searching over several frames](Engine-simulation-game-search-slices)
 - [Monte Carlo tree search](Engine-simulation-monte-carlo)
 - [The pursuit game](Engine-simulation-pursuit)
 - [Solving a game backwards](Engine-simulation-retrograde)
