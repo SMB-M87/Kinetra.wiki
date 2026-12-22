@@ -6,6 +6,7 @@
 ## [2026-12-22](Design-2026-12-22)
 
 - [feat(runtime): 2.5D and 3D views, live switching and smooth edges (#128)](2026-12-22-kinetra-752-feat-runtime-2-5d-and-3d-views-live-switching-an) · [#752](https://github.com/SMB-M87/Kinetra/pull/752)
+- [feat(view): draw each solid shape, a row of outlines and the sky seen](2026-12-22-kinetra-744-feat-view-draw-each-solid-shape-a-row-of-outline) · [#744](https://github.com/SMB-M87/Kinetra/pull/744)
 - [ci: a pull request into an integration branch runs the light checks only](2026-12-22-kinetra-742-ci-a-pull-request-into-an-integration-branch-run) · [#742](https://github.com/SMB-M87/Kinetra/pull/742)
 - [feat(runtime): give tilted views smooth edges, and measure the frame budget](2026-12-22-kinetra-739-feat-runtime-give-tilted-views-smooth-edges-and) · [#739](https://github.com/SMB-M87/Kinetra/pull/739)
 - [feat(view): a free camera that follows, orbits and flies (#689, K5)](2026-12-22-kinetra-738-feat-view-a-free-camera-that-follows-orbits-and) · [#738](https://github.com/SMB-M87/Kinetra/pull/738)
