@@ -5,6 +5,7 @@
 
 ## [2026-12-22](Design-2026-12-22)
 
+- [feat(runtime): explain the inspector, frame graph and touch controls from the engine](2026-12-22-kinetra-687-feat-runtime-explain-the-inspector-frame-graph-a) · [#687](https://github.com/SMB-M87/Kinetra/pull/687)
 - [feat(runtime): the error view as a calm card, and a meter in the status strip](2026-12-22-kinetra-686-feat-runtime-the-error-view-as-a-calm-card-and-a) · [#686](https://github.com/SMB-M87/Kinetra/pull/686)
 - [feat(view): the camera and meshes behind a 2.5D and 3D view](2026-12-22-kinetra-677-feat-view-the-camera-and-meshes-behind-a-2-5d-an) · [#677](https://github.com/SMB-M87/Kinetra/pull/677)
 
