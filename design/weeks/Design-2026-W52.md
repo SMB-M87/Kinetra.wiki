@@ -6,6 +6,7 @@
 ## [2026-12-22](Design-2026-12-22)
 
 - [fix(simulation): keep a point just inside the far border in its own row](2026-12-22-kinetra-711-fix-simulation-keep-a-point-just-inside-the-far) · [#711](https://github.com/SMB-M87/Kinetra/pull/711)
+- [fix(runtime): the settings panel fits the window at any height of its rows](2026-12-22-kinetra-708-fix-runtime-the-settings-panel-fits-the-window-a) · [#708](https://github.com/SMB-M87/Kinetra/pull/708)
 - [test: make seven engine tests able to fail](2026-12-22-kinetra-705-test-make-seven-engine-tests-able-to-fail) · [#705](https://github.com/SMB-M87/Kinetra/pull/705)
 - [feat(runtime): draw a world under a tilted view, with solids that hide each other](2026-12-22-kinetra-700-feat-runtime-draw-a-world-under-a-tilted-view-wi) · [#700](https://github.com/SMB-M87/Kinetra/pull/700)
 - [feat(ui): list rows of more than one line](2026-12-22-kinetra-699-feat-ui-list-rows-of-more-than-one-line) · [#699](https://github.com/SMB-M87/Kinetra/pull/699)
