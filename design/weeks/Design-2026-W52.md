@@ -7,6 +7,7 @@
 
 - [perf(runtime): a small circle draws with fewer segments](2026-12-22-kinetra-800-perf-runtime-a-small-circle-draws-with-fewer-seg) · [#800](https://github.com/SMB-M87/Kinetra/pull/800)
 - [feat(simulation): the length of a dead end in a grid](2026-12-22-kinetra-799-feat-simulation-the-length-of-a-dead-end-in-a-gr) · [#799](https://github.com/SMB-M87/Kinetra/pull/799)
+- [fix(runtime): a press on a control above the end screen stays with it](2026-12-22-kinetra-798-fix-runtime-a-press-on-a-control-above-the-end-s) · [#798](https://github.com/SMB-M87/Kinetra/pull/798)
 - [perf(simulation): spread() finds its neighbors by index arithmetic](2026-12-22-kinetra-796-perf-simulation-spread-finds-its-neighbors-by-in) · [#796](https://github.com/SMB-M87/Kinetra/pull/796)
 - [fix(simulation): a ray along an edge of a turned block no longer passes its corner](2026-12-22-kinetra-785-fix-simulation-a-ray-along-an-edge-of-a-turned-b) · [#785](https://github.com/SMB-M87/Kinetra/pull/785)
 - [fix(runtime): silence a web build while its tab is hidden](2026-12-22-kinetra-784-fix-runtime-silence-a-web-build-while-its-tab-is) · [#784](https://github.com/SMB-M87/Kinetra/pull/784)
