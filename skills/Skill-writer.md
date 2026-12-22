@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:skills/Skill-writer.md -->
-# writer
+# The writer skill
 
 *Published from [`skills/Skill-writer.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/skills/Skill-writer.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 

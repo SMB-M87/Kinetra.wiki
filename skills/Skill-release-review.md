@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:skills/Skill-release-review.md -->
-# release-review
+# The release-review skill
 
 *Published from [`skills/Skill-release-review.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/skills/Skill-release-review.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 

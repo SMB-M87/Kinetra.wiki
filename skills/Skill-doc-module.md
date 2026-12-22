@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:skills/Skill-doc-module.md -->
-# doc-module
+# The doc-module skill
 
 *Published from [`skills/Skill-doc-module.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/skills/Skill-doc-module.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 

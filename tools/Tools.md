@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:tools/Tools.md -->
-# Tools
+# The tools that take over repeated work
 
 *Published from [`tools/Tools.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/tools/Tools.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 

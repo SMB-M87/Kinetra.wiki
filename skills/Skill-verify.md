@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:skills/Skill-verify.md -->
-# verify
+# The verify skill
 
 *Published from [`skills/Skill-verify.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/skills/Skill-verify.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 

@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:skills/Skill-feature.md -->
-# feature
+# The feature skill
 
 *Published from [`skills/Skill-feature.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/skills/Skill-feature.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 

@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:skills/Skill-worker.md -->
-# worker
+# The worker skill
 
 *Published from [`skills/Skill-worker.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/skills/Skill-worker.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 

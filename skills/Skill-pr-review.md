@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:skills/Skill-pr-review.md -->
-# pr-review
+# The pr-review skill
 
 *Published from [`skills/Skill-pr-review.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/skills/Skill-pr-review.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 

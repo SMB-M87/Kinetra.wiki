@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:engine/Engine.md -->
-# Engine
+# The parts of the Kinetra engine
 
 *Published from [`engine/Engine.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/engine/Engine.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 

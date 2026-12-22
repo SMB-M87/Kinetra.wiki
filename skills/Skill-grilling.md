@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:skills/Skill-grilling.md -->
-# grilling
+# The grilling skill
 
 *Published from [`skills/Skill-grilling.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/skills/Skill-grilling.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 

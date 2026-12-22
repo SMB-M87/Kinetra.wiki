@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:Home.md -->
-# Documentation
+# Kinetra documentation
 
 *Published from [`Home.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/Home.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
@@ -48,7 +48,7 @@ One person and a changing number of AI agents build this. [Way of working](Work)
 
 ## Tools and tests
 
-[Testing](Tools-testing) helps you choose what to test and run. [Core tests](Tools-tests) lists the suites. [Tools](Tools) explains the scripts that check, generate, publish and merge. When a run goes wrong, [finding out what a run did](Work-workbench) helps.
+[Testing](Tools-testing) helps you choose what to test and run. [The core test suites](Tools-tests) is the map of the tests. [Tools](Tools) explains the scripts that check, generate, publish and merge. When a run goes wrong, [finding out what a run did](Work-workbench) helps.
 
 ## Planned work
 

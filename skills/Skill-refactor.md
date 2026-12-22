@@ -1,5 +1,5 @@
 <!-- wiki_publish: wiki:skills/Skill-refactor.md -->
-# refactor
+# The refactor skill
 
 *Published from [`skills/Skill-refactor.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/skills/Skill-refactor.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
