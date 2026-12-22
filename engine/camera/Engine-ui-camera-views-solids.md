@@ -3,7 +3,7 @@
 
 *Published from [`engine/camera/Engine-ui-camera-views-solids.md`](https://github.com/SMB-M87/Kinetra/blob/wiki/engine/camera/Engine-ui-camera-views-solids.md) on the `wiki` branch. Edit it by a pull request against `wiki`: this page is rewritten after every merge there.*
 
-A wall, a crate or an agent that stands up from the floor is called a solid here. This page tells which solids there are, how to give one to every body of your simulation, how to make a shape of your own, and which of them cost much time. They exist only for the eye: the simulation still sees flat shapes.
+A wall, a crate or an agent that stands up from the floor is called a solid here. This page tells which solids there are, how to give one to every body of your simulation, how to make a shape of your own, and which of them cost much time. They exist only for the eye: the bodies of the simulation stay flat. Shapes to compute with are [solid shapes in 3D](Engine-math-physics-solids).
 
 ## Table of contents
 

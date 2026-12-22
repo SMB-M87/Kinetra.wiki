@@ -17,7 +17,7 @@
 </details>
 
 <details open>
-<summary><b>Engine</b> (103)</summary>
+<summary><b>Engine</b> (106)</summary>
 
 - [The parts of the Kinetra engine](Engine)
 
@@ -48,7 +48,7 @@
 </details>
 
 <details>
-<summary>Math and physics (10)</summary>
+<summary>Math and physics (13)</summary>
 
 - [Math and physics: how bodies move and collide](Engine-math-physics)
 - [Calculating with vectors, angles and aim](Engine-math-physics-vectors)
@@ -60,6 +60,9 @@
 - [Moving boxes that stop instead of bounce](Engine-math-physics-box-moves)
 - [Distance between shapes and time of impact](Engine-math-physics-shapes)
 - [Finding quickly which bodies may touch](Engine-math-physics-broad-phase)
+- [Solid shapes in 3D and the way to their surface](Engine-math-physics-solids)
+- [Many solids in one scene: what is near, what is hit](Engine-math-physics-solid-scene)
+- [Turning in 3D: rotations, poses and a bending arm](Engine-math-physics-turning)
 
 </details>
 
