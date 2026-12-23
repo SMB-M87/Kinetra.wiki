@@ -1,0 +1,62 @@
+# perf(simulation): sweep only the outer walls of a field near the path
+
+*Pull request [SMB-M87/Kinetra#854](https://github.com/SMB-M87/Kinetra/pull/854), merged 2026-12-23 from `ext/847-fewer-sweeps`.*
+
+## What and why
+
+A sweep through a `Field` tested every outer wall of the field, wherever the path ran. Now `FieldSweep` skips a side that faces away from the path or that the path stays clear of, and on a side that is near it looks only at the steps the path passes, as it already did for the top. The answers are the same, bit for bit.
+
+Part of #847. This is its first half; the second half, the sweeps of the rolling body, waits for the rewrite of `rolling_body.cpp` in #827, so the two do not conflict.
+
+Why the bits stay: a sweep's answer is the smallest touch over all triangles, whatever their order, and a skipped wall is one that the old code dropped after clipping the path to its box.
+
+| Per rider step or tick, native release, runs taken in turn | Before | After |
+| --- | --- | --- |
+| Reference park, 208 solids, random controls, seeds 1, 2, 3 | 46, 47, 39 µs | 31, 32, 28 µs |
+| Built park of 200 parts, 563 solids (hardly any fields), seeds 1, 2 | 24.5, 20.7 µs | 24.4, 20.6 µs |
+| Eight riders that think ahead, reference park, per tick, seeds 1, 2 | 1.07, 0.93 ms | 0.91, 0.77 ms |
+
+The second commit repairs a fault that was already in the train: GCC 14 at `-O2` and `-O3` refuses `tests/solid_scene_tests.cpp` with `-Werror` (`-Wmismatched-new-delete`, 21 to 35 times), because it inlines the test's own `operator new`. The Windows build has warnings as errors.
+
+## Verification
+
+Risk level: Targeted (Kinetra's impact table, row `solid_scene`)
+
+On c72ad7fb, unless a line says otherwise; after 1ee33352 only the check's tests came:
+
+- `cmake --build --preset dev --target` with the six targets of the row, then `ctest --preset dev-fast -R '^kinetra_(camera_rig|rolling_body|rolling_body_property|rounded_ridge|solid_scene|surface_mesh):'`: 255 of 255 pass (run by the check).
+- Web, Emscripten 7.0.3, `cmake --build --preset web` for three targets, run under Node: `kinetra_solid_scene_tests` 52 of 52 (run by the check); on 1ee33352 `kinetra_rolling_body_tests` 104 of 104 and `kinetra_surface_mesh_tests` 48 of 48.
+- GCC 14.2 at `-O3` with the repository's warnings and `-Werror` on `solid_scene.cpp` and `solid_scene_tests.cpp`, and a Clang 18 syntax check of both: clean. No Windows build ran.
+- `python3 -B -m unittest discover -s tools/tests`: 799 run, 1 skipped, none fail (on 1ee33352). `check_docs.py`, `check_comments.py`, `check_copies.py --base origin/integration/board-827`, clang-format 23.1.5: clean.
+
+Not in the repository, old and new engine side by side:
+
+- 3000 random fields, 1.2 million sweeps and 120 000 unlimited rays, turned, far away, from inside, radius 0 to 3 m: no bit different.
+- The rides and the eight riders of the table have the same fingerprints before and after.
+
+New tests: a ball meets the outer walls at every step of every side, straight, slanted and just past a corner; and from the check, a ball that rolls beside a ridge and meets the wall steps further on, and a flat field against a block of its size. Eight deliberate faults (each side left out, no margin, a wall's direction swapped, only the step where the path enters a side, for x and y apart) each make at least one test fail; the last two are caught by the check's ridge test alone.
+
+## Review notes
+
+The base is the train branch `integration/board-827`, not `main`. The measurements come from a program outside the repository, against Kinetra-Lab `ext/262-riders` at 29e8d906.
+
+The second commit (1ee33352) makes the same three-line change as 03cefed5 of #852, which reaches `main` first. The lines are identical, so the train takes `main` in without a conflict here: `git merge-tree` of this branch with 03cefed5 is clean.
+
+Check: Targeted, 141k tokens (Agent total), 2 findings (both optional, on this description; both done).
+
+### For the next worker
+
+- The second half is ready on `ext/847-rolling-sweeps` (1d50cdd6), on top of 1ee33352: about half the sweeps per step (17.6 -> 9.1 in the reference park), the same rides. It moves onto #827's pull request once that is open.
+- With both halves, sweeps are about 5 of the 27 µs of a step in the reference park. The rest is not in the sweeps.
+
+Sessions: [worker](https://claude.ai/code/session_01X7aQDFU3cHnGkGNGJSZb33) · check: subagent of the worker · [orchestrator](https://claude.ai/code/session_01X7aQDDheMrZ9vWtgGtHxFY)
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+https://claude.ai/code/session_01X7aQDFU3cHnGkGNGJSZb33
+
+Effort: 57.4k tokens written (≈ 88 pages) · 9.0M read · $5.03 at 2026-12 prices, 03:57 UTC
+<!-- kinetra-usage {"kind":"post","session":"session_01X7aQDFU3cHnGkGNGJSZb33","role":"worker","written":57358,"read":9028442,"usd":5.03,"model":"opus","at":"2026-12-23T03:57:00Z"} -->
+
+---
+_Generated by [Claude Code](https://claude.ai/code)_

@@ -5,6 +5,8 @@
 
 ## [2026-12-23](Design-2026-12-23)
 
+- [feat(simulation): a repeating schedule counted in ticks](2026-12-23-kinetra-855-feat-simulation-a-repeating-schedule-counted-in) · [#855](https://github.com/SMB-M87/Kinetra/pull/855)
+- [perf(simulation): sweep only the outer walls of a field near the path](2026-12-23-kinetra-854-perf-simulation-sweep-only-the-outer-walls-of-a) · [#854](https://github.com/SMB-M87/Kinetra/pull/854)
 - [feat(runtime): the engine train of refused shadows and a faster SolidScene](2026-12-23-kinetra-852-feat-runtime-the-engine-train-of-refused-shadows) · [#852](https://github.com/SMB-M87/Kinetra/pull/852)
 - [feat(engine): the third engine train, three engine steps](2026-12-23-kinetra-851-feat-engine-the-third-engine-train-three-engine) · [#851](https://github.com/SMB-M87/Kinetra/pull/851)
 - [perf(simulation): SolidScene looks only at the solids near a query](2026-12-23-kinetra-846-perf-simulation-solidscene-looks-only-at-the-sol) · [#846](https://github.com/SMB-M87/Kinetra/pull/846)
