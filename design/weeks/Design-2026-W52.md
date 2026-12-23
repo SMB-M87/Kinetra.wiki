@@ -10,6 +10,7 @@
 - [ci(lab): give Lab's quick tests 15 minutes instead of 8](2026-12-23-kinetra-902-ci-lab-give-lab-s-quick-tests-15-minutes-instead) · [#902](https://github.com/SMB-M87/Kinetra/pull/902)
 - [feat(simulation): the board train, a board that meets the ground and a rolling body that asks less](2026-12-23-kinetra-897-feat-simulation-the-board-train-a-board-that-mee) · [#897](https://github.com/SMB-M87/Kinetra/pull/897)
 - [fix(network): a publisher waits for receivers that keep up](2026-12-23-kinetra-895-fix-network-a-publisher-waits-for-receivers-that) · [#895](https://github.com/SMB-M87/Kinetra/pull/895)
+- [perf(simulation): a faster reservation search and a table that can be kept, with the same routes](2026-12-23-kinetra-894-perf-simulation-a-faster-reservation-search-and) · [#894](https://github.com/SMB-M87/Kinetra/pull/894)
 - [fix(simulation): distance field on a grid one cell wide](2026-12-23-kinetra-892-fix-simulation-distance-field-on-a-grid-one-cell) · [#892](https://github.com/SMB-M87/Kinetra/pull/892)
 - [feat(simulation): pure pursuit keeps a waypoint until the way on is clear](2026-12-23-kinetra-890-feat-simulation-pure-pursuit-keeps-a-waypoint-un) · [#890](https://github.com/SMB-M87/Kinetra/pull/890)
 - [feat(ui): names in dots, a panel in the menu's frame and a pixel canvas](2026-12-23-kinetra-888-feat-ui-names-in-dots-a-panel-in-the-menu-s-fram) · [#888](https://github.com/SMB-M87/Kinetra/pull/888)
