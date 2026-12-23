@@ -7,6 +7,7 @@
 
 - [feat(runtime): the second lit scene train, sharp shadows for riders far apart](2026-12-23-kinetra-917-feat-runtime-the-second-lit-scene-train-sharp-sh) · [#917](https://github.com/SMB-M87/Kinetra/pull/917)
 - [fix(network): a hung receiver has not caught up when Windows takes one large send](2026-12-23-kinetra-912-fix-network-a-hung-receiver-has-not-caught-up-wh) · [#912](https://github.com/SMB-M87/Kinetra/pull/912)
+- [fix(simulation): a ray along the seam of touching solids is stopped](2026-12-23-kinetra-910-fix-simulation-a-ray-along-the-seam-of-touching) · [#910](https://github.com/SMB-M87/Kinetra/pull/910)
 - [test(runtime): keep the theme of drawn_card alive while its frame reads it](2026-12-23-kinetra-905-test-runtime-keep-the-theme-of-drawn-card-alive) · [#905](https://github.com/SMB-M87/Kinetra/pull/905)
 - [ci(lab): give Lab's quick tests 15 minutes instead of 8](2026-12-23-kinetra-902-ci-lab-give-lab-s-quick-tests-15-minutes-instead) · [#902](https://github.com/SMB-M87/Kinetra/pull/902)
 - [feat(simulation): the board train, a board that meets the ground and a rolling body that asks less](2026-12-23-kinetra-897-feat-simulation-the-board-train-a-board-that-mee) · [#897](https://github.com/SMB-M87/Kinetra/pull/897)
