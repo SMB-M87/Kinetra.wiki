@@ -5,6 +5,7 @@
 
 ## [2026-12-23](Design-2026-12-23)
 
+- [test(runtime): keep the theme of drawn_card alive while its frame reads it](2026-12-23-kinetra-905-test-runtime-keep-the-theme-of-drawn-card-alive) · [#905](https://github.com/SMB-M87/Kinetra/pull/905)
 - [ci(lab): give Lab's quick tests 15 minutes instead of 8](2026-12-23-kinetra-902-ci-lab-give-lab-s-quick-tests-15-minutes-instead) · [#902](https://github.com/SMB-M87/Kinetra/pull/902)
 - [feat(simulation): the board train, a board that meets the ground and a rolling body that asks less](2026-12-23-kinetra-897-feat-simulation-the-board-train-a-board-that-mee) · [#897](https://github.com/SMB-M87/Kinetra/pull/897)
 - [fix(network): a publisher waits for receivers that keep up](2026-12-23-kinetra-895-fix-network-a-publisher-waits-for-receivers-that) · [#895](https://github.com/SMB-M87/Kinetra/pull/895)
