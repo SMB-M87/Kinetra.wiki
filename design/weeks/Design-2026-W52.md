@@ -6,6 +6,7 @@
 ## [2026-12-23](Design-2026-12-23)
 
 - [feat(simulation): label a grid's open cells by connected area](2026-12-23-kinetra-929-feat-simulation-label-a-grid-s-open-cells-by-con) · [#929](https://github.com/SMB-M87/Kinetra/pull/929)
+- [fix(ui): the compiler refuses a temporary theme for a ui::Frame](2026-12-23-kinetra-927-fix-ui-the-compiler-refuses-a-temporary-theme-fo) · [#927](https://github.com/SMB-M87/Kinetra/pull/927)
 - [docs(review): two checks from the reviews of the faster reservation search](2026-12-23-kinetra-926-docs-review-two-checks-from-the-reviews-of-the-f) · [#926](https://github.com/SMB-M87/Kinetra/pull/926)
 - [ci(lab): tell quick tests that ran out of time from failed ones](2026-12-23-kinetra-921-ci-lab-tell-quick-tests-that-ran-out-of-time-fro) · [#921](https://github.com/SMB-M87/Kinetra/pull/921)
 - [feat(runtime): the second lit scene train, sharp shadows for riders far apart](2026-12-23-kinetra-917-feat-runtime-the-second-lit-scene-train-sharp-sh) · [#917](https://github.com/SMB-M87/Kinetra/pull/917)
