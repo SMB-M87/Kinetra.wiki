@@ -395,10 +395,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (407)</summary>
+<summary><b>Design documents</b> (408)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (332)
+- [December 2026](Design-2026-12) (333)
 - [November 2026](Design-2026-11) (75)
 
 </details>
