@@ -17,7 +17,7 @@
 </details>
 
 <details open>
-<summary><b>Engine</b> (114)</summary>
+<summary><b>Engine</b> (115)</summary>
 
 - [The parts of the Kinetra engine](Engine)
 
@@ -215,7 +215,7 @@
 </details>
 
 <details>
-<summary>Camera (10)</summary>
+<summary>Camera (11)</summary>
 
 - [The camera, and debug drawing over the world](Engine-ui-camera)
 - [Looking at the world at an angle](Engine-ui-camera-views)
@@ -225,6 +225,7 @@
 - [Drawing a lit world with a sky](Engine-ui-camera-views-lit)
 - [Materials and murals in a lit world](Engine-ui-camera-views-lit-materials)
 - [Shadows in a lit world](Engine-ui-camera-views-lit-shadows)
+- [Drawing a lit world with fewer pixels](Engine-ui-camera-views-lit-resolution)
 - [Switching between 2D, 2.5D and 3D](Engine-ui-camera-views-switch)
 - [A free camera that follows, orbits and flies](Engine-ui-camera-views-free)
 
@@ -384,10 +385,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (384)</summary>
+<summary><b>Design documents</b> (386)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (309)
+- [December 2026](Design-2026-12) (311)
 - [November 2026](Design-2026-11) (75)
 
 </details>
