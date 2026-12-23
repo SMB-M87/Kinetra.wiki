@@ -384,10 +384,10 @@
 </details>
 
 <details>
-<summary><b>Design documents</b> (381)</summary>
+<summary><b>Design documents</b> (382)</summary>
 
 - [All design documents](Design-documents)
-- [December 2026](Design-2026-12) (306)
+- [December 2026](Design-2026-12) (307)
 - [November 2026](Design-2026-11) (75)
 
 </details>
