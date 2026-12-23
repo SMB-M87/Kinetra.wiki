@@ -5,6 +5,7 @@
 
 ## [2026-12-23](Design-2026-12-23)
 
+- [feat(runtime): the lit scene train, fewer pixels and a kept shadow map](2026-12-23-kinetra-880-feat-runtime-the-lit-scene-train-fewer-pixels-an) · [#880](https://github.com/SMB-M87/Kinetra/pull/880)
 - [feat(network): the network train, MQTT packets, a client and a broker](2026-12-23-kinetra-870-feat-network-the-network-train-mqtt-packets-a-cl) · [#870](https://github.com/SMB-M87/Kinetra/pull/870)
 - [feat(simulation): give the cells of a weighted grid that a segment crosses](2026-12-23-kinetra-866-feat-simulation-give-the-cells-of-a-weighted-gri) · [#866](https://github.com/SMB-M87/Kinetra/pull/866)
 - [perf(runtime): keep the shadow map when only the look of the pieces changes](2026-12-23-kinetra-865-perf-runtime-keep-the-shadow-map-when-only-the-l) · [#865](https://github.com/SMB-M87/Kinetra/pull/865)
