@@ -3,6 +3,10 @@
 
 [December 2026](Design-2026-12) · [All design documents](Design-documents)
 
+## [2026-12-23](Design-2026-12-23)
+
+- [feat(control): an episode's channel can branch, with dice of its own](2026-12-23-kinetra-821-feat-control-an-episode-s-channel-can-branch-wit) · [#821](https://github.com/SMB-M87/Kinetra/pull/821)
+
 ## [2026-12-22](Design-2026-12-22)
 
 - [feat(runtime): a ring among the solids and a mark at the edge of the view](2026-12-22-kinetra-832-feat-runtime-a-ring-among-the-solids-and-a-mark) · [#832](https://github.com/SMB-M87/Kinetra/pull/832)
