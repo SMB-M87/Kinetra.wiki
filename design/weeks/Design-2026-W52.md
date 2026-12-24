@@ -3,6 +3,10 @@
 
 [December 2026](Design-2026-12) · [All design documents](Design-documents)
 
+## [2026-12-24](Design-2026-12-24)
+
+- [test(build): check standard container bounds in the asan preset](2026-12-24-kinetra-931-test-build-check-standard-container-bounds-in-th) · [#931](https://github.com/SMB-M87/Kinetra/pull/931)
+
 ## [2026-12-23](Design-2026-12-23)
 
 - [feat(simulation): label a grid's open cells by connected area](2026-12-23-kinetra-929-feat-simulation-label-a-grid-s-open-cells-by-con) · [#929](https://github.com/SMB-M87/Kinetra/pull/929)
