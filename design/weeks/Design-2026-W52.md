@@ -5,6 +5,7 @@
 
 ## [2026-12-24](Design-2026-12-24)
 
+- [fix(runtime): far shadows stay with more than nine groups of moving pieces](2026-12-24-kinetra-936-fix-runtime-far-shadows-stay-with-more-than-nine) · [#936](https://github.com/SMB-M87/Kinetra/pull/936)
 - [test(build): check standard container bounds in the asan preset](2026-12-24-kinetra-931-test-build-check-standard-container-bounds-in-th) · [#931](https://github.com/SMB-M87/Kinetra/pull/931)
 
 ## [2026-12-23](Design-2026-12-23)
