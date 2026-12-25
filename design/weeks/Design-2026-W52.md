@@ -3,6 +3,10 @@
 
 [December 2026](Design-2026-12) · [All design documents](Design-documents)
 
+## [2026-12-25](Design-2026-12-25)
+
+- [fix(build): build every target under the asan preset](2026-12-25-kinetra-942-fix-build-build-every-target-under-the-asan-pres) · [#942](https://github.com/SMB-M87/Kinetra/pull/942)
+
 ## [2026-12-24](Design-2026-12-24)
 
 - [fix(runtime): far shadows stay with more than nine groups of moving pieces](2026-12-24-kinetra-936-fix-runtime-far-shadows-stay-with-more-than-nine) · [#936](https://github.com/SMB-M87/Kinetra/pull/936)
