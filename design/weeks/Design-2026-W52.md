@@ -5,6 +5,7 @@
 
 ## [2026-12-25](Design-2026-12-25)
 
+- [feat(simulation): a schedule counts from seconds](2026-12-25-kinetra-945-feat-simulation-a-schedule-counts-from-seconds) · [#945](https://github.com/SMB-M87/Kinetra/pull/945)
 - [fix(build): build every target under the asan preset](2026-12-25-kinetra-942-fix-build-build-every-target-under-the-asan-pres) · [#942](https://github.com/SMB-M87/Kinetra/pull/942)
 
 ## [2026-12-24](Design-2026-12-24)
