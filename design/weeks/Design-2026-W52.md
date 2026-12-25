@@ -7,6 +7,7 @@
 
 - [feat(runtime): the third lit scene train, far shadows that stay and a steadier edge](2026-12-25-kinetra-948-feat-runtime-the-third-lit-scene-train-far-shado) · [#948](https://github.com/SMB-M87/Kinetra/pull/948)
 - [feat(simulation): a schedule counts from seconds](2026-12-25-kinetra-945-feat-simulation-a-schedule-counts-from-seconds) · [#945](https://github.com/SMB-M87/Kinetra/pull/945)
+- [perf(simulation): skip the seam search on a shared face, and fix starts in a corner or on a seam](2026-12-25-kinetra-944-perf-simulation-skip-the-seam-search-on-a-shared) · [#944](https://github.com/SMB-M87/Kinetra/pull/944)
 - [fix(build): build every target under the asan preset](2026-12-25-kinetra-942-fix-build-build-every-target-under-the-asan-pres) · [#942](https://github.com/SMB-M87/Kinetra/pull/942)
 - [fix(runtime): a shadow's front edge stays in place when its map pixel changes size](2026-12-25-kinetra-937-fix-runtime-a-shadow-s-front-edge-stays-in-place) · [#937](https://github.com/SMB-M87/Kinetra/pull/937)
 
