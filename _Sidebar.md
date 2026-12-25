@@ -17,7 +17,7 @@
 </details>
 
 <details open>
-<summary><b>Engine</b> (119)</summary>
+<summary><b>Engine</b> (120)</summary>
 
 - [The parts of the Kinetra engine](Engine)
 
@@ -70,11 +70,12 @@
 </details>
 
 <details>
-<summary>Finding and following a route (7)</summary>
+<summary>Finding and following a route (8)</summary>
 
 - [Navigation: how a mover gets from here to there](Engine-navigation)
 - [Finding a route around walls](Engine-navigation-planning)
 - [Planning a route on a weighted grid](Engine-navigation-grids)
+- [Which parts of a grid are connected](Engine-navigation-grids-areas)
 - [Following a route and asking for a new one](Engine-navigation-following)
 - [Smoothing the corners of a route](Engine-navigation-smoothing)
 - [Noticing that a mover is stuck](Engine-navigation-stalls)
