@@ -17,7 +17,7 @@
 </details>
 
 <details open>
-<summary><b>Engine</b> (120)</summary>
+<summary><b>Engine</b> (121)</summary>
 
 - [The parts of the Kinetra engine](Engine)
 
@@ -226,7 +226,7 @@
 </details>
 
 <details>
-<summary>Camera (11)</summary>
+<summary>Camera (12)</summary>
 
 - [The camera, and debug drawing over the world](Engine-ui-camera)
 - [Looking at the world at an angle](Engine-ui-camera-views)
@@ -236,6 +236,7 @@
 - [Drawing a lit world with a sky](Engine-ui-camera-views-lit)
 - [Materials and murals in a lit world](Engine-ui-camera-views-lit-materials)
 - [Shadows in a lit world](Engine-ui-camera-views-lit-shadows)
+- [Shadows of moving pieces far apart](Engine-ui-camera-views-lit-shadows-moving)
 - [Drawing a lit world with fewer pixels](Engine-ui-camera-views-lit-resolution)
 - [Switching between 2D, 2.5D and 3D](Engine-ui-camera-views-switch)
 - [A free camera that follows, orbits and flies](Engine-ui-camera-views-free)
