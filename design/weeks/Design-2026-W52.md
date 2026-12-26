@@ -3,6 +3,10 @@
 
 [December 2026](Design-2026-12) · [All design documents](Design-documents)
 
+## [2026-12-26](Design-2026-12-26)
+
+- [feat(simulation): smooth lines along the ridges of a sparse grid](2026-12-26-kinetra-950-feat-simulation-smooth-lines-along-the-ridges-of) · [#950](https://github.com/SMB-M87/Kinetra/pull/950)
+
 ## [2026-12-25](Design-2026-12-25)
 
 - [feat(runtime): the third lit scene train, far shadows that stay and a steadier edge](2026-12-25-kinetra-948-feat-runtime-the-third-lit-scene-train-far-shado) · [#948](https://github.com/SMB-M87/Kinetra/pull/948)
