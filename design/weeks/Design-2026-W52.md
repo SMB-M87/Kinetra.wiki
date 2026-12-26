@@ -5,6 +5,7 @@
 
 ## [2026-12-26](Design-2026-12-26)
 
+- [ci: full CI after every train step, and Windows tests four at a time (#955)](2026-12-26-kinetra-959-ci-full-ci-after-every-train-step-and-windows-te) · [#959](https://github.com/SMB-M87/Kinetra/pull/959)
 - [feat(simulation): smooth lines along the ridges of a sparse grid](2026-12-26-kinetra-950-feat-simulation-smooth-lines-along-the-ridges-of) · [#950](https://github.com/SMB-M87/Kinetra/pull/950)
 
 ## [2026-12-25](Design-2026-12-25)
