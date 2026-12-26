@@ -17,7 +17,7 @@
 </details>
 
 <details open>
-<summary><b>Engine</b> (122)</summary>
+<summary><b>Engine</b> (123)</summary>
 
 - [The parts of the Kinetra engine](Engine)
 
@@ -31,7 +31,7 @@
 </details>
 
 <details>
-<summary>Simulation library (11)</summary>
+<summary>Simulation library (12)</summary>
 
 - [The simulation library: the half that computes](Engine-simulation)
 - [Finding a mechanism in the simulation library](Engine-simulation-map)
@@ -41,6 +41,7 @@
 - [Rounding errors, tolerances and exact signs](Engine-simulation-tolerances)
 - [Finding points near each other](Engine-simulation-neighbors)
 - [Dividing a world into cells and chunks](Engine-simulation-cells)
+- [Finding smooth lines in the squares of a grid](Engine-simulation-ridge-lines)
 - [Looking inside a paused simulation](Engine-simulation-diagnostics)
 - [The simulation library's rules and open points](Engine-simulation-rules)
 - [How the simulation library is tested](Engine-simulation-tests)
